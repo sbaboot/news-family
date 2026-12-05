@@ -1,9 +1,65 @@
 {
-  "generated_at": "2026-12-05T17:45:14.775170+00:00",
+  "generated_at": "2026-12-05T23:50:48.554682+00:00",
   "sebastien": {
     "monde": {
       "label": "Monde",
       "items": [
+        {
+          "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
+          "link": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
+          "source": "Le Monde",
+          "summary": "En visite en Estonie, Jean-Noël Barrot a annoncé, samedi, que le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025.",
+          "published": "2026-12-05T21:51:13+00:00"
+        },
+        {
+          "title": "Paul Gogo : \"Poutine s'est beaucoup servi de la réécriture de l'Histoire pour asseoir son pouvoir\"",
+          "link": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261205-paul-gogo-poutine-s-est-beaucoup-servi-de-la-r%C3%A9%C3%A9criture-de-l-histoire-pour-asseoir-son-pouvoir",
+          "source": "France 24",
+          "summary": "Vladimir Poutine accroît la pression tant sur Kiev que sur ses soutiens européens, et menace désormais les pays baltes. La population russe, elle, baigne dans la propagande distillée par les chaînes d'info officielles,…",
+          "published": "2026-12-05T20:54:34+00:00"
+        },
+        {
+          "title": "Royaume-Uni : trois migrants sont morts en deux jours, lors de tentatives de traversées de la Manche",
+          "link": "https://www.france24.com/fr/france/20261205-royaume-uni-trois-migrants-sont-morts-en-deux-jours-lors-de-tentatives-de-travers%C3%A9es-de-la-manche",
+          "source": "© François Nascimbeni, AFP",
+          "summary": "Deux hommes ont été retrouvés morts après avoir tenté de rallier le Royaume-Uni à l'aide d'une petite embarcation, a fait savoir la police britannique, au lendemain du décès d'une fillette.",
+          "published": "2026-12-05T20:17:25+00:00"
+        },
+        {
+          "title": "Attentat de Fort Hood en 2009 : le tueur a été fusillé au Texas, une première depuis 1961",
+          "link": "https://www.france24.com/fr/am%C3%A9riques/20261205-attentat-terroriste-de-fort-hood-en-2009-le-tueur-sur-le-point-d-%C3%AAtre-fusill%C3%A9-au-texas",
+          "source": "France 24",
+          "summary": "",
+          "published": "2026-12-05T19:33:45+00:00"
+        },
+        {
+          "title": "Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945",
+          "link": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html",
+          "source": "Le Monde",
+          "summary": "L’auteur de l’attaque djihadiste meurtrière de Fort Hood, en 2009, a été exécuté par un peloton militaire, samedi. L’armée n’y avait plus eu recours depuis la mise à mort calamiteuse d’un déserteur en France, à la fin…",
+          "published": "2026-12-05T19:24:06+00:00"
+        },
+        {
+          "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à \"élargir\" sa base électorale",
+          "link": "https://www.france24.com/fr/europe/20261205-pr%C3%A9sidentielle-2027-au-havre-jean-luc-m%C3%A9lenchon-appelle-%C3%A0-%C3%A9largir-sa-base-%C3%A9lectorale",
+          "source": "© Guillaume Saligot, AFP",
+          "summary": "Lors d'un meeting au Havre samedi, le leader de la France insoumise et candidat à l'élection présidentielle, a appelé à élargir la base électorale du parti pour s'assurer une place au second tour, alors que David…",
+          "published": "2026-12-05T18:52:56+00:00"
+        },
+        {
+          "title": "Un an après l'accord de paix entre le Rwanda et la RDC, les combats se poursuivent dans l'Est",
+          "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-un-an-apr%C3%A8s-l-accord-de-paix-entre-le-rwanda-et-la-rdc-les-combats-se-poursuivent-dans-l-est",
+          "source": "France 24",
+          "summary": "Un an après sa signature, où en est l'accord de paix entre le Rwanda et la RDC ? Le 4 décembre 2025, Félix Tshisekedi et Paul Kagame réaffirmaient à Washington, sous l'impulsion de Donald Trump, leur engagement à mettre…",
+          "published": "2026-12-05T18:32:33+00:00"
+        },
+        {
+          "title": "Menace russe : la France participe à des exercices militaires en Estonie sous mandat de l'Otan",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261205-menace-russe-la-france-participe-%C3%A0-des-exercices-militaires-en-estonie-sous-mandat-de-l-otan",
+          "source": "France 24",
+          "summary": "Le chef de la diplomatie française Jean-Noël Barrot s'est rendu samedi près de Kose, non loin de la capitale de l'Estonie, pour soutenir les troupes françaises, estoniennes et britanniques qui ont commencé un exercice…",
+          "published": "2026-12-05T17:28:53+00:00"
+        },
         {
           "title": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
           "link": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
@@ -12,67 +68,11 @@
           "published": "2026-12-05T17:10:42+00:00"
         },
         {
-          "title": "Les images des frappes russes qui ont fait au moins huit morts en Ukraine",
-          "link": "https://www.lemonde.fr/international/video/2026/12/05/guerre-en-ukraine-les-images-des-nouvelles-frappes-russes-qui-ont-fait-au-moins-huit-morts-dans-le-pays_6818576_3210.html",
-          "source": "Le Monde",
-          "summary": "Une attaque russe « de grande envergure » a fait huit morts à Kiev, Kaniv et Zaporijia, selon Volodymyr Zelensky.",
-          "published": "2026-12-05T16:20:27+00:00"
-        },
-        {
-          "title": "Pierre Tallet, l’égyptologue qui affectionne les chemins de traverse",
-          "link": "https://www.lemonde.fr/sciences/article/2026/12/05/pierre-tallet-l-egyptologue-qui-affectionne-les-chemins-de-traverse_6818574_1650684.html",
-          "source": "Le Monde",
-          "summary": "Le chercheur discret et amoureux des déserts est à l’origine de la découverte de papyrus riches d’enseignements sur la construction de la pyramide de Khéops.",
-          "published": "2026-12-05T16:00:12+00:00"
-        },
-        {
-          "title": "Les houthistes du Yémen menacent de frapper la tour Al-Faisaliah et le siège d’Aramco à Riyad",
-          "link": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/05/les-houthistes-du-yemen-menacent-de-frapper-la-tour-al-faisaliah-et-le-siege-d-aramco-a-riyad_6818572_6325529.html",
-          "source": "Le Monde",
-          "summary": "Les échanges de frappes entre les houtistes – soutenus par l’Iran –, et l’Arabie saoudite, sont quasi quotidiens depuis octobre, après la reprise cet été du conflit au Yémen.",
-          "published": "2026-12-05T15:55:20+00:00"
-        },
-        {
-          "title": "Au Liban, le Hezbollah mobilise ses partisans et durcit le ton contre les autorités",
-          "link": "https://www.lemonde.fr/international/article/2026/12/05/au-liban-le-hezbollah-mobilise-ses-partisans-et-durcit-le-ton-contre-les-autorites_6818571_3210.html",
-          "source": "Le Monde",
-          "summary": "Après la journée de « colère populaire », qui a eu lieu vendredi, le mouvement armé pro-iranien annonce un bras de fer avec le gouvernement qui pourrait s’inscrire dans la durée.",
-          "published": "2026-12-05T15:30:38+00:00"
-        },
-        {
-          "title": "Sur le front ukrainien, des agentes du renseignement sauvent des soldats : « Nous savons presque toujours où les bombes russes vont tomber »",
-          "link": "https://www.lemonde.fr/international/article/2026/12/05/sur-le-front-ukrainien-des-agentes-du-renseignement-sauvent-des-soldats-nous-savons-presque-toujours-ou-les-bombes-russes-vont-tomber_6818569_3210.html",
-          "source": "Le Monde",
-          "summary": "Deux membres du renseignement de combat œuvrant dans la région de Donetsk racontent comment elles exploitent les failles de la sécurité opérationnelle russe pour récupérer des informations vitales. Si l’usage de l’IA…",
-          "published": "2026-12-05T15:00:14+00:00"
-        },
-        {
-          "title": "« La coopération scientifique et la compréhension mutuelle entre la France et l’Allemagne ne sont pas des suppléments d’âme »",
-          "link": "https://www.lemonde.fr/idees/article/2026/12/05/la-cooperation-scientifique-et-la-comprehension-mutuelle-entre-la-france-et-l-allemagne-ne-sont-pas-des-supplements-d-ame_6818566_3232.html",
-          "source": "Le Monde",
-          "summary": "A l’heure où l’Europe fait face à des défis majeurs, les réductions budgétaires qui touchent la coopération scientifique entre Paris et Berlin sont inquiétantes, alertent, dans une tribune au « Monde », des responsables…",
-          "published": "2026-12-05T14:30:06+00:00"
-        },
-        {
-          "title": "EN DIRECT, guerre en Ukraine : « La sécurité de l’Estonie, c’est la sécurité de la France », dit Jean-Noël Barrot",
-          "link": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html",
-          "source": "Le Monde",
-          "summary": "Le ministre des affaires étrangères français, en visite en Estonie, a annoncé samedi que le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025.",
-          "published": "2026-12-05T13:43:51+00:00"
-        },
-        {
-          "title": "Au Pakistan, une prise d’otages sur un vaste projet minier menace les ambitions du pays au Balouchistan",
-          "link": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
-          "source": "Le Monde",
-          "summary": "Les autorités ont fait état, samedi dans la matinée, de 5 morts et 14 blessés et ont affirmé avoir tué trois assaillants à la suite de l’attaque qui a visé un site du géant canadien Barrick Mining Corporation dans le…",
-          "published": "2026-12-05T13:00:07+00:00"
-        },
-        {
-          "title": "Journée mondiale des sols: «Le mauvais usage des sols est la principale cause responsable» de leur dégradation",
-          "link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261205-journ%C3%A9e-mondiale-des-sols-le-mauvais-usage-des-sols-est-la-principale-cause-responsable-de-leur-d%C3%A9gradation",
-          "source": "RFI",
-          "summary": "C'est une crise environnementale dont on parle beaucoup moins que du réchauffement climatique. Et pourtant notre survie en dépend. Les sols sont à l'origine de 95% de notre production alimentaire. Or, partout dans le…",
-          "published": "2026-12-05T12:49:55+00:00"
+          "title": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran",
+          "source": "France 24",
+          "summary": "Un pilote de F-16 a été secouru après le crash de son avion aux abords du détroit d'Ormuz, près de l'Iran, a annoncé le président américain, Donald Trump, le commandement iranien affirmant pour sa part samedi 5 décembre…",
+          "published": "2026-12-05T16:32:54+00:00"
         }
       ]
     },
@@ -84,74 +84,74 @@
       "label": "Quebec",
       "items": [
         {
-          "title": "Ouverture de la saison de ski: le Massif de Charlevoix seul en piste dans la région de Québec",
-          "link": "https://www.journaldemontreal.com/2026/12/05/ouverture-de-la-saison-de-ski-le-massif-de-charlevoix-seul-en-piste-dans-la-region-de-quebec",
-          "source": "Journal de Montreal",
-          "summary": "Malgré l'absence de neige naturelle, le Massif de Charlevoix ouvre quelques pistes ce 5 décembre, seul dans la région de Québec.",
-          "published": "2026-12-05T17:07:24+00:00"
-        },
-        {
-          "title": "Le Canadien a bien besoin d’une autre victoire sur les Panthers",
-          "link": "https://www.journaldemontreal.com/2026/12/05/le-canadien-a-bien-besoin-dune-autre-victoire-sur-les-panthers",
-          "source": "Journal de Montreal",
-          "summary": "Le Canadien n’a pas perdu face aux Panthers depuis le 29 février 2024, une série de huit victoires qui passe sous le radar avec les déboires actuels.",
-          "published": "2026-12-05T17:03:18+00:00"
-        },
-        {
-          "title": "Française bloquée dans un poste frontalier | « On m’a traitée comme une criminelle »",
-          "link": "https://www.lapresse.ca/actualites/2026-12-05/francaise-bloquee-dans-un-poste-frontalier/on-m-a-traitee-comme-une-criminelle.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "L’autocar qui relie Boston à Montréal est reparti sans elle. Marie-Thérèse Lallemand, une Française de 76 ans, s’est retrouvée seule, en larmes, au poste frontalier de Saint-Armand, en Montérégie.",
-          "published": "2026-12-05T17:00:00+00:00"
-        },
-        {
-          "title": "Isaac Larivée (2008-2026) | Réapprendre à vivre après le séisme",
-          "link": "https://www.lapresse.ca/dialogue/temoignages/2026-12-05/isaac-larivee-2008-2026/reapprendre-a-vivre-apres-le-seisme.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "À l’occasion d’un rassemblement en son honneur ce samedi, les proches d’Isaac Larivée, tué le 30 octobre dernier tandis qu’il circulait sur la piste cyclable du boulevard Henri-Bourassa, tiennent à lui rendre hommage…",
-          "published": "2026-12-05T17:00:00+00:00"
-        },
-        {
-          "title": "Ford Fairlane et Torino : multiples victoires",
-          "link": "https://www.guideautoweb.com/articles/83959/ford-fairlane-et-torino-1968-69-victoires-sur-piste-et-en-concessions/",
-          "source": "Journal de Montreal",
-          "summary": "",
-          "published": "2026-12-05T16:50:00+00:00"
-        },
-        {
-          "title": "Bill Belichick serait dans le viseur de plusieurs équipes de la NFL",
-          "link": "https://www.journaldemontreal.com/2026/12/05/bill-belichick-serait-dans-le-viseur-de-plusieurs-equipes-de-la-nfl",
-          "source": "Journal de Montreal",
-          "summary": "S’il le désire, l’entraîneur-chef pourrait effectuer un retour dans le circuit Goodell en 2027",
-          "published": "2026-12-05T16:35:15+00:00"
-        },
-        {
-          "title": "Incivilités en avion : vos expériences",
-          "link": "https://www.lapresse.ca/voyage/chroniques/2026-12-05/incivilites-en-avion-vos-experiences.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "Les comportements adoptés par certains voyageurs dans les aéroports et dans les avions ont un grand impact sur l’ensemble des voyageurs. Ma récente chronique1 qui faisait état d’incivilités de la part de passagers…",
-          "published": "2026-12-05T16:30:00+00:00"
-        },
-        {
-          "title": "50 000$ d'amende: un Canadien emprisonné par l'ICE après une descente de rivière à Los Angeles",
-          "link": "https://www.journaldemontreal.com/2026/12/05/50-000-damende-un-canadien-emprisonne-par-lice-apres-une-descente-de-riviere-a-la",
-          "source": "Journal de Montreal",
-          "summary": "Un influenceur canadien détenu par le service ICE devra payer au minimum 50 000 US$ en amende après s'être aventuré sur la rivière Los Angeles.",
-          "published": "2026-12-05T16:17:49+00:00"
-        },
-        {
-          "title": "Les parents de Matthew Mayich poursuivent ASU pour plus de 65 millions $",
-          "link": "https://www.journaldemontreal.com/2026/12/05/les-parents-de-matthew-mayich-poursuivent-asu-pour-plus-de-65-millions",
-          "source": "Journal de Montreal",
-          "summary": "Les parents de Matthew Mayich poursuivent l’Université Arizona State pour un montant de 44,5 millions $ US.",
-          "published": "2026-12-05T16:15:25+00:00"
-        },
-        {
-          "title": "Le gouvernement péquiste crée une cellule de crise pour lutter contre les féminicides",
-          "link": "https://www.ledevoir.com/actualites/societe/1030415/gouvernement-pequiste-cree-cellule-crise-lutter-contre-feminicides",
+          "title": "Un influenceur canadien détenu aux États-Unis attend la date de son procès",
+          "link": "https://www.ledevoir.com/actualites/1030442/influenceur-canadien-detenu-etats-unis-attend-date-proces",
           "source": "Le Devoir",
-          "summary": "Plus de 20 femmes ont été assassinées au Québec depuis janvier 2026.",
-          "published": "2026-12-05T16:09:33+00:00"
+          "summary": "Il a été arrêté quelques jours après s’être aventuré sur la rivière de Los Angeles à bord d’un radeau pendant une tempête.",
+          "published": "2026-12-05T23:31:57+00:00"
+        },
+        {
+          "title": "Hommage au cycliste happé mortellement | « On nous a enlevé tout ce que Isaac aurait pu devenir »",
+          "link": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-05/hommage-au-cycliste-happe-mortellement/on-nous-a-enleve-tout-ce-que-isaac-aurait-pu-devenir.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Dans une salle submergée par l’émotion, chaque souvenir partagé faisait revivre un peu l’éclat d’un jeune homme emporté « trop tôt ». Proches, amis ou encore coéquipiers au hockey s’étaient donné rendez-vous pour saluer…",
+          "published": "2026-12-05T23:24:32+00:00"
+        },
+        {
+          "title": "Une juge ordonne la divulgation des conversations sur ChatGPT de la tireuse de Tumbler Ridge",
+          "link": "https://www.ledevoir.com/actualites/1030439/juge-ordonne-divulgation-conversations-chatgpt-tireuse-tumbler-ridge",
+          "source": "Le Devoir",
+          "summary": "Les victimes, leurs familles et le gouvernement de la Colombie-Britannique poursuivent OpenAI en justice pour négligence.",
+          "published": "2026-12-05T22:44:00+00:00"
+        },
+        {
+          "title": "Quoi voir sur vos écrans cette fin de semaine?",
+          "link": "https://www.ledevoir.com/culture/cinema/1030436/quoi-voir-ecrans-cette-fin-semaine",
+          "source": "Le Devoir",
+          "summary": "Une sélection de nos critiques pour guider vos visionnages du week-end.",
+          "published": "2026-12-05T22:27:03+00:00"
+        },
+        {
+          "title": "Luigi Mangione présente ses excuses pour avoir tué le p.-d.g. d’UnitedHealthcare",
+          "link": "https://www.ledevoir.com/monde/etats-unis/1030433/luigi-mangione-presente-excuses-avoir-tue-p-g-unitedhealthcare",
+          "source": "Le Devoir",
+          "summary": "Les procureurs fédéraux comptent requérir la prison à perpétuité. Ses avocats réclament 25 ans de prison.",
+          "published": "2026-12-05T21:49:20+00:00"
+        },
+        {
+          "title": "Le Canadien met fin à sa série de six revers en battant les Panthers",
+          "link": "https://www.ledevoir.com/sports/1030427/canadien-met-fin-serie-six-revers-battant-panthers",
+          "source": "Le Devoir",
+          "summary": "Nick Suzuki a rompu l’égalité en marquant en avantage numérique tôt en troisième période.",
+          "published": "2026-12-05T20:58:00+00:00"
+        },
+        {
+          "title": "Panthers 2 - Canadien 4 | Le Canadien met fin à sa série de six revers",
+          "link": "https://www.lapresse.ca/sports/hockey/2026-12-05/panthers-2-canadien-4/le-canadien-met-fin-a-sa-serie-de-six-revers.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Le Canadien a joué avec hargne et a réussi à retrouver le sentier de la victoire, samedi après-midi au Centre Bell.",
+          "published": "2026-12-05T20:48:29+00:00"
+        },
+        {
+          "title": "Conflit au Moyen-Orient | La situation avec les États-Unis reste instable, selon l’Iran",
+          "link": "https://www.lapresse.ca/international/moyen-orient/2026-12-05/conflit-au-moyen-orient/la-situation-avec-les-etats-unis-reste-instable-selon-l-iran.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Des dirigeants régionaux et internationaux ont fait part samedi de leur inquiétude face à l’absence d’une stratégie de sortie claire dans le conflit entre les États-Unis et l’Iran, tandis que le chef de la diplomatie…",
+          "published": "2026-12-05T19:50:04+00:00"
+        },
+        {
+          "title": "Les «orphelins» du PEQ réclament des «réponses claires» sur l’avenir du programme",
+          "link": "https://www.ledevoir.com/actualites/immigration/1030424/orphelins-peq-reclament-reponses-claires-avenir-programme",
+          "source": "Le Devoir",
+          "summary": "Des centaines de manifestants étaient rassemblés à Montréal pour demander une réouverture du PEQ.",
+          "published": "2026-12-05T18:30:00+00:00"
+        },
+        {
+          "title": "Immigration | Plus question d’attendre, dénoncent des élus et des orphelins du PEQ",
+          "link": "https://www.lapresse.ca/actualites/politique/2026-12-05/immigration/plus-question-d-attendre-denoncent-des-elus-et-des-orphelins-du-peq.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Des travailleurs étrangers temporaires à qui on avait promis qu’ils pourraient bénéficier du Programme de l’expérience québécoise (PEQ) avant sa fermeture ne veulent plus attendre. Des centaines d’entre eux, accompagnés…",
+          "published": "2026-12-05T18:06:55+00:00"
         }
       ]
     },
@@ -159,74 +159,74 @@
       "label": "France",
       "items": [
         {
-          "title": "«On va parler politique Madame Martinez» : ce que l’on sait de l’agression d’une élue d’opposition PS à Clichy-la-Garenne",
-          "link": "https://www.lefigaro.fr/faits-divers/on-va-parler-politique-madame-martinez-ce-que-l-on-sait-de-l-agression-d-une-elue-d-opposition-ps-a-clichy-la-garenne-20261205",
-          "source": "Le Figaro",
-          "summary": "L’élue socialiste Julie Martinez, qui a révélé des soupçons de fraude et de corruption électorales à Clichy-la-Garenne lors des municipales de mars dernier, a été violemment agressée et menacée de viol mercredi soir…",
-          "published": "2026-12-05T17:43:53+00:00"
-        },
-        {
-          "title": "Jets d’œufs, projectiles, slogans hostiles… Éric Zemmour contraint d’écourter sa visite à Amiens",
-          "link": "https://www.lefigaro.fr/elections/presidentielles/jets-d-oeufs-projectiles-slogans-hostiles-eric-zemmour-contraint-d-ecourter-sa-visite-a-amiens-20261205",
-          "source": "Le Figaro",
-          "summary": "Plusieurs dizaines de manifestants, la plupart lycéens ou étudiants, étaient mobilisés contre sa venue. Le candidat s’est réfugié dans la cathédrale Notre-Dame d’Amiens.",
-          "published": "2026-12-05T17:39:29+00:00"
-        },
-        {
-          "title": "Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme écologique\"",
-          "link": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]",
-          "source": "France Info",
-          "summary": "Le tribun a aussi appelé à \"élargir la base électorale\" de La France insoumise, alors qu'il est menacé par le candidat de droite libérale David Lisnard pour une qualification au second tour.",
-          "published": "2026-12-05T17:35:03+00:00"
-        },
-        {
-          "title": "\"Il faut s'ouvrir sans se dénaturer\" : au Havre, les partisans de Jean-Luc Mélenchon espèrent que le ralliement s'imposera largement à gauche avant la présidentielle",
-          "link": "https://www.franceinfo.fr/elections/il-faut-s-ouvrir-sans-se-denaturer-au-havre-les-partisans-de-jean-luc-melenchon-esperent-que-le-ralliement-s-imposera-largement-a-gauche-avant-la-presidentielle_8316252.html#xtor=RSS-3-[lestitres]",
-          "source": "France Info",
-          "summary": "Après avoir reçu le soutien des députés communistes et du parti Génération.s, La France insoumise a conclu un protocole d'accord avec Les Ecologistes. De premiers mouvements qui en appellent d'autres d'ici au premier…",
-          "published": "2026-12-05T17:24:47+00:00"
-        },
-        {
-          "title": "On a classé tous les films de James Bond du pire au meilleur : découvrez notre palmarès",
-          "link": "https://www.lefigaro.fr/cinema/on-a-classe-tous-les-films-de-james-bond-du-pire-au-meilleur-decouvrez-notre-palmares-20261205",
-          "source": "Le Figaro",
-          "summary": "EXCLUSIF - Notre jury de quatre journalistes cinéma a revu et noté tous les films de la saga James Bond, de l’ère Sean Connery à l’époque Daniel Craig. Découvrez leurs avis sans filtre.",
-          "published": "2026-12-05T17:23:12+00:00"
-        },
-        {
-          "title": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
-          "link": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
+          "title": "Andreas Malm expulsé : la justice rejette la demande de l’universitaire suédois de revenir en France",
+          "link": "https://www.lemonde.fr/societe/article/2026/12/06/andreas-malm-expulse-la-justice-rejette-la-demande-de-l-universitaire-suedois-de-revenir-en-france_6818662_3224.html",
           "source": "Le Monde",
-          "summary": "« Ça ne nous fait pas plaisir d’être en grève, on sait que cela a un impact négatif sur beaucoup d’entreprises. Mais on n’a que ça pour se faire entendre », prévient un délégué syndical CGT chez Boluda à Marseille.",
-          "published": "2026-12-05T17:10:42+00:00"
+          "summary": "Le militant écologiste et propalestinien controversé, notamment pour ses propos sur les attaques du 7-Octobre en Israël, avait été expulsé vendredi vers la Suède. Il devait rencontrer ses éditeurs dimanche et participer…",
+          "published": "2026-12-05T23:34:36+00:00"
         },
         {
-          "title": "Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
-          "link": "https://www.liberation.fr/politique/elections/eric-zemmour-chahute-a-amiens-trouve-refuge-dans-la-cathedrale-20261205_BGOYFSQ63RDKFMDP5JFXNP53MY/",
-          "source": "Liberation",
-          "summary": "Le candidat d’extrême droite a été pris à partie par plusieurs dizaines de manifestants, ce samedi 5 décembre, à proximité du célèbre édifice religieux.",
-          "published": "2026-12-05T17:09:37+00:00"
+          "title": "Football : la victoire facile de l’équipe de France féminine face au Maroc ne lève pas toutes les incertitudes",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/06/football-la-victoire-facile-de-l-equipe-de-france-feminine-face-au-maroc-ne-leve-pas-toutes-les-incertitudes_6818629_3242.html",
+          "source": "Le Monde",
+          "summary": "Six jours après avoir battu le Venezuela, les Bleues terminent l’année par un large succès face aux Marocaines (4-0), samedi à Montbéliard (Doubs). Des succès obtenus contre des adversaires de niveau inférieur qui ne…",
+          "published": "2026-12-05T23:06:21+00:00"
         },
         {
-          "title": "Top 14 : en vidéo, la passe au pied lumineuse de Thomas Ramos qui offre le bonus offensif à Toulouse",
-          "link": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-en-video-la-passe-au-pied-lumineuse-de-ramos-qui-offre-le-bonus-offensif-a-toulouse-20261205",
+          "title": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
+          "source": "Le Monde",
+          "summary": "Dans le fief d’Edouard Philippe, affaibli dans les sondages, le leader « insoumis » a concentré ses attaques sur le maire de Cannes. Se posant en défenseur des acquis sociaux contre la « droite Milei », il a appelé,…",
+          "published": "2026-12-05T22:41:52+00:00"
+        },
+        {
+          "title": "Top 14 : Pau étrille le Stade Français et prend la tête du championnat",
+          "link": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-pau-etrille-le-stade-francais-et-suit-la-cadence-du-leader-toulousain-20261205",
           "source": "Le Figaro",
-          "summary": "L’arrière international, positionné en numéro 10 ce samedi face au Racing 92, a permis aux Rouge et Noir de décrocher le bonus offensif à la dernière seconde.",
-          "published": "2026-12-05T17:08:44+00:00"
+          "summary": "La Section Paloise a facilement disposé du Stade Français samedi à l’occasion de la 11e journée de championnat.",
+          "published": "2026-12-05T22:38:26+00:00"
         },
         {
-          "title": "Mondiaux de natation en petit bassin : «Cet homme est fou !», Léon Marchand encore stratosphérique",
-          "link": "https://www.lefigaro.fr/sports/autres-sports/mondiaux-de-natation-en-petit-bassin-cet-homme-est-fou-leon-marchand-encore-stratospherique-20261205",
+          "title": "Ligue 1 : le Paris FC rate le coche, Lens sombre à domicile, Monaco s’en sort",
+          "link": "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-le-paris-fc-rate-le-coche-lens-sombre-a-domicile-monaco-s-en-sort-20261205",
           "source": "Le Figaro",
-          "summary": "En décrochant un 3e titre mondial, assorti d’un 4e record du monde, le Français continue de voler au-dessus du Cube d’eau de Pékin.",
-          "published": "2026-12-05T17:08:44+00:00"
+          "summary": "Le multiplex de la 13e journée de championnat, qui s’est tenu ce samedi, a vu le Paris FC se contenter du match nul face au Mans, tandis que le RC Lens s’est incliné contre Le Havre.",
+          "published": "2026-12-05T22:35:51+00:00"
         },
         {
-          "title": "Des frappes russes font au moins huit morts en Ukraine",
-          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html#xtor=RSS-3-[lestitres]",
-          "source": "France Info",
-          "summary": "Le président ukrainien Volodymyr Zelensky a évoqué des frappes effectuées à l'aide de drones et de missiles qui ont visé plusieurs régions d'Ukraine.",
-          "published": "2026-12-05T17:05:06+00:00"
+          "title": "Au Texas, l’armée a fusillé Nidal Hasan, auteur d’un attentat mortel contre des soldats, par un peloton d’exécution",
+          "link": "https://www.lefigaro.fr/international/la-cour-supreme-americaine-autorise-l-execution-par-l-armee-de-l-auteur-d-un-attentat-contre-des-soldats-20261204",
+          "source": "Le Figaro",
+          "summary": "RÉCIT - Le médecin militaire, qui avait commis un attentat sur une base militaire en 2009, a été mis à mort par balle par l’armée américaine ce samedi sur la base de Fort Hood. Une première depuis 1945.",
+          "published": "2026-12-05T21:57:51+00:00"
+        },
+        {
+          "title": "Le militant suédois Andreas Malm voulait revenir en France, sa demande rejetée",
+          "link": "https://www.lefigaro.fr/actualite-france/le-militant-suedois-andreas-malm-voulait-revenir-en-france-sa-demande-rejetee-20261205",
+          "source": "Le Figaro",
+          "summary": "Le très controversé théoricien du sabotage écologique, qui glorifie le 7 Octobre et l’action du Hamas, était invité ce vendredi par la Sorbonne. Il a été arrêté et expulsé vers la Suède.",
+          "published": "2026-12-05T21:53:47+00:00"
+        },
+        {
+          "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
+          "link": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
+          "source": "Le Monde",
+          "summary": "En visite en Estonie, Jean-Noël Barrot a annoncé, samedi, que le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025.",
+          "published": "2026-12-05T21:51:13+00:00"
+        },
+        {
+          "title": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+          "link": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-20261205",
+          "source": "Le Figaro",
+          "summary": "Les parlementaires appellent à un «moment d’échange démocratique» entre David Lisnard, Bruno Retailleau, Gabriel Attal et Édouard Philippe après l’échec d’un dîner organisé par le président LR du Sénat Gérard Larcher.",
+          "published": "2026-12-05T21:37:07+00:00"
+        },
+        {
+          "title": "Donald Trump qualifie «d’acte de justice» l’exécution de Nidal Hasan, l’auteur d’une tuerie sur une base militaire",
+          "link": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-acte-de-justice-l-execution-de-nidal-hasan-l-auteur-d-une-tuerie-sur-une-base-militaire-20261205",
+          "source": "Le Figaro",
+          "summary": "Un médecin militaire, qui avait commis un attentat sur une base militaire en 2009, a été mis à mort par balle par l’armée américaine ce samedi sur la base de Fort Hood.",
+          "published": "2026-12-05T21:33:40+00:00"
         }
       ]
     },
@@ -234,88 +234,88 @@
       "label": "Veille technologique",
       "items": [
         {
+          "title": "Comment précommander la peluche du louveteau d’Intermarché : prix, conditions et date de livraison",
+          "link": "https://www.numerama.com/pop-culture/2393095-comment-precommander-la-peluche-du-louveteau-dintermarche-prix-conditions-et-date-de-livraison.html",
+          "source": "Numerama",
+          "summary": "Intermarché a ouvert ce samedi 5 décembre 2026 les précommandes de la peluche du louveteau, le nouveau personnage de sa publicité de Noël Le Mal-Aimé 2, à 19,90 €. Pour la peluche du grand loup, par contre, on ne peut…",
+          "published": "2026-12-05T21:50:09+00:00"
+        },
+        {
+          "title": "Loup mal-aimé d’Intermarché : comment s’inscrire pour acheter la peluche officielle ?",
+          "link": "https://www.numerama.com/pop-culture/2384901-loup-mal-aime-dintermarche-comment-sinscrire-pour-acheter-la-peluche-officielle.html",
+          "source": "Numerama",
+          "summary": "Intermarché a enfin officialisé le retour de son loup « mal-aimé ». Une nouvelle publicité a été dévoilée ce samedi 5 décembre 2026. Quant à la peluche officielle du loup en taille standard, elle s'est laissée désirer.…",
+          "published": "2026-12-05T21:20:12+00:00"
+        },
+        {
+          "title": "PSN en panne ce samedi soir : impossible de jouer en ligne sur PS5 et PS4",
+          "link": "https://www.frandroid.com/marques/sony/3354533_psn-en-panne-ce-samedi-soir-impossible-de-jouer-en-ligne-sur-ps5-et-ps4",
+          "source": "Frandroid",
+          "summary": "Le PlayStation Network flanche ce samedi soir, en plein week-end où Sony ouvre le jeu en ligne à tous les joueurs, sans abonnement. Côté Epic Games Store, l'alerte de l'après-midi est déjà retombée.",
+          "published": "2026-12-05T19:52:41+00:00"
+        },
+        {
+          "title": "Le loup d’Intermarché fait son grand retour : où écouter la chanson de la nouvelle publicité ?",
+          "link": "https://www.numerama.com/pop-culture/2393043-le-loup-intermarche-fait-son-grand-retour-ou-ecouter-la-chanson-de-la-nouvelle-publicite.html",
+          "source": "Numerama",
+          "summary": "Intermarché a dévoilé ce samedi 5 décembre 2026 la suite de sa publicité de Noël avec le loup « mal-aimé ». Cette fois, c'est la chanson Toi et moi contre le monde entier de Claude François qui accompagne le…",
+          "published": "2026-12-05T19:25:34+00:00"
+        },
+        {
+          "title": "Faillite d’Accell : 477 lots aux enchères et 160 licenciements chez Wiener, le n°1 du vélo européen part en morceaux – Récap’ Survoltés",
+          "link": "https://www.frandroid.com/survoltes/3354341_faillite-daccell-477-lots-aux-encheres-et-160-licenciements-chez-wiener-le-n1-du-velo-europeen-part-en-morceaux-recap-survoltes",
+          "source": "Frandroid",
+          "summary": "Le premier fabricant de vélos d'Europe continue de se démanteler, aux enchères d'un côté et en licenciements de l'autre, pendant que la voiture électrique règle ses comptes avec la facture de recharge et l'usure des…",
+          "published": "2026-12-05T19:02:00+00:00"
+        },
+        {
+          "title": "Vous avez raté la publicité Intermarché du loup pour Noël 2026 ? Voici comment et où la revoir",
+          "link": "https://www.numerama.com/politique/2392993-vous-avez-rate-la-publicite-intermarche-du-loup-pour-noel-2026-voici-comment-et-ou-la-revoir.html",
+          "source": "Numerama",
+          "summary": "Intermarché a finalement dévoilé la suite de sa publicité de Noël avec le loup « mal-aimé », ce samedi 5 décembre 2026. Vous avez loupé la diffusion du spot publicitaire en exclusivité sur France 2 à 19h50 ? Vous pouvez…",
+          "published": "2026-12-05T19:00:24+00:00"
+        },
+        {
+          "title": "Peluche du loup mal-aimé, codes de triches de GTA 6, le recap Pop Culture de la semaine",
+          "link": "https://www.numerama.com/pop-culture/2392651-peluche-du-loup-mal-aime-codes-de-triches-de-gta-6-le-recap-pop-culture-de-la-semaine.html",
+          "source": "Numerama",
+          "summary": "De la peluche du loup mal-aimé d’Intermarché aux derniers secrets de GTA 6, l’actualité de la semaine a encore réservé son lot de surprises. Alors que l’enseigne française relance les précommandes officielles de sa…",
+          "published": "2026-12-05T18:30:00+00:00"
+        },
+        {
+          "title": "Logitech réinvente la souris gaming avec les clics haptiques réglables de la G Pro X3 Superstrike qui baisse de 65 €",
+          "link": "https://www.frandroid.com/produits-android/3353191_logitech-reinvente-la-souris-gaming-avec-les-clics-haptiques-reglables-de-la-g-pro-x3-superstrike-qui-baisse-de-65-e",
+          "source": "Frandroid",
+          "summary": "La Logitech G Pro X3 Superstrike est une souris gaming où vous pouvez adapter la sensation des clics à votre façon de jouer. Une souris premium que vous avez à 119,99 euros au lieu de 184,99 euros sur Boulanger, après…",
+          "published": "2026-12-05T18:16:00+00:00"
+        },
+        {
+          "title": "Quelle IA souveraine veulent les candidats à la présidentielle ?",
+          "link": "https://www.clubic.com/actualite-642916-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentielle.html",
+          "source": "Clubic",
+          "summary": "Cinq candidats à la présidentielle, réunis vendredi par BFMTV pour débattre d'intelligence artificielle, ont tous plaidé pour que la France s'empare de l'IA avec des solutions « souveraines ». Ils s'opposent en revanche…",
+          "published": "2026-12-05T18:15:00+00:00"
+        },
+        {
+          "title": "Les meilleurs écouteurs sans fil à moins de 100 € en 2026",
+          "link": "https://www.frandroid.com/guide-dachat/guide-audio/1042881_meilleurs-ecouteurs-sans-fil-pas-cher",
+          "source": "Frandroid",
+          "summary": "Vous n'avez pas le budget pour des écouteurs sans fil à plusieurs centaines d'euros ? Rassurez-vous, il est dorénavant facile de trouver des écouteurs sans fil pas chers, fiables et performants à moins de 100 euros.…",
+          "published": "2026-12-05T18:03:00+00:00"
+        },
+        {
+          "title": "Vous l’aviez raté ? Spider-Man 2 coûte moins de 32€ sur PS5",
+          "link": "https://www.clubic.com/bons-plans-642820-pas-encore-fini-marvel-s-spider-man-2-le-jeu-ps5-tombe-a-31-14.html",
+          "source": "Clubic",
+          "summary": "Certains gros jeux méritent d’attendre leur baisse de prix, et celui-ci en vaut la peine pour qui l’a laissé passer. Marvel’s Spider-Man 2 tombe à 31,14 € sur PS5 chez Amazon, en version disque : un achat facile à…",
+          "published": "2026-12-05T17:50:00+00:00"
+        },
+        {
           "title": "#FrandroidOffreMoi un pack AirFryer et platine vinyle CREATE",
           "link": "https://www.frandroid.com/humanoid/concours/3354309_frandroidoffremoi-un-pack-airfryer-et-platine-vinyle-create",
           "source": "Frandroid",
           "summary": "La 5e case du calendrier de l'Avent #FrandroidOffreMoi s'ouvre sur un pack aussi gourmand que mélomane, signé CREATE ! Voici comment remporter l'AIR FRYER STUDIO CRYSTAL et le RECORD PLAYER PRO.",
           "published": "2026-12-05T17:08:00+00:00"
-        },
-        {
-          "title": "TikTok recommande des vidéos de looksmaxxing qui vantent des méthodes extrêmes pour changer de physique",
-          "link": "https://www.clubic.com/actualite-642925-tiktok-recommande-des-videos-de-looksmaxxing-qui-vantent-des-methodes-extremes-pour-changer-de-physique.html",
-          "source": "Clubic",
-          "summary": "TikTok a proposé en moins de huit minutes des vidéos dangereuses de « looksmaxxing » à des comptes de garçons de 13 ans, selon le Center for Countering Digital Harm (CCDH). Quand les chercheurs de l'ONG ont multiplié…",
-          "published": "2026-12-05T17:04:00+00:00"
-        },
-        {
-          "title": "J’ai testé le TCL RM9L : le Mini LED RGB qui joue la carte de l’extrême mais à parfaire",
-          "link": "https://www.frandroid.com/marques/3338859_jai-teste-le-tcl-rm9l-le-mini-led-rgb-qui-joue-la-carte-de-lextreme-mais-a-parfaire",
-          "source": "Frandroid",
-          "summary": "Premier téléviseur RGB Mini LED de TCL, le RM9L vise les très grands salons et affronte les Sony Bravia 9 II, Samsung R95H et Hisense UR9S. Sa luminosité HDR impressionne à l'œil, mais mes mesures restent sous les…",
-          "published": "2026-12-05T17:03:00+00:00"
-        },
-        {
-          "title": "10 mangas à offrir pour Noël à quelqu’un qui n’en a jamais lu",
-          "link": "https://www.numerama.com/pop-culture/2391113-10-mangas-a-offrir-pour-noel-a-quelquun-qui-nen-a-jamais-lu.html",
-          "source": "Numerama",
-          "summary": "Le manga occupe une place de choix dans les rayons des librairies. Mais face aux centaines de séries et de nouveautés qui paraissent chaque année, difficile de savoir par où commencer quand on n'en a jamais lu, ou que…",
-          "published": "2026-12-05T17:02:00+00:00"
-        },
-        {
-          "title": "JBL Quantum 250 : noté 8/10, ce casque gamer filaire est à -42 %, une idée cadeau idéale à petit prix",
-          "link": "https://www.frandroid.com/marques/3350393_jbl-quantum-250-note-8-10-ce-casque-gamer-filaire-est-a-42-une-idee-cadeau-ideale-a-petit-prix",
-          "source": "Frandroid",
-          "summary": "Le JBL Quantum 250, casque gamer filaire d'entrée de gamme noté 8/10 dans notre test, passe de 59,99 euros à 34,99 euros sur Amazon.",
-          "published": "2026-12-05T16:34:00+00:00"
-        },
-        {
-          "title": "Idées cadeaux tech : 13 offres Amazon et Boulanger à glisser sous le sapin sans se ruiner",
-          "link": "https://www.clubic.com/bons-plans-642829-idees-cadeaux-tech-13-offres-amazon-et-boulanger-a-glisser-sous-le-sapin-sans-se-ruiner.html",
-          "source": "Clubic",
-          "summary": "Les fêtes approchent et Amazon comme Boulanger affichent des baisses de prix sur des produits qui trouveront facilement leur place sous le sapin. Nous en avons retenu treize, de la maison au jeu vidéo, en privilégiant…",
-          "published": "2026-12-05T16:33:00+00:00"
-        },
-        {
-          "title": "La Chine veut un bouton pour couper le mode affectif des robots",
-          "link": "https://www.clubic.com/actualite-642922-chine-robots-humanoides-bouton-mode-emotionnel.html",
-          "source": "Clubic",
-          "summary": "Pékin veut obliger les fabricants de robots humanoïdes à installer une fonction pour désactiver leur mode émotionnel d'un seul clic. Le ministère chinois de l'Industrie et des Technologies de l'information, auteur du…",
-          "published": "2026-12-05T16:15:00+00:00"
-        },
-        {
-          "title": "979€ au lieu de 1 329€ : le prix de l’iPhone le plus fin chute chez Amazon ce weekend",
-          "link": "https://www.clubic.com/bons-plans-642835-de-moins-sur-l-iphone-air-le-smartphone-d-apple-epais-de-5-6-mm.html",
-          "source": "Clubic",
-          "summary": "L’iPhone Air se remarque d’abord en main, tant il est fin et léger. La version 256 Go descend à 979 € chez Amazon, une baisse nette pour un modèle séduisant qui demande d’accepter quelques sacrifices.",
-          "published": "2026-12-05T16:12:00+00:00"
-        },
-        {
-          "title": "Rétrospectives de l’année, migration Revolut et cryptographie post-quantique – le récap tech de la semaine",
-          "link": "https://www.numerama.com/tech/2392479-retrospectives-de-lannee-migration-revolut-et-cryptographie-post-quantique-le-recap-tech-de-la-semaine.html",
-          "source": "Numerama",
-          "summary": "Cette semaine, Spotify, Deezer, Apple Music, YouTube, Strava et la SNCF ont lancé leurs rétrospectives annuelles. Revolut, de son côté, est devenue une vraie banque en migrant ses 9 millions de clients français sur sa…",
-          "published": "2026-12-05T16:10:00+00:00"
-        },
-        {
-          "title": "Les résultats de notre concours et la liste des 15 gagnants… alors heureux ?",
-          "link": "https://next.ink/266061/les-resultats-de-notre-concours-et-la-liste-des-15-gagnants-alors-heureux/",
-          "source": "Next",
-          "summary": "Les résultats de notre concours sont là, avec 15 gagnants, et une sélection des « mauvaises » réponses proposées par certains. Cet été nous vous avons proposé des petits jeux basés sur des idées et des réalisations…",
-          "published": "2026-12-05T15:49:00+00:00"
-        },
-        {
-          "title": "Des pirates auraient utilisé l’IA contre la CIA et le FBI",
-          "link": "https://www.clubic.com/actualite-642919-des-pirates-auraient-utilise-l-ia-contre-la-cia-et-le-fbi.html",
-          "source": "Clubic",
-          "summary": "Des pirates liés à la Chine sont très probablement à l'origine de plusieurs intrusions récentes dans des réseaux utilisés par la CIA et le FBI, selon des responsables américains cités par le New York Times. Ils se…",
-          "published": "2026-12-05T15:45:00+00:00"
-        },
-        {
-          "title": "Le jour où la Nasa a fourni une centaine de tampons à Sally Ride pour une semaine dans l’espace",
-          "link": "https://www.numerama.com/sciences/2389853-le-jour-ou-la-nasa-a-fourni-une-centaine-de-tampons-a-sally-ride-pour-une-semaine-dans-lespace.html",
-          "source": "Numerama",
-          "summary": "En 1983, Sally Ride devient la première astronaute des États-Unis à entreprendre un voyage spatial. Une épreuve pour la Nasa, qui ne savait pas comment adapter un tel périple aux besoins d’une femme, ce qui l’a poussée…",
-          "published": "2026-12-05T15:31:00+00:00"
         }
       ]
     }
@@ -325,6 +325,62 @@
       "label": "Actualites diabete",
       "items": [
         {
+          "title": "Diabetes May Hold the Key to a New Generation of Cancer Treatments",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnJWRl9pUmE3TXA4VVlzZjJ0emUwVDFWbEVCSGYwMm0wQ2NkSGVxWlQ2Rk9wUHhOTUQwb2RSamN5a0xNbXhFSVUzdkRDUmc0RnBtY29pUFNxUjdzY09xNkRucS1SVEVrUjM0RnhieFdLZHl0bTZkT0h4RTBNT1hwOWdCSzdKZW91UGpmTmFVRGNYN1Nyamxr?oc=5",
+          "source": "SciTechDaily",
+          "summary": "Diabetes May Hold the Key to a New Generation of Cancer Treatments SciTechDaily",
+          "published": "2026-12-05T23:27:02+00:00"
+        },
+        {
+          "title": "Narrative Review Compares Weight-Loss Strategies for Type 2 Diabetes Remission",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUHBOZU9pMGZZcGV4WS1CdkZfM19zNlJjcjBlejBpM19CazNWUmxCRlFDejVzMTh1TS13Y0c2S28yek13bTFIcV9UVnFENVB4Y2ZnZG9Ta0hIdmRraC1lZTYxcm1FQjRfYmlac0hIX0pub3pyYU1VS0VHN3ZRZ3BBbDFaQWdSMjQ5WEFUSGRRdXU0ZTNqRkJuOWVTdzNtRDNsTEVNbnFB?oc=5",
+          "source": "Bioengineer.org",
+          "summary": "Narrative Review Compares Weight-Loss Strategies for Type 2 Diabetes Remission Bioengineer.org",
+          "published": "2026-12-05T22:18:53+00:00"
+        },
+        {
+          "title": "Can people with diabetes eat a fruit like banana?",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ3dRb3BlU0ZuNnNkdURPZ1ROSlJndnVXTV9NVG5pdzR3V1NScERlZnV1ZXJpY0d4bWhEX2hCX3VNNlp6SldsSHJxcU5OM0c1V0xnLXoyaWkwN1RNOG9mSFZPdnJiNlU3MC1VTFlBamJiTk9CVFNWYjR6aHRXVFY1ZllmbWVHT0FWM3pQZC0xdkszVjU5R2hXcUF30gGYAUFVX3lxTE1ZMGxuRV92eTJqeHZGOHhVb1RheVd0M3YtZVI0WDI0UFNoT1Z0Q3RUdjFpQzJuWXFndXJ5dXJZTVlWbV9qX0xtakZEQ1B6SlkyWk8wT2w4SFI1N2txNHYtdVY3WVFNT1VsVU5fRWR1UXBRbGpGUlk5T0hDR0tzWDVMN1NSU2l2NTdoOENWcF9obkltOW0wWngw?oc=5",
+          "source": "Modern Ghana",
+          "summary": "Can people with diabetes eat a fruit like banana? Modern Ghana",
+          "published": "2026-12-05T22:16:00+00:00"
+        },
+        {
+          "title": "Neuregulin 4 Promotes Bone Repair via Mitophagy in Diabetic Rats",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaS1JUHpSa2V6dy1VRjRXazJYSTBGZ0ZRVjJ5cGZKcWpZR2NGZEtaUjdBNmlJOTl6Q0daWmxXSXRzVWlEUk1WY3RSQkNjcldJS2ZnRnVkaml4T1BfZHlVN2pxdXlVb1Y3a2d5akcxbmdYNmZqNTkxR2dkYzlVcW01SFgwNDYxd1c0aVlaUXRLOUl6RHM?oc=5",
+          "source": "Bioengineer.org",
+          "summary": "Neuregulin 4 Promotes Bone Repair via Mitophagy in Diabetic Rats Bioengineer.org",
+          "published": "2026-12-05T21:31:48+00:00"
+        },
+        {
+          "title": "Lake Worth woman accused of firing gun during argument over dog's diabetes treatment",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc1pjUk40YXZyTnZTMC1zc1FKRklac1lHbmFHOEROOFhoVWI4U2VtWkdVTUh4RVUzMHQxRTNTQjd5RWFWZTNzT1YzdkE2Z3BpS190ODNVMGpwQU5zcnVSWW1YMmdYTzRkWWRpU3Z3Qll6WWJOVHRncjh3dWpYWHEwWTNtd0Qyd3R5QnZRZUVEcXNWXzc4eU9BdmRPeTFPN1ZaTU05MG1OekZCR2hrVWViUEVn?oc=5",
+          "source": "WPEC",
+          "summary": "Lake Worth woman accused of firing gun during argument over dog's diabetes treatment WPEC",
+          "published": "2026-12-05T20:34:02+00:00"
+        },
+        {
+          "title": "Diabète de type 2 : un comprimé expérimental aurait permis d'atteindre 35 % à plus de 80 % du temps dans la cible glycémique, selon un petit essai clinique",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPU3hVNDRJYzdPUjJ2cHdObVJ6Z1N3Yy10SE5NZ3h3ZE1PMFhrbFhNaWpWWUxZNm51dmZOc0hOX3JMWDlNRXpRVEduaXJYYTNmUkptcmlBejVJb3c1eGNHcGZTRGRRQldTYUV0bzZLc2xGb3pNaE54TEluR1Jja2tMZDdzYTJTcUQ0Wi1ScWZldjNEdEpIU0d4VmtORTZCRktfMllsMDRFc2ZCSXo4VWctZ1VObDZ5N3hyTEd1NjVucENQcWpJb0JVNl9RRkJSNEdZdWstT1dVOTlra3JUVGlGTThkaWlkYU1XaEdjT2g4Y3ZxRDBCU3ZkMURlUmpIRkVNN1ZFUDFnTi1SUFRFcHJieGU3cDROOEswNU00TFBOVk5LWmxYOHZQZ1BEVkppQQ?oc=5",
+          "source": "Science et vie",
+          "summary": "Diabète de type 2 : un comprimé expérimental aurait permis d'atteindre 35 % à plus de 80 % du temps dans la cible glycémique, selon un petit essai clinique Science et vie",
+          "published": "2026-12-05T20:30:06+00:00"
+        },
+        {
+          "title": "Diabète de type 2 et alzheimer : une corrélation métabolique confirmée par la recherche",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVFJKaURBbGVoWnVPbmhSZDNFa2FhU3NEX25XWUFWX3duRUQ4eTc0UFlIOVlYQktZR20telA3N1F5Mkl3bUNiTkp5RXNNSHJtbjNzZlc0ZGNkTlcxRklaUnpDUGhXUFZOa0pvZm9JN1ZZWHozQXlzVlhOMEprUEpyMG9LQ25xUXZrMFFhSHMzUlk1T2VCUzBQUDA1LXRIakpBNUJCLXhCZTI1d0hWRkFYRA?oc=5",
+          "source": "Fredzone",
+          "summary": "Diabète de type 2 et alzheimer : une corrélation métabolique confirmée par la recherche Fredzone",
+          "published": "2026-12-05T19:30:00+00:00"
+        },
+        {
+          "title": "Ozempic en Europe, pourquoi la hausse des usages inquiète autant",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOWdpakFXU1pwZndyZ1ZWeW5aOU5TclFHQ2JnMERrLU1vemJFcUFKa01GZThSa2JncEFnZ0xCOUVGdWlFb2h6SjMzY0hITERjVURtTjFpNHJDY29vamh1Q09oQ1B2empXcXBheTVlbzJqMTFwMUxmRGNxWTc1VW80dVpvbDV6SjZMUlo1LWpVYlRjbmNTNTBKSjB1LTBBd1Rpa1E?oc=5",
+          "source": "Actusante.net",
+          "summary": "Ozempic en Europe, pourquoi la hausse des usages inquiète autant Actusante.net",
+          "published": "2026-12-05T17:00:12+00:00"
+        },
+        {
           "title": "Air Pollution Linked with Impaired Diabetes Glucose Regulation",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVJLUxzbmw5cUpXdWZ5NVFsWnpGMGlVMEQtazlnNko2RUh0elMzaGFlX2dHN0ZtQzFhcldIWlZWTWV0d1BkU2tjSlUzU0hVUkU5UEc2aDhWQUtmU3p6WkJUOW1sQ0xTck90VFJEM0RMTWFvTGNISHhYV3hYXzJyd3NtdHJWWlREckNtR2h0Z185eE00cEJzbjN3bGRPcF9XUVRLRk44Yw?oc=5",
           "source": "EMJ",
@@ -332,25 +388,18 @@
           "published": "2026-12-05T16:03:39+00:00"
         },
         {
-          "title": "Frequency and Correlation Between Impaired Vibration Perception and Reduced Estimated Glomerular Filtration Rate in Long-Standing Type 2 Diabetes Mellitus: A Cross-Sectional Study",
-          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNSHN5OGY5ZFFFdTJqV2dPV1RfZFJJbzVaZWE5UWZaS0NiYUJNaXFybVpvdFBocGUyYUV1SjJCVXBmckNRU2l6VFRaNEV3N1hkOEJOenNxS2NQdUsxWHdYbDZjNkhqRHJod04xNHV4Zjh4Ym5JcHotb0JtVUJCVldZbGVhVGdTWnRnbE15YWlETEltZFpKSGNTa0xhOHpCb1B4NktIRV9FZHpqMUJDSHoxVTJuOW8zTndtLW43SS16Zy1sdU5jRktlYXdydm5SMjRXSlJEMXBRbVVGaHhzaDd6NkJORTlCWHRWYkliR1B2WFI2NTF0eWdjMllnRnRuUzlpcFhsbE11NzVNTGtpNERQOElESExKOWVrMUpjbThib0g4c2Npc0c0SVVwZDJLVkxXcnpXUUp2cjU2d3dpa2c?oc=5",
-          "source": "Cureus",
-          "summary": "Frequency and Correlation Between Impaired Vibration Perception and Reduced Estimated Glomerular Filtration Rate in Long-Standing Type 2 Diabetes Mellitus: A Cross-Sectional Study Cureus",
-          "published": "2026-12-05T15:26:43+00:00"
-        },
-        {
           "title": "Six aliments prêts à l’emploi à privilégier quand on surveille sa glycémie",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2RjbjdKejVHeDRxbnYzQkxFd2ViZDdYc3JuWDlNR1lYd1hTenFzVDNYd2Zjc2lrMklYQUpYalgyc1hBX1FDSnA5T3Awb2p5aERVYVNzOVp5MmdjbllkQ3FYalRvd0F0Y2MzX0pGdHJzRV80UUd6eDFXVURZMVhaQ3hKcHZUMm0ycTBHcXI3Q2Rpc2ZZMUJMNVYwOGRVZGpHRnFZR0wwTmF0WUx4em9IM3JuWDVLeWRSZ2VRUExnbmtVdXU2elllaDc2ZFZKODNqaXZBQjdqZWpPRVk?oc=5",
           "source": "Top Santé",
           "summary": "Six aliments prêts à l’emploi à privilégier quand on surveille sa glycémie Top Santé",
-          "published": "2026-12-05T15:03:50+00:00"
+          "published": "2026-12-05T15:45:00+00:00"
         },
         {
-          "title": "Glycémie et diabète en hiver, le décalogue des diabétologues pour faire face au froid",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3JFMDRpTmZJWFpOeGJaWTBZeDVYZ0E5VnZEdy1GU1dLLXgwcVdEdFB1LVJHMnNNWG5JallIR2I1WnQ2aUxPcXJzY2pKRlg2RVhrbk5kUFRwQkZFSXNBR1c2NTF0MDFFeS16dGt2d3dBYVJJUWN1WXBBdEJrX05uVF9XdmNDSHhzeHR6akpBSGlpeU9fdTQ0blJkRTU0U01sVHU4S3U0NTU5aER2blI1RFloUHFBSE4tZVFydlpGMVI4aU9Id1pySEtB?oc=5",
-          "source": "www.unicaradio.it",
-          "summary": "Glycémie et diabète en hiver, le décalogue des diabétologues pour faire face au froid www.unicaradio.it",
-          "published": "2026-12-05T14:58:45+00:00"
+          "title": "Frequency and Correlation Between Impaired Vibration Perception and Reduced Estimated Glomerular Filtration Rate in Long-Standing Type 2 Diabetes Mellitus: A Cross-Sectional Study",
+          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNSHN5OGY5ZFFFdTJqV2dPV1RfZFJJbzVaZWE5UWZaS0NiYUJNaXFybVpvdFBocGUyYUV1SjJCVXBmckNRU2l6VFRaNEV3N1hkOEJOenNxS2NQdUsxWHdYbDZjNkhqRHJod04xNHV4Zjh4Ym5JcHotb0JtVUJCVldZbGVhVGdTWnRnbE15YWlETEltZFpKSGNTa0xhOHpCb1B4NktIRV9FZHpqMUJDSHoxVTJuOW8zTndtLW43SS16Zy1sdU5jRktlYXdydm5SMjRXSlJEMXBRbVVGaHhzaDd6NkJORTlCWHRWYkliR1B2WFI2NTF0eWdjMllnRnRuUzlpcFhsbE11NzVNTGtpNERQOElESExKOWVrMUpjbThib0g4c2Npc0c0SVVwZDJLVkxXcnpXUUp2cjU2d3dpa2c?oc=5",
+          "source": "Cureus",
+          "summary": "Frequency and Correlation Between Impaired Vibration Perception and Reduced Estimated Glomerular Filtration Rate in Long-Standing Type 2 Diabetes Mellitus: A Cross-Sectional Study Cureus",
+          "published": "2026-12-05T15:36:23+00:00"
         },
         {
           "title": "Diabetes Plus This Blood Marker Combo Signals Highest Dementia Risk",
@@ -402,7 +451,7 @@
           "published": "2026-12-05T08:03:02+00:00"
         },
         {
-          "title": "Hannah Kigamba of the Diabetes Awareness Trust (DAT) calls for the adoption of agroecological practices to promote the production of safe, nutritious food and improve community health. She raises concern over the rising cases of non-communicable diseas",
+          "title": "Hannah Kigamba of the Diabetes Awareness Trust (DAT) calls for the adoption of agroecological practices to promote the production of safe, nutritious food and improve community health. She raises concern over the rising cases of non-communicable diseases, including diabetes, attributing the trend…",
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTGRGOTE2bHlEOEtLa3ZhMVduTkZoZGVrdFhzWHdpcXI0di1Tc0pZSzdNb253cmhfOG1pSkZDVVJmbjhiZlk1U2dVYW1lWHNSaC1kaW1pQVFZSURWM0swaEludU9kVmlMOXRpanlxVEIzdHJZTzVybTMwLVdxeGdYMFdyd1lJRS1tOFprcEZuNm5rT1ZqMVJ0OG8yRjEtZHp1TmxPY21XYXVZR25TRXpfOEJ5NnlfZnB3NWFDU3ZSM25PS0syUTJtWDRBaUJZUy1PRGtoSUpWenREd3VWdWt3?oc=5",
           "source": "Facebook",
           "summary": "Hannah Kigamba of the Diabetes Awareness Trust (DAT) calls for the adoption of agroecological practices to promote the production of safe, nutritious food and improve community health. She raises concern over the rising…",
@@ -493,25 +542,11 @@
           "published": "2026-12-05T02:51:00+00:00"
         },
         {
-          "title": "Egg Cell-Inspired Coating Kept Transplanted Insulin Cells Working in Diabetic Mice for More Than 100 Days",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTUpTLWVCMG85YTc3QXp3cnVfeFRlc0RkVUpEMmdLdWhwand5M2pPZkExVGRSaW84TGFJMnAweW44SHl4RHpOaU5VMHFqMms4UHNVWXhUcXY2RHNLNGFvRFhqc01jQXU4ZVZzWUlPRmxPcEZlbjFJeDJSYWVZWG0yRUZTd013azUtZjE4?oc=5",
-          "source": "Medical Daily",
-          "summary": "Egg Cell-Inspired Coating Kept Transplanted Insulin Cells Working in Diabetic Mice for More Than 100 Days Medical Daily",
-          "published": "2026-12-05T02:29:06+00:00"
-        },
-        {
           "title": "Engineering a Treatment for Diabetic Foot Ulcers | Newswise",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUVyLXdaNzNPUWtWMFQxTEpOV2o2d2UycF9DdTgzZUdRSUUyRW1Mejl5TVFLV2xyb1M2OEl0TkRUb0s1cjhaR2VZVHNaN3NsQXJZQWNpSG9EczM0bHJSeVdzblVKVkpSM205YTdnMjR4VXJhNGxpMzQyUVhyc3ZVbXdyZWpTVno4X3fSAYoBQVVfeXFMTllFci13WjczT1FrVjBUMUxKTldqNndlMnBfQ3U4M2VHUUlFMkVtTHo5eU1RS1dscm9TNjhJdE5EVG9LNXI4WkdlWVRzWjdzbEFyWUFjaUhvRHMzNGxyUnlXc25VSlZKUjNtOWE3ZzI0eFVyYTRsaTM0MlFYcnN2VW13cmVqU1Z6OF93?oc=5",
           "source": "Newswise",
           "summary": "Engineering a Treatment for Diabetic Foot Ulcers | Newswise Newswise",
           "published": "2026-12-05T02:20:00+00:00"
-        },
-        {
-          "title": "Vegetarian diets offer no clear advantage against diabetes, hypertension or heart disease, study finds",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEVOOUlMRnlDcExRR3ZYaGdKcXQwSHFwWEc2blVqZDFOb210VFdjVlNqNkRId3owUFdfM0s1ZGJmVHhkd0Y1R1d1VWs1Z3JFd2VrVktsYlhyLUpsOUZRbnY0ektaUEpnTFBsS0hlNzFBM3A5OFF2TUdWSF91NGtwa1J6eWpueXkxd0FLMzhSSXJKOHpadHV1UjA4N09ZZ3QybjRSNnpzdXFnbUJtcHlLMm5FQ1k0QkRSYVd3NXZoTWZUbmt1Z1loWTh0SVBwbG8?oc=5",
-          "source": "The South First",
-          "summary": "Vegetarian diets offer no clear advantage against diabetes, hypertension or heart disease, study finds The South First",
-          "published": "2026-12-05T01:33:20+00:00"
         },
         {
           "title": "Two diabetes drug classes linked to lower Parkinson’s risk",
@@ -556,13 +591,6 @@
           "published": "2026-12-04T21:23:45+00:00"
         },
         {
-          "title": "Continuous glucose monitoring improves HbA1c in adults with insulin-requiring type 2 diabetes",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZjc4dUd3akJiNVJ6M0RhSF9zUDdqOGNpc0w5VnBMZV9ubTBwV1pSQ19VUUVrLTE4ajJSOEYxRTNMRk12QTBsbUQ0WkxRU05jUkhWXzVHazgwT0NWN3duRF9wZmJtQ2FrTG0zY0NocWZGUDBDQ3VWbmtFNDRQbEFneU5uLUxLR3hzbHc?oc=5",
-          "source": "Medical Xpress",
-          "summary": "Continuous glucose monitoring improves HbA1c in adults with insulin-requiring type 2 diabetes Medical Xpress",
-          "published": "2026-12-04T21:00:06+00:00"
-        },
-        {
           "title": "Type 2 Diabetes and Blood Biomarkers Signal Higher Dementia Risk",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSUpGdmxQc0NIQ1FjMTFGWkxkX29YWjA1WVpFNlNTeFVkenpBUWhOTXVGYXBUYTdSSmlqZjNLTm5Bb1hOOHA2RDNYUWJRZlRmX3VTN1dXSGZucVp2SWpocUw3WDJ6RVZGcFRKTVA4c1BfVHE5YUpsUGdWZW55Ri02V0xEem1rbmNyTkw5RlBsdVY4S1F0TjRPbE04ZG5EcXJBWjU3SmJBYWt1Z1k?oc=5",
           "source": "EMJ",
@@ -575,34 +603,6 @@
           "source": "Corridor Business Journal",
           "summary": "Taylor named new director of UI Diabetes Research Center Corridor Business Journal",
           "published": "2026-12-04T19:17:17+00:00"
-        },
-        {
-          "title": "Can Magnesium Help Prevent Blood Sugar Spikes in Type 2 Diabetes?",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUd3c3lLZ2lnSWlLNTFWeVhiQ2ZoZnFtSWdLY3EySVA2eXctYTlWWm9fbl9CQklhbWV4czY4TXRVTUR1eVFzSmszMkowWVVMREFkQkhrenNvcmEtdVFoeDZhQnhac0xJSkNLLVdxcXRFby1EZzZaQURhUjVvWFBKakZPSGs5aVlVR2xNYWhoVV9yenJUY0NocUFJZ1pidDVRNVVUMkpoLTY2UmtvY3VZRUpyN0tNN2ZnVWpiZEdIZG9HX2ZVWDFENw?oc=5",
-          "source": "Yahoo Health",
-          "summary": "Can Magnesium Help Prevent Blood Sugar Spikes in Type 2 Diabetes? Yahoo Health",
-          "published": "2026-12-04T19:14:56+00:00"
-        },
-        {
-          "title": "Knowledge, Attitudes, and Practices Toward Diabetic Foot Care Measures Among Adult Diabetic Patients in Jeddah, Saudi Arabia",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdF9fZDl2QUktN3NKbXhLMlI2WW1oUWxYenkwdE8xTHJLZjF0UUNRcTAySnpJR1MwZEE5UDRWM3BfcWVuLU5ZYmUzRTBHWllmU3E2QVgwN09CMzRSZU9ZSTdEcnlkOE9ENjlIRnMycm92ODNKQXN1ZWVwT0dKaXI0aEhZQ2lmMzZsYjZoTi1sWEYyU1VHSTk1RHdkcmpLSHhxSWExUi1jS2Frb0ExSEpuME5tZVdldkp2NHVfVmpwZVRWbVhlZW96OG4tbW1HVXlYelNObUV5WjliaW5qNDh6QnlQbWhwdU80SHNYdHBXM01sQQ?oc=5",
-          "source": "Cureus",
-          "summary": "Knowledge, Attitudes, and Practices Toward Diabetic Foot Care Measures Among Adult Diabetic Patients in Jeddah, Saudi Arabia Cureus",
-          "published": "2026-12-04T19:00:14+00:00"
-        },
-        {
-          "title": "How studying ticks is helping treat diabetes",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LV3FOclB2d1E0ZVNmNDF5RzV5b0REX1Fwd1RiZG5STFZNTFdVOWMxQmxrUS1udG9VSGcyOGRmRm5rS29mRHNPUkZ5U3A2NTdBOEF1cEZqQWN3MzQ?oc=5",
-          "source": "BBC",
-          "summary": "How studying ticks is helping treat diabetes BBC",
-          "published": "2026-12-04T18:41:45+00:00"
-        },
-        {
-          "title": "Type 2 diabetes and blood biomarkers linked to higher dementia risk",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa3FwZ283Q1o0SkFaQVRMazlTQ0NuMjNTN3JoeTFncUtsUk1pUDNpYktZV3ZIR3VyTDhtY3RGdG1MWFViSUx3a1pScWxsZkhueE1WMHJHV01VWmFJbmJMWHkwN3JhWW9YOUIwR3RRRFEySWVsbGJzWElvNFp6VVoyZnZyd19SanliXzN3?oc=5",
-          "source": "Medical Xpress",
-          "summary": "Type 2 diabetes and blood biomarkers linked to higher dementia risk Medical Xpress",
-          "published": "2026-12-04T17:20:06+00:00"
         }
       ]
     }
