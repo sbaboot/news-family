@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-10T02:26:09.190017+00:00",
+  "generated_at": "2026-12-10T17:44:39.883349+00:00",
   "sebastien": {
     "monde": {
       "label": "Monde",
       "items": [
         {
-          "title": "Nvidia : Jensen Huang a réduit son salaire à 1 dollar et renoncé à 189 millions de dollars d'actions",
-          "link": "https://www.france24.com/fr/%C3%A9co-tech/20261210-nvidia-jensen-huang-reduit-salaire-1-dollar-renonce-189-millions-dollars-actions",
-          "source": "© J. Scott Applewhite, AP",
-          "summary": "Revenu à la tête du géant des puces Nvidia le 23 novembre après un scandale d'espionnage, Jensen Huang a accepté d'abaisser sa rémunération à un dollar par an, et a renoncé à tout programme d'actions jusqu'à fin janvier…",
-          "published": "2026-12-10T02:16:06+00:00"
-        },
-        {
-          "title": "Un « Penseur » inédit d’Auguste Rodin vendu 7,2 millions d’euros aux enchères en Suisse",
-          "link": "https://www.lemonde.fr/culture/article/2026/12/10/un-penseur-inedit-d-auguste-rodin-vendu-7-2-millions-d-euros-aux-encheres-en-suisse_6820015_3246.html",
-          "source": "Le Monde",
-          "summary": "La vente de cette œuvre haute de 71,6 cm, qui n’avait pas été présentée aux enchères auparavant, est « la meilleure (…) jamais enregistrée » par la maison Piguet, à Genève. Par ailleurs, un éléphant Fabergé de 11,5…",
-          "published": "2026-12-10T02:06:35+00:00"
-        },
-        {
-          "title": "En direct : l'Ukraine au menu de la conférence annuelle de Vladimir Poutine",
-          "link": "https://www.france24.com/fr/europe/20261210-en-direct-ukraine-russie-conference-annuelle-vladimir-poutine-zelensky",
-          "source": "© Vladimir Gerdo, Sputnik via AP",
-          "summary": "Le président russe Vladimir Poutine tient jeudi sa grande conférence traditionnelle de fin d'année, alors que les Russes se préparent à passer une cinquième période des fêtes en temps de guerre, sans aucun cessez-le-feu…",
-          "published": "2026-12-10T01:17:43+00:00"
-        },
-        {
-          "title": "Colombie : après une attaque qui a fait un mort, le président Abelardo de la Espriella dénonce un « attentat » contre sa personne",
-          "link": "https://www.lemonde.fr/international/article/2026/12/10/colombie-le-president-abelardo-de-la-espriella-denonce-un-attentat-dirige-contre-son-helicoptere-qui-a-fait-un-mort_6819949_3210.html",
-          "source": "Le Monde",
-          "summary": "L’explosion s’est produite à Pasto, dans le département de Nariño, près de la frontière avec l’Equateur, où sévissent plusieurs groupes armés. Le chef de l’Etat, en visite dans cette région du sud-ouest du pays en proie…",
-          "published": "2026-12-10T00:40:59+00:00"
-        },
-        {
-          "title": "Partage de messages antisémites sur Facebook : l'équipe de Jean-Luc Mélenchon plaide \"des erreurs\"",
-          "link": "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs",
-          "source": "© Teresa Suarez, AP",
-          "summary": "Mediapart affirme mercredi qu'au moins six messages antisémites ou complotistes ont été partagés sur les deux comptes Facebook du candidat à la présidentielle française Jean-Luc Mélenchon. L'équipe du prétendant…",
-          "published": "2026-12-10T00:29:02+00:00"
-        },
-        {
-          "title": "Jensen Huang consent à réduire son salaire à 1 dollar par an, après son retour chez Nvidia",
-          "link": "https://www.lemonde.fr/international/article/2026/12/10/jensen-huang-consent-a-reduire-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_6819916_3210.html",
-          "source": "Le Monde",
-          "summary": "Poussé à la démission après avoir reconnu une liaison controversée puis réintégré, sur fond d’affaire de contrebande de puces électroniques vers la Chine, le patron de Nvidia, seizième fortune mondiale, a renoncé à…",
-          "published": "2026-12-10T00:18:05+00:00"
-        },
-        {
-          "title": "Etats-Unis : la Chambre des représentants vote l’interdiction d’achats d’actions en Bourse pour les élus",
-          "link": "https://www.lemonde.fr/international/article/2026/12/10/etats-unis-la-chambre-des-representants-vote-l-interdiction-d-achat-d-actions-en-bourse-pour-les-elus_6819883_3210.html",
-          "source": "Le Monde",
-          "summary": "Les démocrates se sont divisés sur ce vote. La proposition de loi, qui prévoit des exceptions, se dirige à présent vers le Sénat.",
-          "published": "2026-12-10T00:07:32+00:00"
-        },
-        {
-          "title": "Le président colombien dénonce un attentat meurtrier contre son hélicoptère",
-          "link": "https://www.france24.com/fr/am%C3%A9riques/20261209-le-pr%C3%A9sident-colombien-d%C3%A9nonce-un-attentat-meurtrier-contre-son-h%C3%A9licopt%C3%A8re",
-          "source": "© Présidence colombienne via AFP",
-          "summary": "Un drone s'est abattu sur une maison près de la zone d'atterrissage de l'hélicoptère du président colombien, mercredi près de la frontière avec l'Équateur, où sévissent plusieurs groupes armés. Abelardo de la Espriella…",
-          "published": "2026-12-09T23:37:39+00:00"
-        },
-        {
-          "title": "La Fed relève ses taux pour contrer l’inflation, Donald Trump dénonce une volonté de « tuer l’économie » américaine",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/10/la-fed-releve-ses-taux-pour-contrer-l-inflation-donald-trump-denonce-une-volonte-de-tuer-l-economie-americaine_6819857_3234.html",
-          "source": "Le Monde",
-          "summary": "Malgré les pressions du président des Etats-Unis, la Réserve fédérale a augmenté ses taux directeurs d’un quart de point, mercredi, et précisé que d’autres hausses risquaient d’intervenir en 2027 pour enrayer la hausse…",
-          "published": "2026-12-09T23:36:24+00:00"
-        },
-        {
-          "title": "Peut-on tout faire en temps de guerre ?",
-          "link": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261209-peut-on-tout-faire-en-temps-de-guerre",
+          "title": "REPLAY : Benjamin Netanyahu s'adresse à la Knesset avant le vote sur le gouvernement Eisenkot",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-benjamin-netanyahu-s-adresse-%C3%A0-la-knesset-avant-le-vote-sur-le-gouvernement-eisenkot",
           "source": "France 24",
-          "summary": "Demain, nous célébrons le 78e anniversaire de la Déclaration universelle des droits de l’homme. Ce texte, adopté au lendemain de la Seconde Guerre mondiale, proclame notamment le droit à la vie, à la liberté, à la…",
-          "published": "2026-12-09T23:23:24+00:00"
+          "summary": "Revivez la prise de parole du Premier ministre israélien Benjamin Netanyahu à la Knesset le jeudi 10 décembre 2026 alors que Gadi Eisenkot a réussi à trouver un accord de coalition pour former un gouvernement.",
+          "published": "2026-12-10T17:19:14+00:00"
+        },
+        {
+          "title": "Liban : à Beyrouth, peu d’espoir de changement avec Eisenkot à la tête du gouvernement israélien",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-liban-%C3%A0-beyrouth-peu-d-espoir-de-changement-avec-eisenkot-%C3%A0-la-t%C3%AAte-du-gouvernement-isra%C3%A9lien",
+          "source": "France 24",
+          "summary": "L’éventuelle arrivée de Gadi Eisenkot au pouvoir en Israël est plutôt bien accueillie à Beyrouth, mais elle ne devrait pas entraîner de changement majeur dans les relations entre les deux pays. « Personne ne s’attend à…",
+          "published": "2026-12-10T17:08:02+00:00"
+        },
+        {
+          "title": "REPLAY : discours de Gadi Eisenkot à la Knesset avant le vote de confiance",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-discours-de-gadi-eisenkot-%C3%A0-la-knesset-avant-le-vote-de-confiance",
+          "source": "France 24",
+          "summary": "Revivez le discours de Gadi Eisenkot le jeudi 10 décembre 2026 à la Knesset avant le vote de confiance des députés.",
+          "published": "2026-12-10T17:05:05+00:00"
+        },
+        {
+          "title": "Aux Pays-Bas, une étude révèle l’ampleur sous-estimée du sans-abrisme",
+          "link": "https://www.lemonde.fr/international/article/2026/12/10/aux-pays-bas-une-etude-revele-l-ampleur-sous-estimee-du-sans-abrisme_6820364_3210.html",
+          "source": "Le Monde",
+          "summary": "Une nouvelle étude estime qu’entre 77 000 et 86 000 personnes sont sans domicile aux Pays-Bas, plus du double des chiffres officiels. Un choc pour l’un des pays les plus riches de l’Union européenne, dont le…",
+          "published": "2026-12-10T17:00:25+00:00"
+        },
+        {
+          "title": "Chargé de la lutte contre Ebola en Afrique, Jean Kaseya dans la tourmente après des accusations de management autoritaire et d’irrégularités financières",
+          "link": "https://www.lemonde.fr/afrique/article/2026/12/10/charge-de-la-lutte-contre-ebola-en-afrique-jean-kaseya-dans-la-tourmente-apres-des-accusations-de-management-autoritaire-et-d-irregularites-financieres_6820365_3212.html",
+          "source": "Le Monde",
+          "summary": "Le directeur général d’Africa CDC, l’agence de santé publique de l’Union africaine, candidat à sa propre succession en janvier 2027, est confronté à une fronde en interne. Dans une lettre, consultée par « Le Monde », un…",
+          "published": "2026-12-10T17:00:13+00:00"
+        },
+        {
+          "title": "Israël : Eisenkot promet de \"guérir\" une société divisée",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-eisenkot-promet-de-gu%C3%A9rir-une-soci%C3%A9t%C3%A9-divis%C3%A9e",
+          "source": "France 24",
+          "summary": "Lors de son discours devant la Knesset avant le vote de confiance sur son gouvernement, Gadi Eisenkot a affirmé jeudi vouloir assurer l'existence d'Israël en tant qu'État \"juif, démocratique, égalitaire, libéral et…",
+          "published": "2026-12-10T16:55:11+00:00"
+        },
+        {
+          "title": "Le groupe belge Rossel finalise le rachat du groupe français Sud Ouest",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-belge-rossel-finalise-le-rachat-du-groupe-francais-sud-ouest_6820357_3234.html",
+          "source": "Le Monde",
+          "summary": "L’entité ainsi formée devient le numéro trois du secteur de la presse régionale en France, avec 400 millions d’euros de chiffre d’affaires, selon un communiqué commun des deux groupes.",
+          "published": "2026-12-10T16:54:27+00:00"
+        },
+        {
+          "title": "Corée du Sud : le vote d’une motion de destitution du président de la Cour suprême menace de tourner à la crise politique",
+          "link": "https://www.lemonde.fr/international/article/2026/12/10/coree-du-sud-le-vote-d-une-motion-de-destitution-du-president-de-la-cour-supreme-menace-de-tourner-a-la-crise-politique_6820351_3210.html",
+          "source": "Le Monde",
+          "summary": "La décision prise à l’encontre de Jo Hee-de, jeudi 10 décembre, par l’Assemblée nationale, ravive les tensions dans une Corée du Sud en convalescence après la crise provoquée par la déclaration avortée de loi martiale,…",
+          "published": "2026-12-10T16:22:00+00:00"
+        },
+        {
+          "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky affirme que Moscou prévoit de déployer 40 000 soldats à Kaliningrad",
+          "link": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-volodymyr-zelensky-affirme-que-moscou-prevoit-de-deployer-40-000-soldats-a-kaliningrad_6818765_3210.html",
+          "source": "Le Monde",
+          "summary": "Alors que les pays de l’OTAN ont mené ces derniers mois plusieurs exercices militaires aux frontières de l’exclave, Vladimir Poutine a affirmé jeudi que la Russie allait renforcer sa présence militaire à Kaliningrad…",
+          "published": "2026-12-10T16:13:30+00:00"
+        },
+        {
+          "title": "L’armée ukrainienne grignote du terrain et rééquilibre le rapport de force sur le front",
+          "link": "https://www.lemonde.fr/international/article/2026/12/10/l-armee-ukrainienne-grignote-du-terrain-et-reequilibre-le-rapport-de-force-sur-le-front_6820348_3210.html",
+          "source": "Le Monde",
+          "summary": "Des succès tactiques confortent les nouvelles méthodes appliquées par Mykhaïlo Drapaty, commandant en chef des forces armées ukrainiennes depuis fin juillet. La Russie semble en panne pour relancer son offensive…",
+          "published": "2026-12-10T16:00:33+00:00"
         }
       ]
     },
@@ -84,74 +84,74 @@
       "label": "Quebec",
       "items": [
         {
-          "title": "Andrew Tate inculpé pour des infractions sexuelles impliquant une mineure",
-          "link": "https://www.ledevoir.com/monde/europe/1031624/andrew-tate-inculpe-infractions-sexuelles-impliquant-mineure",
+          "title": "Hausse de taxes à Montréal | La popularité de Soraya Martinez Ferrada dégringole, selon un sondage",
+          "link": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-10/hausse-de-taxes-a-montreal/la-popularite-de-soraya-martinez-ferrada-degringole-selon-un-sondage.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "La crise des hausses de taxes foncières plombe la popularité de Soraya Martinez Ferrada auprès des Montréalais. Selon un nouveau sondage, six Montréalais sur dix disent avoir une « mauvaise opinion » de la mairesse…",
+          "published": "2026-12-10T17:15:00+00:00"
+        },
+        {
+          "title": "Ce que le jury ne savait pas | Les dessous mouvementés du mégaprocès Mécano",
+          "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-10/ce-que-le-jury-ne-savait-pas/les-dessous-mouvementes-du-megaproces-mecano.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Un accusé tabassé en prison, un membre de gang banni de la salle, les accusés effrayés par le père d’une victime, une grève de la faim et les enjeux de la détention. Le jury chargé de juger six accusés de complot et…",
+          "published": "2026-12-10T17:00:00+00:00"
+        },
+        {
+          "title": "Le patron d’Anthropic, Dario Amodei, désigné «personnalité de l’année» du magazine «Time»",
+          "link": "https://www.ledevoir.com/economie/techno/1031708/patron-anthropic-dario-amodei-designe-personnalite-annee-magazine-time",
           "source": "Le Devoir",
-          "summary": "L’influenceur masculiniste fait déjà face à 42 chefs d’accusation au Royaume-Uni, dont dix de viol.",
-          "published": "2026-12-10T01:42:00+00:00"
+          "summary": "Pour le rédacteur en chef, «les capacités fulgurantes de l’IA» ont été au cœur des évènements marquants de 2026.",
+          "published": "2026-12-10T16:56:41+00:00"
         },
         {
-          "title": "Jensen Huang a réduit son salaire à 1 dollar et renoncé à 189 millions de dollars d’actions",
-          "link": "https://www.ledevoir.com/economie/techno/1031621/jensen-huang-reduit-salaire-1-dollar-renonce-189-millions-dollars-actions",
+          "title": "Prix de l’essence, mégadéduction | 5 choses à savoir sur la mise à jour économique",
+          "link": "https://www.lapresse.ca/affaires/economie/2026-12-10/prix-de-l-essence-megadeduction/5-choses-a-savoir-sur-la-mise-a-jour-economique.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "La première mise à jour budgétaire du gouvernement péquiste vient confirmer une promesse phare du Parti québécois : la réduction temporaire de la taxe sur l’essence. Le ministre Nicolas Marceau s’engage également à…",
+          "published": "2026-12-10T16:35:58+00:00"
+        },
+        {
+          "title": "Promesse électorale brisée | Québec reporte le déficit zéro",
+          "link": "https://www.lapresse.ca/affaires/economie/2026-12-10/promesse-electorale-brisee/quebec-reporte-le-deficit-zero.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Le gouvernement St-Pierre Plamondon brise sa promesse électorale et repousse à 2029-2030 le retour à l’équilibre budgétaire. Il blâme Ottawa et sa mégadéduction à la productivité, à laquelle il s’harmonise au coût d’un…",
+          "published": "2026-12-10T16:28:37+00:00"
+        },
+        {
+          "title": "Le Parti québécois repousse d’un an l’atteinte de l’équilibre budgétaire et blâme Ottawa",
+          "link": "https://www.ledevoir.com/politique/quebec/1031690/parti-quebecois-repousse-an-atteinte-equilibre-budgetaire-blame-ottawa",
           "source": "Le Devoir",
-          "summary": "Nvidia juge « raisonnablement possibles » des amendes importantes liées à ses exportations vers la Chine.",
-          "published": "2026-12-10T01:25:38+00:00"
+          "summary": "La détaxe des biens usagés et l’abolition du Fonds de développement économique attendront.",
+          "published": "2026-12-10T16:21:00+00:00"
         },
         {
-          "title": "Rubio ne s’attend pas à ce qu’un accord soit conclu avec le Canada avant 2027",
-          "link": "https://www.ledevoir.com/economie/1031618/rubio-ne-attend-pas-ce-accord-soit-conclu-canada-avant-2027",
+          "title": "En recevant le Nobel de la paix, Navi Pillay fustige les attaques contre la justice internationale",
+          "link": "https://www.ledevoir.com/monde/1031687/recevant-nobel-paix-navi-pillay-fustige-attaques-contre-justice-internationale",
           "source": "Le Devoir",
-          "summary": "Mark Carney et Donald Trump participeront tous deux au sommet du G20, la semaine prochaine, près de Miami.",
-          "published": "2026-12-10T01:02:50+00:00"
+          "summary": "La juriste sud-africaine juge «honteuses» les attaques des grandes puissances envers la Cour pénale internationale.",
+          "published": "2026-12-10T16:16:08+00:00"
         },
         {
-          "title": "Tuerie de Tumbler Ridge | Une arme utilisée par la tireuse avait déjà été saisie par la GRC",
-          "link": "https://www.lapresse.ca/actualites/national/2026-12-09/tuerie-de-tumbler-ridge/une-arme-utilisee-par-la-tireuse-avait-deja-ete-saisie-par-la-grc.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "L’arme à feu utilisée par l’autrice de la tuerie de masse de Tumbler Ridge, en Colombie-Britannique, pour se suicider sur les lieux du massacre avait déjà été saisie par la police en 2023, mais la Gendarmerie royale du…",
-          "published": "2026-12-10T01:01:08+00:00"
+          "title": "Le budget 2027 de la Ville de Québec adopté à majorité",
+          "link": "https://www.journaldemontreal.com/2026/12/10/le-budget-2027-de-la-ville-de-quebec-adopte-a-majorite",
+          "source": "Journal de Montreal",
+          "summary": "Le budget 2027 de la Ville de Québec a été largement adopté, jeudi matin, alors que 18 conseillers ont voté en faveur de ce nouvel exercice.",
+          "published": "2026-12-10T15:49:44+00:00"
         },
         {
-          "title": "Nouvelle politique étrangère | Et voici l’ère du Canada d’abord",
-          "link": "https://www.lapresse.ca/international/chroniques/2026-12-09/nouvelle-politique-etrangere/et-voici-l-ere-du-canada-d-abord.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "« La dépendance excessive envers d’autres pays a été un choix, mais le monde a changé et nous devons changer aussi afin de pouvoir choisir notre propre destinée. »",
-          "published": "2026-12-10T01:00:00+00:00"
+          "title": "Catherine Paquin-Béchard revient sur la fin et l'avenir de la série «Indomptable»",
+          "link": "https://www.journaldemontreal.com/2026/12/10/catherine-paquin-bechard-revient-sur-la-fin-et-lavenir-de-la-serie-indomptable",
+          "source": "Journal de Montreal",
+          "summary": "Catherine Paquin-Béchard, l’interprète de Jessica Martineau dans «Indomptable», revient sur la fin et l'avenir de la série.",
+          "published": "2026-12-10T15:49:07+00:00"
         },
         {
-          "title": "États-Unis | La Chambre des représentants adopte une loi interdisant l’importation de voitures chinoises",
-          "link": "https://www.lapresse.ca/affaires/economie/2026-12-09/etats-unis/la-chambre-des-representants-adopte-une-loi-interdisant-l-importation-de-voitures-chinoises.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "La Chambre américaine des représentants a adopté mercredi une loi interdisant l’importation de voitures chinoises aux États-Unis, une étape supplémentaire dans la guerre économique que se livrent Pékin et Washington.",
-          "published": "2026-12-10T00:45:13+00:00"
-        },
-        {
-          "title": "Immigration au Québec | Un débat à « dépolitiser », selon Joël Lightbound",
-          "link": "https://www.lapresse.ca/actualites/politique/2026-12-09/immigration-au-quebec/un-debat-a-depolitiser-selon-joel-lightbound.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "Le lieutenant politique de Mark Carney au Québec et ministre des Travaux publics, Joël Lightbound, est catégorique : il faut de toute urgence « dépolitiser » le débat sur l’immigration au Québec. Il en va de l’avenir de…",
-          "published": "2026-12-10T00:45:00+00:00"
-        },
-        {
-          "title": "Guerre commerciale | Pas d’accord avec le Canada avant 2027, pense Marco Rubio",
-          "link": "https://www.lapresse.ca/affaires/economie/2026-12-09/guerre-commerciale/pas-d-accord-avec-le-canada-avant-2027-pense-marco-rubio.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "Le secrétaire d’État américain, Marco Rubio, a déclaré qu’il ne s’attendait pas à la conclusion d’un accord commercial provisoire avec le Canada avant l’année prochaine, alors que des membres de l’administration Trump…",
-          "published": "2026-12-10T00:28:33+00:00"
-        },
-        {
-          "title": "La Chambre des représentants vote l’interdiction pour les élus d’acheter des actions en Bourse",
-          "link": "https://www.ledevoir.com/monde/etats-unis/1031612/chambre-representants-vote-interdiction-elus-acheter-actions-bourse",
-          "source": "Le Devoir",
-          "summary": "Le texte n’empêche toutefois pas les élus de conserver et de vendre les actions qu’ils détiennent déjà.",
-          "published": "2026-12-10T00:00:09+00:00"
-        },
-        {
-          "title": "Vie numérique | Cure minceur majeure pour le courriel",
-          "link": "https://www.lapresse.ca/affaires/techno/2026-12-09/vie-numerique/cure-minceur-majeure-pour-le-courriel.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "Le courrier électronique est vieux. Le courrier électronique est résilient. Déjà en 1998, puis en 2004, et régulièrement depuis, on a annoncé sa mort. Chaque fois, c’est le contraire qui s’est produit. Cette fois…",
-          "published": "2026-12-10T00:00:00+00:00"
+          "title": "Une soirée de rêve pour Newhook",
+          "link": "https://www.journaldemontreal.com/2026/12/10/une-soiree-de-reve-pour-newhook",
+          "source": "Journal de Montreal",
+          "summary": "La sœur d’un joueur du Canadien s’est amusée dans la LPHF.",
+          "published": "2026-12-10T15:47:26+00:00"
         }
       ]
     },
@@ -159,74 +159,74 @@
       "label": "France",
       "items": [
         {
-          "title": "IA : un demi-litre d’eau utilisé pour 40 à 75 requêtes, OpenAI dévoile l’empreinte environnementale de ChatGPT",
-          "link": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
-          "source": "Le Monde",
-          "summary": "Une étude de l’entreprise américaine, qui ne permet pas néanmoins de mesurer un impact écologique réel, révèle qu’une demande adressée à l’agent conversationnel d’intelligence artificielle de l’entreprise consomme…",
-          "published": "2026-12-10T01:24:17+00:00"
-        },
-        {
-          "title": "Colombie : trois morts et 12 blessés dans une attaque de drones près de la frontière avec le Venezuela",
-          "link": "https://www.lefigaro.fr/international/colombie-trois-morts-et-12-blesses-dans-une-attaque-de-drones-pres-de-la-frontiere-avec-le-venezuela-20261210",
+          "title": "EDF donne son feu vert financier à la construction des six premiers réacteurs nucléaires de nouvelle génération EPR2",
+          "link": "https://www.lefigaro.fr/conjoncture/edf-donne-son-feu-vert-financier-a-la-construction-des-six-premiers-reacteurs-nucleaires-de-nouvelle-generation-epr2-20261210",
           "source": "Le Figaro",
-          "summary": "L’attaque a touché la commune d’El Tarra, dans la région du Catatumbo, où les cultures destinées au trafic de drogue sont omniprésentes.",
-          "published": "2026-12-10T01:15:28+00:00"
+          "summary": "Cette décision reste toutefois soumise au feu vert formel de la Commission européenne et à l’adoption du budget 2027 de la France.",
+          "published": "2026-12-10T17:40:58+00:00"
         },
         {
-          "title": "Guerre en Iran : un haut gradé américain avait alerté la Maison-Blanche sur le manque de préparation",
-          "link": "https://www.lefigaro.fr/international/guerre-en-iran-un-haut-grade-americain-avait-alerte-la-maison-blanche-sur-le-manque-de-preparation-20261210",
+          "title": "EN DIRECT - Présidentielle 2027 : Tondelier dit que les Écologistes seront «très exigeants» sur l’antisémitisme après les messages sur le compte Facebook de Mélenchon",
+          "link": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-le-rn-accorde-un-sursis-au-gouvernement-les-ecologistes-se-prononcent-sur-leur-alliance-avec-lfi-20261210",
           "source": "Le Figaro",
-          "summary": "Dans un mail révélé par le New York Times, l’amiral Brad Cooper mettait en garde, treize jours avant le début du conflit, contre le risque de voir émerger un pouvoir iranien plus radical ou un «État failli».",
-          "published": "2026-12-10T01:00:43+00:00"
+          "summary": "«Tous les responsables politiques doivent faire preuve d’une exigence particulière en la matière. A fortiori à gauche», a affirmé Marine Tondelier après la publication par Mediapart de messages antisémites partagés sur…",
+          "published": "2026-12-10T17:40:02+00:00"
         },
         {
-          "title": "Colombie : après une attaque qui a fait un mort, le président Abelardo de la Espriella dénonce un « attentat » contre sa personne",
-          "link": "https://www.lemonde.fr/international/article/2026/12/10/colombie-le-president-abelardo-de-la-espriella-denonce-un-attentat-dirige-contre-son-helicoptere-qui-a-fait-un-mort_6819949_3210.html",
-          "source": "Le Monde",
-          "summary": "L’explosion s’est produite à Pasto, dans le département de Nariño, près de la frontière avec l’Equateur, où sévissent plusieurs groupes armés. Le chef de l’Etat, en visite dans cette région du sud-ouest du pays en proie…",
-          "published": "2026-12-10T00:40:59+00:00"
-        },
-        {
-          "title": "L'année 2027 sera «très probablement» la plus chaude dans le monde, selon l'agence météo britannique",
-          "link": "https://www.lefigaro.fr/sciences/l-annee-2027-sera-tres-probablement-la-plus-chaude-dans-le-monde-selon-l-agence-meteo-britannique-20261210",
+          "title": "Intelligence artificielle, robotisation : Emmanuel Macron met en garde contre tout retard pris au « cinquième âge de la guerre »",
+          "link": "https://www.lefigaro.fr/international/intelligence-artificielle-robotisation-emmanuel-macron-met-en-garde-contre-tout-retard-pris-au-cinquieme-age-de-la-guerre-20261210",
           "source": "Le Figaro",
-          "summary": "L’an prochain, la température moyenne mondiale devrait se situer entre 1,58°C et 1,82°C au-dessus des niveaux préindustriels, sous l’effet conjugué des gaz à effet de serre et du phénomène météorologique El Niño.",
-          "published": "2026-12-10T00:28:45+00:00"
+          "summary": "RÉCIT - Lors d’un discours devant l’École de guerre, Emmanuel Macron a prôné un tournant face aux bouleversements technologiques.",
+          "published": "2026-12-10T17:37:08+00:00"
         },
         {
-          "title": "Etats-Unis : la Chambre des représentants vote l’interdiction d’achats d’actions en Bourse pour les élus",
-          "link": "https://www.lemonde.fr/international/article/2026/12/10/etats-unis-la-chambre-des-representants-vote-l-interdiction-d-achat-d-actions-en-bourse-pour-les-elus_6819883_3210.html",
+          "title": "À Bordeaux, l’ex-instituteur accusé de viols sur ses anciennes élèves condamné à 20 ans de réclusion",
+          "link": "https://www.lefigaro.fr/bordeaux/a-bordeaux-l-ex-instituteur-condamne-a-20-ans-de-reclusion-pour-viols-sur-ses-anciennes-eleves-20261210",
+          "source": "Le Figaro",
+          "summary": "COMPTE RENDU D’AUDIENCE - Jugé depuis le 30 novembre devant la cour criminelle départementale de la Gironde, Gilles Delignac, 55 ans, a toujours contesté les 18 faits de viols qui lui étaient reprochés par ses anciennes…",
+          "published": "2026-12-10T17:35:35+00:00"
+        },
+        {
+          "title": "EN DIRECT, présidentielle 2027 : les réactions se multiplient après les révélations de « Mediapart », qui accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook",
+          "link": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
           "source": "Le Monde",
-          "summary": "Les démocrates se sont divisés sur ce vote. La proposition de loi, qui prévoit des exceptions, se dirige à présent vers le Sénat.",
-          "published": "2026-12-10T00:07:32+00:00"
+          "summary": "Le député socialiste Jérôme Guedj a dénoncé « un naufrage moral, politique et républicain désormais total ». L’équipe du candidat LFI à l’élection présidentielle plaide des « erreurs de manipulation ».",
+          "published": "2026-12-10T17:35:22+00:00"
         },
         {
-          "title": "Budget 2027 : le Sénat adopte le projet de loi de finances, sur lequel le Premier ministre devrait avoir recours au 49.3 à l'Assemblée",
-          "link": "https://www.franceinfo.fr/economie/budget/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-sur-lequel-le-premier-ministre-devrait-avoir-recours-au-49-3-a-l-assemblee_8322426.html#xtor=RSS-3-[lestitres]",
+          "title": "Le Canada crée son agence de renseignement à l’étranger pour moins dépendre des États-Unis",
+          "link": "https://www.lefigaro.fr/international/le-canada-cree-son-agence-de-renseignement-a-l-etranger-pour-moins-dependre-des-etats-unis-20261210",
+          "source": "Le Figaro",
+          "summary": "Seul pays du G7 jusqu’ici privé d’un service de renseignement à l’étranger, le Canada s’en dote pour «défendre [sa] souveraineté», a annoncé jeudi le premier ministre Mark Carney, sur fond de relations tendues avec…",
+          "published": "2026-12-10T17:35:00+00:00"
+        },
+        {
+          "title": "Extrême droite : la France peut-elle faire basculer l’Europe ? Nos journalistes répondent dans «Chez Pol, l’émission»",
+          "link": "https://www.liberation.fr/politique/elections/extreme-droite-la-france-peut-elle-faire-basculer-leurope-nos-journalistes-repondent-dans-chez-pol-lemission-20261210_23VHYX6RK5EPTM5PXN2GPNN3U4/",
+          "source": "Liberation",
+          "summary": "En direct sur Twitch et YouTube avec les journalistes de «Libération» Nicolas Massol et Antoine Galindo et Sylvain Chazot, on a décortiqué la stratégie européenne de Marine Le Pen. Une émission présentée par Maud…",
+          "published": "2026-12-10T17:26:44+00:00"
+        },
+        {
+          "title": "Budget : l'effort budgétaire prévu pour 2027 va être porté à 58 milliards d'euros, contre 54 initialement prévus",
+          "link": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html#xtor=RSS-3-[lestitres]",
           "source": "France Info",
-          "summary": "Sébastien Lecornu devrait engager la responsabilité de son gouvernement, vendredi, pour faire adopter le projet de budget de l'Etat par les députés, à condition de résister à deux premières motions de censure, le même…",
-          "published": "2026-12-09T23:51:28+00:00"
+          "summary": "L'annonce doit être faite vendredi matin par Sébastien Lecornu.",
+          "published": "2026-12-10T17:26:12+00:00"
         },
         {
-          "title": "Jensen Huang accepte de réduire son salaire à 1 dollar symbolique par an chez Nvidia",
-          "link": "https://www.lefigaro.fr/secteur/high-tech/jensen-huang-accepte-de-reduire-son-salaire-a-1-dollar-symbolique-par-an-chez-nvidia-20261209",
-          "source": "Le Figaro",
-          "summary": "Réintégré à la tête du géant américain des puces le 23 novembre, le dirigeant avait également renoncé, lors de sa démission, à un plan de rémunération en actions d’une valeur de quelque 189 millions de dollars.",
-          "published": "2026-12-09T23:45:17+00:00"
+          "title": "EN DIRECT – Israël : avant le vote de confiance, Eisenkot défend sa coalition et veut «guérir les blessures» du pays",
+          "link": "https://www.liberation.fr/international/moyen-orient/en-direct-israel-lheure-du-vote-de-confiance-pour-le-gouvernement-eisenkot-netanyahou-vers-la-sortie-20261210_LS6QXCLMRFBC3HCOWNEZK6YCWY/",
+          "source": "Liberation",
+          "summary": "Les parlementaires israéliens, élus le 27 octobre, se prononcent jeudi 10 octobre pour confirmer l’installation du gouvernement minoritaire du général en retraite et, par conséquent, tourner la page Nétanyahou.",
+          "published": "2026-12-10T17:17:40+00:00"
         },
         {
-          "title": "Épinglé par Mediapart, Jean-Luc Mélenchon dénonce une «campagne d’accusation d’antisémitisme» et plaide une «erreur»",
-          "link": "https://www.lefigaro.fr/elections/presidentielles/candidats/epingle-par-mediapart-melenchon-denonce-une-campagne-d-accusation-d-antisemitisme-et-plaide-une-erreur-20261209",
-          "source": "Le Figaro",
-          "summary": "Accusé d’avoir partagé sur ses comptes Facebook, depuis juin, plusieurs publications antisémites, complotistes ou issues de l’«extrême droite», le leader insoumis se dit «triste» que le journal en ligne se livre à de…",
-          "published": "2026-12-09T23:40:17+00:00"
-        },
-        {
-          "title": "La Fed relève ses taux pour contrer l’inflation, Donald Trump dénonce une volonté de « tuer l’économie » américaine",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/10/la-fed-releve-ses-taux-pour-contrer-l-inflation-donald-trump-denonce-une-volonte-de-tuer-l-economie-americaine_6819857_3234.html",
-          "source": "Le Monde",
-          "summary": "Malgré les pressions du président des Etats-Unis, la Réserve fédérale a augmenté ses taux directeurs d’un quart de point, mercredi, et précisé que d’autres hausses risquaient d’intervenir en 2027 pour enrayer la hausse…",
-          "published": "2026-12-09T23:36:24+00:00"
+          "title": "Procès d’un enseignant accusé de viols à Bordeaux : Gilles Delignac condamné à vingt ans de réclusion criminelle",
+          "link": "https://www.liberation.fr/societe/police-justice/proces-dun-enseignant-accuse-de-viols-a-bordeaux-gilles-delignac-condamne-a-20-ans-de-reclusion-criminelle-20261210_ZAJOXTQZPVCGBCNB5JA2XSUQ5E/",
+          "source": "Liberation",
+          "summary": "L’ex-instituteur, jugé depuis deux semaines pour des faits de viols, d’agressions sexuelles et de voyeurisme, a été condamné ce jeudi 10 décembre par la cour criminelle de Gironde.",
+          "published": "2026-12-10T17:17:05+00:00"
         }
       ]
     },
@@ -234,88 +234,88 @@
       "label": "Veille technologique",
       "items": [
         {
-          "title": "Rivian transforme son R2 en robotaxi pour Uber, mais il faudra attendre 2028",
-          "link": "https://www.frandroid.com/marques/rivian/3359291_rivian-transforme-son-r2-en-robotaxi-pour-uber-mais-il-faudra-attendre-2028",
+          "title": "Données jamais effacées, alertes ignorées… la CNIL étrille le fisc après le piratage de la DGFiP",
+          "link": "https://www.clubic.com/actualite-643915-donnees-jamais-effacees-alertes-ignorees-la-cnil-etrille-le-fisc-apres-le-piratage-de-la-dgfip.html",
+          "source": "Clubic",
+          "summary": "La CNIL a rendu publique ce jeudi sa mise en demeure de Bercy après le piratage de la DGFiP. En pointant du doigt des données jamais purgées, des accès sans frontières et des alertes muettes, le gendarme des données…",
+          "published": "2026-12-10T17:42:00+00:00"
+        },
+        {
+          "title": "Euro numérique : un accord trouvé entre pays européens permet de lancer le projet",
+          "link": "https://www.clubic.com/actualite-643906-euro-numerique-un-accord-trouve-entre-pays-europeens-permet-de-lancer-le-projet.html",
+          "source": "Clubic",
+          "summary": "C'est peut-être le véritable acte de naissance de l'Euro numérique. Un accord vient en effet d'être scellé au plus haut niveau européen pour lancer le projet.",
+          "published": "2026-12-10T17:31:00+00:00"
+        },
+        {
+          "title": "L’imprimante Qidi Q2 perd 120 € pour découvrir l’impression 3D avec un caisson chauffé",
+          "link": "https://www.frandroid.com/bons-plans/3360511_limprimante-qidi-q2-perd-120-e-pour-decouvrir-limpression-3d-avec-un-caisson-chauffe",
           "source": "Frandroid",
-          "summary": "Rivian transforme son SUV R2 en taxi autonome réservé à Uber, avec un lancement prévu en 2028 à San Francisco et Miami, puis dans 25 villes, Europe comprise.",
-          "published": "2026-12-09T23:21:51+00:00"
+          "summary": "La Qidi Q2 est une imprimante 3D fermée, avec laquelle vous allez pouvoir matérialiser toutes vos envies. Elle se retrouve à 379 euros sur Joybuy au lieu de 499 euros.",
+          "published": "2026-12-10T17:24:00+00:00"
         },
         {
-          "title": "TF1 et M6 retentent la fusion : qu’est ce qui a changé depuis le premier échec de 2022 ?",
-          "link": "https://www.frandroid.com/culture-tech/3359321_tf1-et-m6-retentent-la-fusion-quest-ce-qui-a-change-depuis-le-premier-echec-de-2022",
+          "title": "J’ai essayé le Volkswagen ID. Cross : enfin un petit SUV électrique abordable qui coche toutes les cases",
+          "link": "https://www.frandroid.com/marques/volkswagen/3358005_jai-essaye-le-volkswagen-id-cross-enfin-un-petit-suv-electrique-spacieux-dynamique-et-abordable",
           "source": "Frandroid",
-          "summary": "Bouygues, TF1 et RTL Group ont signé ce mercredi 9 décembre 2026 un protocole d'accord pour que TF1 rachète M6, valorisé 1,9 milliard d'euros. Un premier projet de fusion avait été abandonné en 2022, face aux exigences…",
-          "published": "2026-12-09T23:07:22+00:00"
+          "summary": "On peut dire que Volkswagen aura été particulièrement actif sur le marché des véhicules électriques cette année. Après sa très attendue ID. Polo, le constructeur allemand nous a laissé essayer l'ID. Cross. Un SUV urbain…",
+          "published": "2026-12-10T17:18:11+00:00"
         },
         {
-          "title": "7 250 mAh en Chine, 6 120 mAh chez nous : pourquoi le Xiaomi 18 perd près d’un sixième de sa batterie en passant la frontière",
-          "link": "https://www.frandroid.com/marques/xiaomi/3359305_7-250-mah-en-chine-6-120-mah-chez-nous-pourquoi-le-xiaomi-18-perd-pres-dun-sixieme-de-sa-batterie-en-passant-la-frontiere",
+          "title": "Le Xiaomi 18 est officiel : aussi performant qu’un 18 Pro, mais moins cher et plus endurant… en Chine",
+          "link": "https://www.frandroid.com/marques/3360915_le-xiaomi-18-est-officiel-aussi-performant-quun-18-pro-mais-moins-cher-et-plus-endurant-en-chine",
           "source": "Frandroid",
-          "summary": "Alors que Xiaomi officialise une batterie massive de 7 250 mAh pour le Xiaomi 18 en Chine, la version destinée à l'Europe devrait se contenter de 6 120 mAh. Une cure d'amaigrissement sévère qui ferait reculer le futur…",
-          "published": "2026-12-09T22:47:04+00:00"
+          "summary": "Xiaomi vient de lancer en Chine le Xiaomi 18, un smartphone compact de 6,4 pouces doté d'une batterie de 7 250 mAh. D'après le code d'HyperOS, la version internationale attendue début 2027 n'aurait que 6 120 mAh.",
+          "published": "2026-12-10T17:17:18+00:00"
         },
         {
-          "title": "Claude lance Explore pour piocher dans les créations de ses collègues, mais sa vitrine publique boude la France",
-          "link": "https://www.clubic.com/actualite-643684-claude-lance-explore-pour-piocher-dans-les-creations-de-ses-collegues-mais-sa-vitrine-publique-boude-la-france.html",
-          "source": "Clubic",
-          "summary": "Anthropic vient de lancer Explore, une nouvelle page de Claude qui permet aux entreprises de partager les artefacts conçus par leurs salariés et de les adapter. Une version publique existe aussi, mais elle reste…",
-          "published": "2026-12-09T20:14:00+00:00"
-        },
-        {
-          "title": "Le Bitcoin rebondit extrêment fort et dépasse à nouveau les 50 000 dollars",
-          "link": "https://www.clubic.com/actualite-643672-le-bitcoin-rebondit-extrement-fort-et-depasse-a-nouveau-les-50-000-dollars.html",
-          "source": "Clubic",
-          "summary": "Y aurait-il un début de retournement dans le Bitcoin ? On dirait bien, avec la trajectoire de l'or numérique ces 24 dernières heures.",
-          "published": "2026-12-09T18:52:00+00:00"
-        },
-        {
-          "title": "MaPrimeRénov’ ne financera plus les travaux au coup par coup",
-          "link": "https://www.clubic.com/actualite-643675-maprimerenov-renovations-globales-cee-pompe-a-chaleur-budget-2027.html",
-          "source": "Clubic",
-          "summary": "Si vous voulez installer seule une pompe à chaleur ou retirer votre cuve de fioul, vous obtiendrez désormais votre aide par les certificats d'économies d'énergie (CEE), payés par les fournisseurs d'énergie. Depuis ce…",
-          "published": "2026-12-09T18:30:00+00:00"
-        },
-        {
-          "title": "La hausse des prix mémoire touche-t-elle à sa fin ? Les puces commencent enfin à baisser",
-          "link": "https://www.clubic.com/actualite-643660-la-hausse-des-prix-memoire-touche-t-elle-a-sa-fin-les-puces-commencent-enfin-a-baisser.html",
-          "source": "Clubic",
-          "summary": "Espérons que l'accalmie observée depuis quelques jours soit le signal d'une baisse sur le long terme.",
-          "published": "2026-12-09T17:46:00+00:00"
-        },
-        {
-          "title": "Près d’un million d’études mises en ligne sans relecture en un an : la science croule sous les prépublications",
-          "link": "https://www.numerama.com/tech/2396625-pres-dun-million-detudes-mises-en-ligne-sans-relecture-en-un-an-la-science-croule-sous-les-prepublications.html",
+          "title": "Design italien, techno Huawei : l’étrange plan de Stellantis pour sauver Maserati",
+          "link": "https://www.numerama.com/vroom/2398029-design-italien-techno-huawei-letrange-plan-de-stellantis-pour-sauver-maserati.html",
           "source": "Numerama",
-          "summary": "Plus de 900 000 études devraient avoir été mises en ligne sans relecture par les pairs en 2026, selon une analyse de la revue Nature. C'est deux fois plus qu'en 2022. Portée en partie par l'IA générative, cette vague de…",
-          "published": "2026-12-09T17:45:00+00:00"
+          "summary": "Stellantis vient d'officialiser l'alliance de Maserati avec le constructeur chinois JAC et deux structures liées à Huawei, pour électrifier un nouveau Levante attendu en 2028.",
+          "published": "2026-12-10T17:15:00+00:00"
         },
         {
-          "title": "6G en France : les opérateurs estiment le déploiement à au moins 5 milliards d’euros, sans compter le prix des fréquences",
-          "link": "https://www.clubic.com/actualite-643663-g-en-france-les-operateurs-estiment-le-deploiement-a-au-moins-5-milliards-d-euros-sans-compter-le-prix-des-frequences.html",
-          "source": "Clubic",
-          "summary": "Avant que son sigle n’apparaisse sur l’écran de nos smartphones, la 6G va nécessiter des milliards d’euros d’investissement. Les opérateurs français commencent à chiffrer cet effort, auquel il faudra encore ajouter le…",
-          "published": "2026-12-09T17:30:00+00:00"
-        },
-        {
-          "title": "200 Go en 5G et 40 Go à l’étranger, voici le forfait coup de cœur de Sosh",
-          "link": "https://www.frandroid.com/bons-plans/3358931_200-go-en-5g-et-40-go-a-letranger-voici-le-forfait-coup-de-coeur-de-sosh",
+          "title": "Quel hub USB-C choisir pour votre PC portable ou MacBook ?",
+          "link": "https://www.frandroid.com/guide-dachat/673800_meilleurs-hubs-usb-c-pour-votre-pc-ou-macbook",
           "source": "Frandroid",
-          "summary": "Sosh propose son Forfait Voyage 200 Go 5G à 15,99 euros par mois, avec 40 Go utilisables dans plus de 145 destinations. L'offre est sans engagement et réservée aux nouvelles souscriptions.",
-          "published": "2026-12-09T17:25:00+00:00"
+          "summary": "Si vous achetez un PC portable, il y a fort à parier que celui-ci propose un ou plusieurs ports USB-C... et peut-être rien de plus niveau connectique. Voici notre sélection des meilleurs hubs (ou dongles) USB-C.",
+          "published": "2026-12-10T17:13:07+00:00"
         },
         {
-          "title": "24 heures avec le Muse Charm : comment le Tamagotchi-agent IA de Meta veut nous libérer de notre smartphone",
-          "link": "https://www.frandroid.com/marques/meta/3358421_24-heures-avec-le-muse-charm-comment-le-tamagotchi-agent-ia-de-meta-veut-nous-liberer-de-notre-smartphone",
-          "source": "Frandroid",
-          "summary": "Meta a glissé son agent IA Muse dans un gros Tamagotchi à écran OLED, vendu 299 dollars aux États-Unis. Je l'ai acheté à New York, deux jours après l'arrivée de Muse en France, et après 24 heures dans ma poche, je suis…",
-          "published": "2026-12-09T17:22:54+00:00"
-        },
-        {
-          "title": "Ce centre névralgique de la NASA a perdu 40 % de ses équipes : la sécurité des missions est menacée",
-          "link": "https://www.clubic.com/actualite-643621-ce-centre-nevralgique-de-la-nasa-a-perdu-40-de-ses-equipes-la-securite-des-missions-est-menacee.html",
+          "title": "Loewe dévoile un téléviseur OLED sur mesure qui redéfinit le luxe à la maison",
+          "link": "https://www.clubic.com/actualite-643912-loewe-devoile-un-televiseur-oled-sur-mesure-qui-redefinit-le-luxe-a-la-maison.html",
           "source": "Clubic",
-          "summary": "Le centre Goddard de la NASA, berceau des télescopes Webb et Roman, est sorti fragilisé des coupes budgétaires de 2025. À tel point qu’un nouveau rapport commandé par le Congrès avertit que la sécurité et la réussite de…",
-          "published": "2026-12-09T17:22:00+00:00"
+          "summary": "Le fabricant allemand propose deux tailles d'écran, six finitions d'aluminium et trente pieds différents, soit 360 configurations possibles. Les prix quant à eux, sont réservés au portefeuilles les mieux garnis.",
+          "published": "2026-12-10T17:10:00+00:00"
+        },
+        {
+          "title": "2,9 Wh et 1 mL par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
+          "link": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
+          "source": "Next",
+          "summary": "OpenAI annonce une consommation moyenne de 2,9 Wh et 1 ml d’eau pour une requête à ChatGPT ou Codex, et 11 ml de plus en prenant en compte l’eau associée à la production d’électricité (aux USA). Les chiffres sont des…",
+          "published": "2026-12-10T17:09:20+00:00"
+        },
+        {
+          "title": "Cette imprimante HP Smart Tank 6005 passe sous les 200€ chez Amazon, encre incluse jusqu'à 3 ans",
+          "link": "https://www.clubic.com/bons-plans-643867-cette-imprimante-hp-smart-tank-6005-passe-sous-les-200-chez-amazon-encre-incluse-jusqu-a-3-ans.html",
+          "source": "Clubic",
+          "summary": "À quinze jours de Noël, une imprimante qui n'oblige pas à racheter de l'encre peut faire un cadeau utile pour un foyer, un étudiant ou un télétravailleur. La HP Smart Tank 6005 est à 199,99 € chez Amazon, soit 23 % sous…",
+          "published": "2026-12-10T17:05:00+00:00"
+        },
+        {
+          "title": "Voici la meilleure montre de sport de l’année – Frandroid Awards 2026 avec Navimow",
+          "link": "https://www.frandroid.com/produits-android/3357987_voici-la-meilleure-montre-de-sport-de-lannee-frandroid-awards-2026-avec-navimow",
+          "source": "Frandroid",
+          "summary": "Parmi les montres de sport testées par Frandroid, la Coros Pace 4 Pro se distingue en recevant le prix de la meilleure montre de sport de 2026 lors des Frandroid Awards avec Navimow. Voici pourquoi.",
+          "published": "2026-12-10T17:04:00+00:00"
+        },
+        {
+          "title": "Avis Revolut : en 2026, est-ce la meilleure banque en ligne ?",
+          "link": "https://www.frandroid.com/services/banque-en-ligne/701309_revolut-notre-avis-sur-cette-neobanque",
+          "source": "Frandroid",
+          "summary": "Avec un écosystème entièrement tourné vers le dématérialisé et toujours un coup d'avance sur la concurrence, Revolut a su convaincre des millions d’utilisateurs dans le monde. En 2026, Revolut est-elle toujours la…",
+          "published": "2026-12-10T17:03:08+00:00"
         }
       ]
     }
@@ -325,18 +325,270 @@
       "label": "Actualites diabete",
       "items": [
         {
+          "title": "Type 1 diabetes can't slow down this marathon runner",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjRQOE05Mzg5aFFiTEFUbE9zYVV1TWFpUWhFdFUwcDZHcjU3OWlONmo5b0N2TkpxZ3NlbjJDVUh5ZGhsTEVsMDRXVVk2czBNNjJFNlZMN29zQ1JhZnJkR3N4N21FTHJoaVdTSmJsQXNUXzBZT29xTU5SUXRaR0EzTlN5M29tNTVjZTR3OUdRYkdHXzdjdlFiSjJuazM0cHMwb2NUVDNoV3VMUXhLZE5DalpzdTBON1BX?oc=5",
+          "source": "The Palm Beach Post",
+          "summary": "Type 1 diabetes can't slow down this marathon runner The Palm Beach Post",
+          "published": "2026-12-10T17:05:00+00:00"
+        },
+        {
+          "title": "Undiagnosed Type 2 diabetes can ruin lives, careers",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM0xZTS02azBIdUZZdWwzbFdEcEktOEMxbU9JSFRCcWFxX1FnUXdtR1FGdTZ0THk2Q3dtdUhCX2ZqTWNxSFRxMVdVd0dzYTJOVmR3bjN1WVd6cGlUcXR5MFNDRmtuanBfc1JncTlsWEhuX2hOTTJuUEhhNWExSWsydzRpMkRsYXZzYXYxeEo0Zk5JRnFyT2FR?oc=5",
+          "source": "Your Valley",
+          "summary": "Undiagnosed Type 2 diabetes can ruin lives, careers Your Valley",
+          "published": "2026-12-10T16:59:53+00:00"
+        },
+        {
+          "title": "Ankle-brachial index alone misses artery disease in diabetic foot ulcers",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLWVVbXY3UTdUVmdlZExyUElvSUtLb2Z2cm00ajFnSnAxdG1TRV9BNnhmaVVBWGF3RmFHR2tkUmRERnFPM19jUG1nbU5BNlAxZnNHT0dTLXdwelJUTTZhdTY2bWtxMkxqVWQ1bmczaGp5MWdjNGVscVREVUEyX3F4dkpyeEZxRHcxYzBkRk9ZcXk2V3Bfcm1zakhoTFJ0QQ?oc=5",
+          "source": "Bioengineer.org",
+          "summary": "Ankle-brachial index alone misses artery disease in diabetic foot ulcers Bioengineer.org",
+          "published": "2026-12-10T16:50:26+00:00"
+        },
+        {
+          "title": "Diabète et MRC – 6 messages clés de l’ADA 2026 pour les MG",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHhIcVYwMU82STd6WHVSTUZCRk1ZeG1La2tLSFhpczJYM0wwVGNTOHREV0NYSWdsQ1hoNjJWZEhaTGpIa2MwbmF0NEtNZzB3WmNSZHVwTHNtRVpVTU1QTnRvWXVtUHpKUEwzbm11YnZDWjlMaDFtdmotTm1fOHpVbG1DeGhrVjBGUXo2Si1CREV4RVFQZ1VvVEpoYktZS2VOb1lMMQ?oc=5",
+          "source": "Univadis",
+          "summary": "Diabète et MRC – 6 messages clés de l’ADA 2026 pour les MG Univadis",
+          "published": "2026-12-10T15:46:35+00:00"
+        },
+        {
+          "title": "Juneau among 14 SEARHC locations awarded for blood pressure and diabetes care",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS0JCSUhkXzh1d0VURnYycmMxVU9kZm10djQ1SXdYTmlYNngxN1BzZGltTmEyNFRsejhlQUNtSHNobF9JeHQwRUhFdzc4TGxaQWpZdldkbEZ3dGp4el9oVHVLTnRlc25BWm1yN2plRVdjMEpESmVuYTc5ZDltemRWQmd3SDdCY3I0YVJVbE43WUlFZ1lWQl9abTl3RG1wNzlBZkNmcTZ4cVNHaEJ2WTFQTlNqUEV3UnlKSVE?oc=5",
+          "source": "Juneau Empire",
+          "summary": "Juneau among 14 SEARHC locations awarded for blood pressure and diabetes care Juneau Empire",
+          "published": "2026-12-10T15:31:45+00:00"
+        },
+        {
+          "title": "Walking alone falls short: New exercise guidelines for type 2 diabetes",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcXZuOW9zVVlxeDlnanZacFhjenZ3eGJtQXZfN0ZSSnhSNGRYeDNzYW5RUXM0Z281YUQ0WWtDWi16bldYU2YtU3NFeUZCQU12cWFiVkZRVTdoQlY1YUtPNFZibG5JRXQyMVU3bXRKZFAtNDhFVFBwUUtFa291X0RGRg?oc=5",
+          "source": "Medical Xpress",
+          "summary": "Walking alone falls short: New exercise guidelines for type 2 diabetes Medical Xpress",
+          "published": "2026-12-10T15:30:02+00:00"
+        },
+        {
+          "title": "Southmead Hospital is first UK site to recruit a patient to international diabetes study",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOODRFNFNqNWljTm9HakZMYzFnWTQ2ZlpGaGNKdl9HUFN2RUdlQTlqaWtqWGQzcWdwVmZoWFlxbnEyN2RhNnQ4SFctWkQxSmN1MVdxVFhRekpNbDVpVGFrMmstazJFMk1FVTBMVjAtWXBiSTNwNUpVVEZoS0tTNlhHdER3R2xzb2ZPaktabTFidW0taE1aaXZDSFlMR1hnb05vZEFPTThyVUYyT29vR08tTlFvVUhpYzBt?oc=5",
+          "source": "The Diabetes Times",
+          "summary": "Southmead Hospital is first UK site to recruit a patient to international diabetes study The Diabetes Times",
+          "published": "2026-12-10T15:22:21+00:00"
+        },
+        {
+          "title": "Fasting Blood Glucose in Young Adulthood and Worse Midlife Cognition",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUVd5d2paVnRZb3BSMkVPSE1yVGNIUzY2QUV4aVJsb3FNcElsZUVzeVV3VGIxekNOSnYtbXoxMmNCWHpsNk82NW4xQzNzaHJpbWphWTJKU2pHSjFOby1zTzJIWkJhRkhpMjBDQ3hpenVjOWl0UWtUOWpZS0h5bXd1Z2k2dThCakZrbWxtNWhmOS0xYUxHeTRPLUIwME9WcDFqS2UyMmN1Sm9fb1ZhOHM1VQ?oc=5",
+          "source": "EMJ",
+          "summary": "Fasting Blood Glucose in Young Adulthood and Worse Midlife Cognition EMJ",
+          "published": "2026-12-10T15:11:26+00:00"
+        },
+        {
+          "title": "Hypertension, diabète : les risques liés aux colorants et aux contaminants alimentaires pointés par deux études",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORk9pbDBnMVJiOEN2SUEwSW1hWUU0cWlxSzI4NnpYV1Vhbjg2OUR4LW1hMEM2akx2NjctRVNxSTRPT1pnZ2Zvc2dPd3l2cUVFd1pvQUpELUVJUXpkbmk4Nk9sRTdZRTB4SkU1WU5QcjI2M3RJbmtVanZfbzNDd2o5ZWVubnY4NTJuZlNOeDdIczF0V0ZzSXNtdU9MbFZiM3htOXluNDdORVVlUzJ3eUo5aXNqejJYM2dpMzNLQjJlZVkyZkdHem9TZ2ktaHBkRnJHT1E0QXhLeEREQmQ0aG9TcFVUaGFtUEE2Z3FSZ2pZMTRNdWM?oc=5",
+          "source": "Outre-mer La 1ère",
+          "summary": "Hypertension, diabète : les risques liés aux colorants et aux contaminants alimentaires pointés par deux études Outre-mer La 1ère",
+          "published": "2026-12-10T15:00:02+00:00"
+        },
+        {
+          "title": "More muscle lowers risk of diabetes, stroke: Study",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObDRueTYwb0dFaG5tV0VPOUN3dW1fNVV4WDhlWVpxNkZnUF85cElrXzdnNkxlX1JqTWl6X0tqT0ZoTTZCNVl1NEM4czZPdVl1ZDQxS0VGOXptOXN4bkpTcXhkdnFIU3prOGNjUzBhRWtyR0ZZYTVFc0lOYjEzajRyenNxZFc0REVJX2UzSFphV3F0SWlQMHctOGR0ZDBQZU44dmowUFNvQ2dmWWM0R1HSAbQBQVVfeXFMTTBDWDlsREZUcmgwMmNFR3hXM2dwQ2tXSEhKdTZ2Q2hzV1c0dGdWZWNQMWJ1cEMteTQ3QXB5SWpyRGJ3Y1d2SjZCQ1FwSE9VZDN0RjBLb3ZaU2VHQ0JOczJ0WkJqcjVjOWlONzZpeG1QZHpwNFJwajdvNGhwc3RTaTVtTkM5R3dBMmd3MWVnc2xRU3c3Ul9sTTNXWlVrcWZQdjJYXzhvLWd4N2wwQlJwZDNDSG5I?oc=5",
+          "source": "The Hindu",
+          "summary": "More muscle lowers risk of diabetes, stroke: Study The Hindu",
+          "published": "2026-12-10T14:54:58+00:00"
+        },
+        {
+          "title": "Personalised app-based coaching reduces gestational diabetes in high-risk pregnancies, international trial finds",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZnpPejJvR1hXNGtlYWFvb3FnYkdrVWxnWXo3N3B2Ylg4d3B3bDJVNXM5akhxRVVnOHZLVDY5V3Vyc1I3QllEelBhODNhbGNnb2tOOF9qTkw5M05PVzhLdFpyaXYzZ0NtUHlTRXB1bHd5R1lTQU43Tjc1TC1NYUpwYnhxUE5OcUZqbEs1Q0FyQXZ0TmNXVnJtRm1XYUdmaVFUaEkxaWY5enVGT2RRdmJGaXBtSW8xUjF3Qk9XdGQ3QXJXMEx4a0xMdTEyRkZIWFp4cm1HU0V4WQ?oc=5",
+          "source": "The Diabetes Times",
+          "summary": "Personalised app-based coaching reduces gestational diabetes in high-risk pregnancies, international trial finds The Diabetes Times",
+          "published": "2026-12-10T14:37:25+00:00"
+        },
+        {
+          "title": "GLP-1 Users Had 22% Lower Odds Of This Serious Health Outcome",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZFV1eVcwZDBxLU90T0J6aThlenRWY0ZIMjBhaEM5Yk1BTFFWdTJibDFwUjg0RWp3VDBzamowZjdWZ1F4Ujl5QzlkZlFVWlZfZ3RWeWh1dllaZ0d4Tmc1NXVaZ0dxVlpTWVE5YV8xTXA2c0hKUDU3N3Q5OWhJYTdPTVNFVjBqX09ULUVWQVB1MDlxSzZSN1pQWXdYVHR5MU9z?oc=5",
+          "source": "MindBodyGreen",
+          "summary": "GLP-1 Users Had 22% Lower Odds Of This Serious Health Outcome MindBodyGreen",
+          "published": "2026-12-10T14:28:27+00:00"
+        },
+        {
+          "title": "Have diabetes? You may qualify for a paid heart health research study in Stephenville",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMXBHR29tcHJncEktaUFDRXVaU2gtelVYSkhrS3ZIQlE4NmhWcWY3dFdaLTRrWUExU0dlYmlLUUpnQWtKTXBUQVNqaGtzT3NzWk1iLXg4NkRseWhoVG5Hc0NNVlFTdGRvSUxjSE1wWU4yUzlCbUE0WTdBVnRxbEd5NWlrRnZQV1BPSUdvajNsdFhUWXhNUzVBeS1jZ09qWG45Ni00NzBjWkkySW5XX3NyWG16YWw1ekZfQ09JVzY1YXJvUTBLRFE?oc=5",
+          "source": "Beneath the Surface News",
+          "summary": "Have diabetes? You may qualify for a paid heart health research study in Stephenville Beneath the Surface News",
+          "published": "2026-12-10T13:44:08+00:00"
+        },
+        {
+          "title": "What the bathroom scale misses about diabetes and stroke risk",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYW15d2dYUEEzY1ZPMnNCblFTTmJwRmlYRHF2cDFIZkp5c1I4QjVIYWNPeG9ZYms5bGNPQUxZeklxWk5zRGxrUXV0T3RPMEsxSjAxSGxYei10Y0dYdGtsaXZseFJ5ODQ5bjNJMVpUMC1XaXU2cG85RFpiQm9SS1pYaVhiNDJRUC1rRHZzXzhKenMtb3doajJZ?oc=5",
+          "source": "Earth.com",
+          "summary": "What the bathroom scale misses about diabetes and stroke risk Earth.com",
+          "published": "2026-12-10T13:19:00+00:00"
+        },
+        {
+          "title": "Bile acid sensor and epigenetic reader jointly protect insulin cells in mice",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSTRwVDJod3EwWS1McUZWeU9MaVNXUGJ0em5sNUh0NERTdE9qMzA0NHdRUXBnSVdGN1FrLVdLcTRjSWtOSlFUNVYtdE1xWXhoeGUwYWRTSENOSnRROVFXZ2RScGdQOGcyUWpoOVVBbk5FM25ZWGtyX0NnOTVReUwyd1pxYWhDMGVXVFQwRkh3NXFaU3ZCc29aTWpicng5b3VTQUJJ?oc=5",
+          "source": "Bioengineer.org",
+          "summary": "Bile acid sensor and epigenetic reader jointly protect insulin cells in mice Bioengineer.org",
+          "published": "2026-12-10T12:35:46+00:00"
+        },
+        {
+          "title": "Muscle's Protection Against Diabetes, Stroke Risk Has Gone Unappreciated, Study Says",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOclFYX2RUOElqQ0hBcjdubnNYb1FQd0lkcjdRSlBpajMzZWJESEhmM1FlQUN4YjNIb0ZQWG1pd1ZRbzlZN2RiUXlTT015M3VYS2lqeE81d2Q4MkhicW91bkVteUl4Y1pVNjN3aUNZQkFtNzVfNElBZW9KclBjekRrM09SWVlCZzdPUjl3b05iTHYySmNGSWNGam5yMVFNcGRJZExOa2tNMlhlTzR4SWROdS1sNGVUSFVfVDg2Q1gtc0dJMjdKa0hPWnJzeXZXY24wd290ZTNyemE?oc=5",
+          "source": "U.S. News & World Report",
+          "summary": "Muscle's Protection Against Diabetes, Stroke Risk Has Gone Unappreciated, Study Says U.S. News & World Report",
+          "published": "2026-12-10T12:24:06+00:00"
+        },
+        {
+          "title": "MHRA issues insulin pump safety guidance following reports of serious harm",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc2VOd3AzMnpwZG00WVJpZnNlVUF5NUwzY2dLTUNiNGg5djRNd3FSQTkyVG0tX25md1ZvOUxJeldZYmhwYWRuN3R2VHRlM2llVXZWeWF2SHpqRVBPaDF1WGtjZXJCdE1xYTNRMm9CYWd2dmIxdUJFWXJrcUJhQmhIZkxhT0xXRUM1WmZlOGxGQlBJVU1xelVGLUVmZlFtUDRoR1FoZFRYZXpvTFZlSDRWdG9BQ2dIY2JNbWg0UnZRQTNzUVlfV1pDeXh2clpWeDUtMF9SOFNWUFJIb0E?oc=5",
+          "source": "www.thepharmacist.co.uk",
+          "summary": "MHRA issues insulin pump safety guidance following reports of serious harm www.thepharmacist.co.uk",
+          "published": "2026-12-10T12:16:51+00:00"
+        },
+        {
+          "title": "David Kerr on food as medicine, CGM and diabetes care after discharge",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVXl5T1d0MXI1R2NWQ3k2b0RySXRtY0dzeEhHZ0Z0bXRCTTUzNzJtY0c3ZTdkQTV3bVVfWWRYSVI2S1EyMUNGU2hIcWlxZVdtSEphQVJzUTcza2VySjJ2TXhQTjRqa2pmLTR1aWpqQzQ1ZE5fQzVsblA1ZkhkYlhSTW9Dc3N2UTJ5ZHB0M3luUTh6VHozSEJwdFBuY2FLU0dyd2hsZ1NJSzFqM1J2OGN4Z09Wdw?oc=5",
+          "source": "Managed Healthcare Executive",
+          "summary": "David Kerr on food as medicine, CGM and diabetes care after discharge Managed Healthcare Executive",
+          "published": "2026-12-10T12:05:27+00:00"
+        },
+        {
+          "title": "Liver Complications Second Most Common in Type 2 Diabetes at 5 Years",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTmFBZXNQMDRPSXF4TE5RQTJYOXMxeXFKV21UMzRxYldwbEJHUFlibGlMR2g4eGhQU01RcUNZenllZGhQWDdoTTAzcHl0aHQ0LWg5RndJX3E3bjZoZWp1NFN3d25abTBvVG5xMFhfOC1fa3pMOFVtWG1KNFNIaUctRmFZTDdvWW1aREptMl9aX3pndUdoSjlCMjh3bWg1aUNILVB6S0dwdlBfQQ?oc=5",
+          "source": "Medscape",
+          "summary": "Liver Complications Second Most Common in Type 2 Diabetes at 5 Years Medscape",
+          "published": "2026-12-10T12:00:36+00:00"
+        },
+        {
+          "title": "Chronic Urine Retention Rare in Long-Standing T1D",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN3VxTzZISnNEU1RYUmxiTFJJaWZFSUt1SDRoSHhNRy11R2RzeW16WGVzdFZGQUU3NERYOFBjeV8zb29qbFBpUTI5TGM3aVpCYXItNFZEV1I4Rl9iWHg4amdDZTVmUjdKRXN5eHp0c0pPOTJHQk1OUmxqVDZ4cW1IQXBIN3VLS0dJdE9yN3YzaVlIT3hGaXlESTdwa2ExR0Z3eDBqWFRxb21Sdw?oc=5",
+          "source": "Medscape",
+          "summary": "Chronic Urine Retention Rare in Long-Standing T1D Medscape",
+          "published": "2026-12-10T11:28:28+00:00"
+        },
+        {
+          "title": "Managing diabetes year-round: Stay health-focused through holidays",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjVfT3lwREhWNEpjaHBkY24yLVhucDc5ejdWY2RhbzdaUkZoRnBZbU1zdUo2dGpiNmUwc28zdlNodDB6LS1FWF9xV2hwcHNqdU5mWmxnOUR4X0RYT1JjbEZDYkZTQ20xUzM2MXVnLWdNOWFjMzdJWm5PQkkzR2pqaXdnMlM2bC1vX0xqay1vSmtzZDZxbkZ3ejFhQlhYdGl4UVA0eXNtdlE4U0dVSGpVbVZMTlF6Z1pUMTFB?oc=5",
+          "source": "Observer-Reporter",
+          "summary": "Managing diabetes year-round: Stay health-focused through holidays Observer-Reporter",
+          "published": "2026-12-10T11:27:01+00:00"
+        },
+        {
+          "title": "Poor Glycemic Control Alone Shouldn't Delay Cataract Surgery in NPDR",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS21ldUMxZndJbmZJdmFzVTJTaGVXVEd4dkwtb1R3OTZNMkNuTjhQQXRrdXlxUlItZTlHMmxQam5BdDRKeTZfV2R3OFhpQzlMQjVaOUhJc21QVnlLYXB2VVBnWlVLRXhHZDh1T3VMeU5CZV9wOUFqdjAyVjBCejRTQVlUcWpCTjdjcDlGcUdCMnhmcWlzbXktVlJKMzZ1YzlLX2YxdTRFRW95NEF3cFc5RnUxZzk?oc=5",
+          "source": "Review of Optometry",
+          "summary": "Poor Glycemic Control Alone Shouldn't Delay Cataract Surgery in NPDR Review of Optometry",
+          "published": "2026-12-10T11:05:43+00:00"
+        },
+        {
+          "title": "FDA Approves Novo Nordisk's Ozempic Pill in Higher Dose",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYmRFdVl3RzI3cUVxOHFzZjNYazdBamUxOXc5aG5rMU02YzhMQklMV2h6ZEV5M05fa2dpdS0xTGFCRnMyZ1lSeXQwRXRXazdyR00wb2V2Z0R5UkRWSUNSZjJDWGMzbThteTU2UW4zRi0zZWdnOTVYbXE1MU9uelM0bXF3dw?oc=5",
+          "source": "Drug Store News",
+          "summary": "FDA Approves Novo Nordisk's Ozempic Pill in Higher Dose Drug Store News",
+          "published": "2026-12-10T11:00:18+00:00"
+        },
+        {
+          "title": "Une étude de Novo révèle que les personnes atteintes de diabète de type 2 privilégient la fréquence la plus faible d’injections d’insuline",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUWtyeV9lN0NkVkdsc3VVbkJqdVNsWURqTjZ4cEZHb0QwdWtfVTNVNzZtQTRJTjlETnI1dXNkcTBvZy1wTlppMEtvZHZFV2wwd1V6RVNIU2t3TUdfLVlPN2R6LW9IWEIzSEltcW1NMEMzNGt5Y3JUdTdiZXNkTkg5ZE1BZ21IektGeVZtVTNBVXZmb2RtQnM3QnVfX1VqNF9DZU9TVmtIUzJranptUkZ6VXRyN2p0cUR1c1lRUTZmNE9icEIzc2VYZWI1RlJSeC1tTEFIbmo4aUl2THcyNmhabS1JMVdGRXNrdDczcEZrSWpSV2c4Q28wZWlVNjFlaWhXZWZF0gGIAkFVX3lxTE1ITGV1YmlyTFdVUkN3MGp5MFg2akRrM1NkLVpXdjQzUnFVamoxU2FRdzV1WTRIS3pwbWZyMVYybWt5NkVNRERiS1NobndfMXFuY2MtcFNOZmpodVVWelVmQWdMSnMwNF9Xc3EtcERXV3Z1X1hvaXBFaHBSSVVBNUVDNFh4NnlCYTUySGxENXJPVFhWa2g3ejFObTFRUDVtbmJRbnVQeW02eEZINlZpdHZ5N2JZMHp0S0wxeGhYNzR2cmkxeEhmeXZ5OHFNV1prZEpDajZKUXRXYmRJNTBhX2xPd01DVmZDOW5QRVZ5a1A0aVVzN2xvZml5Y3VwOWtIWVhYMWNNSUROcQ?oc=5",
+          "source": "Demócrata",
+          "summary": "Une étude de Novo révèle que les personnes atteintes de diabète de type 2 privilégient la fréquence la plus faible d’injections d’insuline Demócrata",
+          "published": "2026-12-10T10:56:30+00:00"
+        },
+        {
+          "title": "Western Trust first in NI to deliver new treatment to delay Type 1 diabetes",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUDl4cW1aN1R0NVNCclZLNlhnSXZyZGZjRzB6M25IRUIySmVCOFB3ZjhUQ0EteUU1a2ZpNTQtRlIwYjB5bWJ3TWFsQUR1c3l2cHg1Z3ZqT2g2RlRuazMzWmpRdE0xUzFBaEpfa1JfREdkM3FWY2RfZEFLMlNVaE1pX3kzZ05yVzZKY1dLVVFxVTBBSGdLY1lKY0NhY2hGcDNCczhjTw?oc=5",
+          "source": "Belfast News Letter",
+          "summary": "Western Trust first in NI to deliver new treatment to delay Type 1 diabetes Belfast News Letter",
+          "published": "2026-12-10T10:53:00+00:00"
+        },
+        {
+          "title": "Letter: Diabetes at Christmas",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY2wwODA1U2REOW5aR2ZzRVlHRkRzaF9WRmNzSFBGMHUtNVJvUUwyY2hXa0czdkFjMFlPMjBXUlhHNjRrSTBSa0pDeERVbjJCd1BoS3dmeG9BUXU0aGVJRWhjcFRTVksxYmRWN0pQZ0RWTDl0dU9aWkM3dEJZUC13UTNRWENoeDdkZFE?oc=5",
+          "source": "Crediton Courier",
+          "summary": "Letter: Diabetes at Christmas Crediton Courier",
+          "published": "2026-12-10T10:32:56+00:00"
+        },
+        {
+          "title": "Over Half of People 65+ Have Prediabetes. 5 Facts About Medicare’s Free Fix",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS0pzSlZkbzJxOGRNeFN6Sk5PTzFCLTYzNU5MclZXdUFMNTUtQzhlckZ5Wk5IV21oZ1d0Y2pMekYtcXhPSlVRTTJCVTNadlVSZW95dGFteFh4Mm9GVnlFLWVPajZJVUx1TzFyMDVucXUwU01ENGNFV01aeHM0WUNfNV9sWDlsWXBlYmNvcnVlMnZPU2RHaTBnejVuNm1VRUll?oc=5",
+          "source": "Money Talks News",
+          "summary": "Over Half of People 65+ Have Prediabetes. 5 Facts About Medicare’s Free Fix Money Talks News",
+          "published": "2026-12-10T10:30:00+00:00"
+        },
+        {
+          "title": "Pregnant With T2D: CGM Use Tied to Neonatal Hypoglycemia",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWVFFX2wzT2NUZVZvcjdkR2FWMmhReTRUc0lNYjltQVhiWVVVRHBCZDA1cGVKbEprZExjY3FhZjYySi1uTzRKZkNaeUJVN3Y5dlBHTFBOOE1uSUEzYjZKMXZnQzhHMF9OanE1S3pNVXQ5eS1CMVZaVEs5ZXRxS0xZU29wcUlncGhGelFDQk9fT05vV2NnSVJpQmNxY0lTSUYzdEUtZmREVWVzc0U?oc=5",
+          "source": "Medscape",
+          "summary": "Pregnant With T2D: CGM Use Tied to Neonatal Hypoglycemia Medscape",
+          "published": "2026-12-10T10:24:26+00:00"
+        },
+        {
+          "title": "Gene-centred framework redefines maturity onset diabetes of the young",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaEJrX2JzSXpySEp1SG15LXRJZFAzV2VvcWRzSGR2OXltZFBQVzhVZGdxNW9WTnQ3NTlNcmgxNHJvLXk0X0ZVUTE5Y0JURE9WQ3pveUppbmdyU01ZaVJRczBCTFRYV1F2eTk4cHlCenk1LWpUdXg1YVhCSG1GOU51aDdPQmc0THVKcWJlTTVsQTFFUG5wdTZGckhR?oc=5",
+          "source": "Bioengineer.org",
+          "summary": "Gene-centred framework redefines maturity onset diabetes of the young Bioengineer.org",
+          "published": "2026-12-10T09:30:26+00:00"
+        },
+        {
+          "title": "Une étude révèle une action non canonique de la metformine dans tous les modèles",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNODJhWUhXZUdBa1RpdUg0N1dIRWpoNzdnMXJDWWctUmJwUHg0OFAwS0NvRXFNY0lXOUcxT1RLanpWRG1LVFVfRnFFYkdGT205YnI1ZC1RMzZ4MVUwZExKQm5DSlRZMklkbFVSZWNaLWVHS29RNU9rSHJ0MlNNbWZ1RWQ3bFlYUTBJaE5uT1VlUHBnYmozVXVkc0dQUS1vSVFRTU5XTThB?oc=5",
+          "source": "Ma Clinique",
+          "summary": "Une étude révèle une action non canonique de la metformine dans tous les modèles Ma Clinique",
+          "published": "2026-12-10T09:20:22+00:00"
+        },
+        {
+          "title": "Abbott et des solutions pour une gestion plus efficace du diabète.",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZklwT2kwRGlhbjBOZmx4LVl2TndPaHA4NjduXzlFcWdZaTAtV2JWRGhkVDlKZ2haVHdxZ2ZSSjA2VEJhVHhsa2VxUC1iSDJJRmlham1ReUpYUVY5VWV1QWM5TXFJSzNINnVXTXdJdG5KdjNjN21kQmNLX1hUVW82WjNwbzdsa3V1ZGtOOXUyUEVCSlJyYUwwd1d3?oc=5",
+          "source": "Vietnam.vn",
+          "summary": "Abbott et des solutions pour une gestion plus efficace du diabète. Vietnam.vn",
+          "published": "2026-12-10T05:28:35+00:00"
+        },
+        {
+          "title": "Presence of Autoantibodies Can Predict Adult-Onset Type 1 Diabetes Years Before Diagnosis",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUHZmeWZVSFpGcHBNbDBMMDl1RjdDc25iSnRtajlRZUZPekM2aFJoMndyeEZnV19tTjJaOVQ4YVZRTkpMZ29SRGo1YmV2Tkp6dzdtWjZSclluQldSTEZjaVlfRVZFd0JyVmdrOEJhMFNNSzE1WXZ0TFZVUEkzdzdVRWJpYnRSTDhJNUhyRVBkU3VPcmRCeFBCQUstN0hkTFE2VmwxM3ZvTUdkeFRueWh4ek9HZ3R6Sm1sU0U5Y1ZrQzg0UWx1dkQ5VHRZbVludW4zM3I2UkhxNUVMdw?oc=5",
+          "source": "U.S. Medicine",
+          "summary": "Presence of Autoantibodies Can Predict Adult-Onset Type 1 Diabetes Years Before Diagnosis U.S. Medicine",
+          "published": "2026-12-10T05:04:35+00:00"
+        },
+        {
+          "title": "Isle accueille une journée sur le diabète : technologies connectées et méthodes traditionnelles en débat",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWDNkYTloZ2NwajBrazRtNTFXMnFGRFhSSzRIRmZxYkxwc3lsUlNCS1lQRlZnaE9ZbDdDdTh1VTlKVjJydHFSSGUtTzNKNUVPUWxpX3hHT1N0VE96OW5zQTFxdHhrcElnQkRUcEhhejNmQW1oNjlydUJicC11c1EyMmlwM0VGR0ZaaXZSXzM2R1NENHJRMFdoNHZCblhoajkwcWxQU19iclpQZnYtSTM1czdtc3RCcGgwdnBFby04WHVpWF9MeGViSFo4cmNDVlhlNXBtLURzSkE3WDBPb1VzN29JdVpSOUJnMS04N2YzNkZZVHM?oc=5",
+          "source": "Le Populaire du Centre",
+          "summary": "Isle accueille une journée sur le diabète : technologies connectées et méthodes traditionnelles en débat Le Populaire du Centre",
+          "published": "2026-12-10T04:26:00+00:00"
+        },
+        {
+          "title": "Study uncovers non-canonical metformin action across models",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVURDeGYtaXJ6T193QnhIa19RUkMxRFgwRGFhdU56OXMyN3lRbEZramRDR3AzQjdNd2hMckpwcGZGNTQzeWgydlVGUmdfdnZyWlRMMlRMa0FrRExIQ1R5YkxnQTdLLXFxNWF5ck1qcUliTDdacW1yVzBVdEV0UXlaVVJvTnVqd0lYNTFQQW9jZ3FWVHFtdFpoQ1pjVmlQUGlCTDBCTzl2STgyOTA?oc=5",
+          "source": "News-Medical",
+          "summary": "Study uncovers non-canonical metformin action across models News-Medical",
+          "published": "2026-12-10T04:19:00+00:00"
+        },
+        {
+          "title": "Proteinuric Versus Non-proteinuric Diabetic Kidney Disease in Type 2 Diabetes: Prevalence, Risk Stratification, and Treatments",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOblhkYnZ3aUl2bHJYWlZ5TzQ1d19MS3hYcFJ6cE5lR0k4a1piVVQ3WERscTZYM29YRndvMXVGNVFCZkl0c0M5ODEwLU13d2FoV3JLbWtrZ2NESDlOeUFtOXNHeVhUeWtlWUpPRUtETlhrcktmRzA0Sm1ETVpqYWozcFJQalo5OXdhVjZyc3dia1pDelhFUEFlVHRfNDFVWGxCUnN6M21hTFJmOG9uR2FoWk9TLXQ2UzMxQUh5bWl2OG5NcnA5dzJHblNTS09SdFZkOWhRcTNhRE5rSEFkUlZ4U1FEVzd0QlV3TGFmejVPOFhkMWJ0?oc=5",
+          "source": "Cureus",
+          "summary": "Proteinuric Versus Non-proteinuric Diabetic Kidney Disease in Type 2 Diabetes: Prevalence, Risk Stratification, and Treatments Cureus",
+          "published": "2026-12-10T03:56:10+00:00"
+        },
+        {
+          "title": "Diabète: un complément alimentaire pourrait limiter l'évolution de la maladie",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONGo4NG01RmpPZDRNNTBpS2FiNDF0OG5SZ3p2S1VBWkRITmRtcFI1RTE3UEFma3hKcW1RdG56cURPbVYwY0F0WVluOVg3SGx4d3Q2YXFGajN4YkNUSFJrZWZ0ZHBUelFzTnZqOUg0aW1zSWNqNkFNZW51cW9RNERRQU1hUGFLMGJnblJsRko5eklpQlZYd3JzOG5oMXRTWElFc1ZBWFFVajRiU2t1VWE2WHp5b0FlZFhIUXNnRkprNXF5NDhPSmhtNTdxMElyQ3EyUURMcUJwRHp0ZXc?oc=5",
+          "source": "Notre Temps",
+          "summary": "Diabète: un complément alimentaire pourrait limiter l'évolution de la maladie Notre Temps",
+          "published": "2026-12-10T03:36:02+00:00"
+        },
+        {
+          "title": "New research examines use of glucose monitors by people without diabetes",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByYnFOLXgyWDdzNExUSlhTX0J1eUhocWdkcUlIZTd6WXRncGk2dFNaUTlhaUlxVGk0bUp3Rld4UTZfQ2otX1BRUTdFdXl2VUNtUUI4OVdPZDYwNVcwa1h0SFI1UDVsVGw1SUtxOWZZdDBwRVM2S2c?oc=5",
+          "source": "Medical Xpress",
+          "summary": "New research examines use of glucose monitors by people without diabetes Medical Xpress",
+          "published": "2026-12-10T02:50:01+00:00"
+        },
+        {
           "title": "Deaths involving diabetes and blood clots in the lungs have nearly tripled in 25 years in the US",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5",
           "source": "Diabetes.co.uk",
           "summary": "Deaths involving diabetes and blood clots in the lungs have nearly tripled in 25 years in the US Diabetes.co.uk",
           "published": "2026-12-10T02:12:20+00:00"
-        },
-        {
-          "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiZGg3VTlKLUVSaEd4ejhjZmg3bEZiYzhQNXNrT2hFQ2J5ZmtBd0V1RFAyMVBWMzZ1cnVNS2dEZVlLVXd4cUM3YU1zODNaay05R0lKWTRRYnE1bERRVEV2dkF3MVMxMzlfbWpSUV9R?oc=5",
-          "source": "Science Daily",
-          "summary": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts Science Daily",
-          "published": "2026-12-10T01:16:09+00:00"
         },
         {
           "title": "9 Daily Habits That Can Raise Your Blood Sugar",
@@ -350,259 +602,7 @@
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNGpMMm5MOFJ2NXdzR1ljR0RpWVpiOUtIVVpJVXZoRnA0Y2hyQk9XUXRyNHBrVUlWMzZXZDZDZWE5Y0M5WVhlTDlYMFVIcUMxYWdlTGJLMU51MkFsRFJlSk9pOGVGZ2VfWHk5cXl2WUdnLUVmb3ZxcVpYRVhWNEpNMFlIc0V4cVpEb0pkZUd2VEZ3ZHBsaHFDb0hSNmRGWmFoZ2VIYUx4Q042RDlLSks0RWN4LURxQ2prZ1MxcVFKeS11RW0xTnZST3F3?oc=5",
           "source": "BioPharma APAC",
           "summary": "China Approves Fortnightly Dosing of Innogen’s Diabegon for Adults With Type 2 Diabetes BioPharma APAC",
-          "published": "2026-12-10T00:22:30+00:00"
-        },
-        {
-          "title": "Taking GLP-1 drugs for diabetes? What happens if you get pregnant?",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONDN3cmlQZmlxR1RNSWNvWTF1Zk1xczlPUlZwYVVkTDZRVFA5N1JFVTgyWmtNcGt5R0RfeHdranFVYk01MVpfX1FNdlNLbzQ0aGtLYmhYR2NCUmN4Zk5vbjhmcVhoNzN5bFR0YjRUZUhLZXYzQnQ5T09VbVFOcHFUZTdZVDNBQ2lTaTBFdFVNZlVrNzR3alVuQVQ2XzZXUEpEalhEUFZqVEdTS3V3YlRsRTBB?oc=5",
-          "source": "News-Medical",
-          "summary": "Taking GLP-1 drugs for diabetes? What happens if you get pregnant? News-Medical",
-          "published": "2026-12-10T00:17:00+00:00"
-        },
-        {
-          "title": "Cocogun Animates Brain and Graze, Eyes and Tastebuds to Warn of Diabetes Symptoms — LBB",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR3pUMVpKRlR0cUNoZ0pDajhOV0picGhVaEROWnRxdGhCbkVyTzZYMzZXZWZySHQ1U3BCbG54WE5sTzVQWDRSQnBDWGlreGtHSTA0bXFmTnVQZlZ2cWphUldxeTROdERpR1JDR1JuV0ttNF9QTzQxYnc1WFZEcXJMUVNIa1VROW50S3UyNDNXc2U?oc=5",
-          "source": "LBB - Little Black Book",
-          "summary": "Cocogun Animates Brain and Graze, Eyes and Tastebuds to Warn of Diabetes Symptoms — LBB LBB - Little Black Book",
-          "published": "2026-12-09T23:45:44+00:00"
-        },
-        {
-          "title": "Diet quality showed no significant link to gestational diabetes in Turkish case-control study",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnFnZGhacmR4SE9IMURrTlUwQW9NS1lSYlV5aFNDZEJTdmM4b0hsOWtKbzZ0NExxcTVDQTlEbGl3ODA1alBFd1l5QkE0a0tLRTRNSWdWRTlzYUtIQWRpVFZrWlQ3aFdyV2FFVi1oSXUwZHJXUVZjTlpNLUNUd2duNDM1NTdwUnFSeDJNWXI4TWJIU1RDRUFtdHd2YWUtemVydVFLYV9Lcklpa3ppSXdwV0hBYlplYWJLdGc?oc=5",
-          "source": "Bioengineer.org",
-          "summary": "Diet quality showed no significant link to gestational diabetes in Turkish case-control study Bioengineer.org",
-          "published": "2026-12-09T22:36:42+00:00"
-        },
-        {
-          "title": "Continuous glucose monitoring may be more effective than blood glucose monitoring in reducing HbA1c in type 2 diabetes",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc2FnTjFRaUZFcEVWa0lGZldZV1JLTElsT3Y4RXhzX0RnaldhNnZOWEZNOFFBYWl1YVZ1OWlKVFN1RDcwYWdKUWp0N0hObFBoRnFRUEpSa0dnQzJBYmN6NU9uSVotN0wydUU3VHNLTm1lUVpNSUp4ZXNjY05VUEtsZU45U1VEWE13bkFyUThMbkJGVkk5ajg0UEJLTVVRdHZpQ0pzNnVZU1YwWl9xMk1kRkc0c1pSNkxxMWN5TzhzTENXWDRxeXF5dHdsaFh3Z01ld1AtcVkzeEFxWXBZU0Q5SFB2aDF6dw?oc=5",
-          "source": "2 Minute Medicine",
-          "summary": "Continuous glucose monitoring may be more effective than blood glucose monitoring in reducing HbA1c in type 2 diabetes 2 Minute Medicine",
-          "published": "2026-12-09T21:56:15+00:00"
-        },
-        {
-          "title": "Poor Foot Sensation Linked to Higher Mortality in Aging",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ORnh3WkpGYkoxaWF6Znk4LWVuZjk3bURCeWkyM29iNnkyU3FLYkYtaHpaNG1ua0dvc2xsTll5bzROWmYyLVRaSzkwWkoxalpoV1AyazlvTTI3RTloWFI0YTQxbjhGdml6UUpJVFNmcURTTUJCSVJibnR3?oc=5",
-          "source": "Neuroscience News",
-          "summary": "Poor Foot Sensation Linked to Higher Mortality in Aging Neuroscience News",
-          "published": "2026-12-09T21:51:30+00:00"
-        },
-        {
-          "title": "Pétition | Pour un accès équitable aux pompes à insuline au Québec",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1empYaTM1X2lseE1wOEZtdkNEVHFMaXV4Wi1MYTRLdHd1RlZGYlBVbXZzUzBpQ3VXZTFMYjlobllORlA3ZlZEeWd4WlJYY2VuTjExam0yUQ?oc=5",
-          "source": "Diabète Québec",
-          "summary": "Pétition | Pour un accès équitable aux pompes à insuline au Québec Diabète Québec",
-          "published": "2026-12-09T21:51:05+00:00"
-        },
-        {
-          "title": "Paseo del Norte Foundation accepting letters of intent for Diabetes Initiative Call",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYTgtQTE5eG5YVFB4VVBza2NudV9BSWdodHlHMkRGQW9DMTc5UkhiTXc5UEQ2OWUyOHZvSkNZcWlwSEZaRzQwQ2NNU3dubDVfQjN2a1I2VV84TVdWOGZhd28wQl9wTWp5b1B3R2hXRnBWVjB1S245ZnR0S1c0VkRKVkk1aW9jU3BVQnVRbVU4OXkybDhtWWlFbjd5RDItNEhvUVFKcmJObWt4NFhQN2tPWXpEdUlKVGs0QVFF?oc=5",
-          "source": "KVIA",
-          "summary": "Paseo del Norte Foundation accepting letters of intent for Diabetes Initiative Call KVIA",
-          "published": "2026-12-09T21:50:38+00:00"
-        },
-        {
-          "title": "How to Get Tirzepatide Online (2026)",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92amJvYmZ1b1NBbDlsOU5ERHVGYW53bzNXd0RDVjUtQXYzLWJRVExVbjNmdVBrcDB6Vk1HaEl4S2hlUnhFVVp6aC1HdWVZRnJiZnk1VEtXQ09tSkhWbEp2SDEwc1pWNndwakE?oc=5",
-          "source": "Fortune",
-          "summary": "How to Get Tirzepatide Online (2026) Fortune",
-          "published": "2026-12-09T21:35:00+00:00"
-        },
-        {
-          "title": "Sean and Catherine Lowe Open Up About Son Isaiah’s Diabetes Diagnosis (Exclusive)",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTjI4U2NNUmNEd0RhWDc1SG12WTRqVkRQeTU5RVJRUHkwZXF6TktrOTF0Vnc0MFpwTG51UDhqY0oxRVlVcVJDVk1qSDBxVW9fcFB5VjEzb2Njem90Zm05WmpxaHdZeEt4Uml5bGxmWFhsNkpCWGJUdWVBRVBrUnFueTVmRURiRUszLWhaaUM1eDlXQm1QaEE?oc=5",
-          "source": "People.com",
-          "summary": "Sean and Catherine Lowe Open Up About Son Isaiah’s Diabetes Diagnosis (Exclusive) People.com",
-          "published": "2026-12-09T21:30:02+00:00"
-        },
-        {
-          "title": "Journal editors call for resignation of American Diabetes Association CEO",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLTlXRGhWRVZtVklsQ0dJV3lqRm9kLWlnVXpMZXpnWmp0dnJ0Y0xNUmVucWV0bjFxNTFrbzNBMC1VZjluQl8zTUQzYVo4VUJGNEpmR1dITmRldk1TVFc2TW5peklqWXJLY1hDOVc4c2prcG1lMGNJT0VBTEE2Q0xUMzg2Q1JJOF9abnV4LVBwUUtUaVhpS3BSSWY0ZjJ6eE5DMS0zcUdialQydVlUWHN3?oc=5",
-          "source": "Retraction Watch",
-          "summary": "Journal editors call for resignation of American Diabetes Association CEO Retraction Watch",
-          "published": "2026-12-09T21:13:57+00:00"
-        },
-        {
-          "title": "Peripheral Nerve Function Linked to Mortality Risk",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZeFpzLWJwUGJOTzh0RDk4UXZkZGdvb1hiZVF5aFpyTHM1NGRtd1RRQlVVbmFMY1lScjhLdUU0Qzd4UjJ1Skw3S1BlVVdCaThjd0xva2Vpek8waGJDazlNWnIzUlZyRy1Ncy1Ocw?oc=5",
-          "source": "MedPage Today",
-          "summary": "Peripheral Nerve Function Linked to Mortality Risk MedPage Today",
-          "published": "2026-12-09T21:01:46+00:00"
-        },
-        {
-          "title": "Meet HomeCare Hero & Diabetes Educator Renā Thompson",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLWVwQ3pwZlhwUHBpS2l1VHRYMGFKSGlJWHZvOEdRWHlTeXEzeEM3SG1vdXdSdkRSaGJpcnRPM3NPbm5nUV80dVloeVRwcHB5cFc5VVJRNWRrcVNfYWdtOENmZ0JJNFJwT1psUzYyQ3ZLNEtwMGlxZE9xMDNfRW4xY1JCa0Ezam11ZkJVcXhNaVM?oc=5",
-          "source": "HomeCare",
-          "summary": "Meet HomeCare Hero & Diabetes Educator Renā Thompson HomeCare",
-          "published": "2026-12-09T20:34:26+00:00"
-        },
-        {
-          "title": "10 choses à savoir sur le retatrutide d'Eli Lilly avant le dépôt auprès de la FDA",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ0xfU2J4dW1meE03OV9pX0p3dHBhMUFHNTcxMEJaX0Q5WHJHYnc0anR4LXVlcW5VSkZ6UmhmUVNPUGVpeHpDNDF6U3dxX09PRlVHS1ByMzBScmg2VDVLOE5jTGdXVS1CM3dBVGJ0NktaYmdfRWJtRFNzeXFDNU5lYS0tQlhkTllVQ2dYT1F2STJvSWxjaFFCcGQtZy0?oc=5",
-          "source": "fr.qz.com",
-          "summary": "10 choses à savoir sur le retatrutide d'Eli Lilly avant le dépôt auprès de la FDA fr.qz.com",
-          "published": "2026-12-09T20:31:09+00:00"
-        },
-        {
-          "title": "Better blood glucose control in pregnancy may reduce pre-eclampsia risk",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZHkwaVBXbmxna21qTUpNZEhTTjk0MGRxVUJwNmxrcm5ZQ0ZQTzFCdVlsTFM5OWtDdjFEOHozSHVKMnVtTWF0UWE2Mkd6TWxXQVJGemFtT1lpdEpKNWpHQXJDNFpldkFwUVNpcEhIV3ZWbGhMLWtIWVZxXzRiNWoyRjhzdlZ1cE44YUUzR3A3QlFOcHVyU2ZhQU9ncTVEZHlQQUFxeElUUkFTTFUyeHI0X1ZVc1d2aTZiUk5RYzk3c3cxQmstd1FZdnhPb3FKYTZw?oc=5",
-          "source": "Nursing Times",
-          "summary": "Better blood glucose control in pregnancy may reduce pre-eclampsia risk Nursing Times",
-          "published": "2026-12-09T20:05:15+00:00"
-        },
-        {
-          "title": "Small Punch, Big Impact? Can a Novel Technique Improve Diabetic Foot Ulcer Healing?",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JrSWJOTlg0R2NXMXRqeEN5a25ib1JCRGl0b0pPam5iUjBtcy1adk9XY2R4eUVJclRWSXBFempTSXNhUjNVTmI2aDRJZFBQc1JEM3JtS1ZVNU93aGxPRWdGNzlYRjdJeVd4RWszblJwYTd6cTY0MFh3NUJ3eFVITGIzVXdWcWl0c08zNnRRaWpfbXZYUVpsMnRPR3owb041emV1SS1BRWZVWFktbGc?oc=5",
-          "source": "Medscape",
-          "summary": "Small Punch, Big Impact? Can a Novel Technique Improve Diabetic Foot Ulcer Healing? Medscape",
-          "published": "2026-12-09T19:28:17+00:00"
-        },
-        {
-          "title": "Wicked Good Cardiometabolic Chat: Year in Review 2026",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWNhcTVWWnVralZFaWlyUXJ6cmlSbUNhaHlxMlBFd2dYd2JHTzZpOFlWMlktOFVZMUIxbkRmeHFlbnYxM1V0bXV6aXB1Sm9zazV1M3lHSUNfTmtCZGJ1MkQ3Q3lhd1M0UXlxQ19QNW5SQ2tydFc1ektKOU9MS1RCellGd1VBVXJaeVBIaA?oc=5",
-          "source": "Drug Topics",
-          "summary": "Wicked Good Cardiometabolic Chat: Year in Review 2026 Drug Topics",
-          "published": "2026-12-09T19:09:44+00:00"
-        },
-        {
-          "title": "Every Cleat Tells a Story: NFL Stars Help the World See T1D",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwSzRNYklTNUtoeGtER2VwOVJHV1FvbUJkb2tlUWVUcHFRZy1BLTkzUjg2ZGp5dHVvM3cyR3o1SFA4cHVscXdBd0hKdlMtNHQ1WjdrVlRXenl2bzEtbVhoek1HTnh4MTd3VEtpMUlrdEpsdEdWcEFUWTN4aDdMUQ?oc=5",
-          "source": "Breakthrough T1D",
-          "summary": "Every Cleat Tells a Story: NFL Stars Help the World See T1D Breakthrough T1D",
-          "published": "2026-12-09T19:04:18+00:00"
-        },
-        {
-          "title": "New Drug Review: Weekly Insulin Icodec-abae for Type 2 Diabetes Management",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRnV5VGpVNm5EbGxiSmtvSDU2ODcxQUpacmdOS1d3cGV1emlEOXRpNHhBVUxLUlUzaEg0em5wVGg4MjA3ekhvRzcycGkxZFBqcEhSWFlKSW5LclZvRHctUFF0VlRZMEJtOTNuSGJHUGdLSlpGSTFMZ1c0RHdLdXJ4Rk5STjkyd2I2aENibV84SURyalByZkNVZFpHenZGWWRtajdGMlZHZlQ?oc=5",
-          "source": "Drug Topics",
-          "summary": "New Drug Review: Weekly Insulin Icodec-abae for Type 2 Diabetes Management Drug Topics",
-          "published": "2026-12-09T19:00:00+00:00"
-        },
-        {
-          "title": "GLP-1 Drugs Linked to Fewer Psychiatric Hospitalizations in People With Schizophrenia and Diabetes",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTHI2MlROel9iTUJiaDJxTFo4RFVBbThCalhGSUw0eUdwd3ZacTBVVlQ1YlVsdmVLc1lBdThoUkl2Rm1zUHBEcXhMWVZYeFplQmhMbmFKdDdlZXZTdXV6d3BpU0VOZ19hbFRQVWVMRWhFcDZIVkpSd1NwbDhvRllqUDFpR1lNbzVOVi1ZSFhn?oc=5",
-          "source": "MedShadow Foundation",
-          "summary": "GLP-1 Drugs Linked to Fewer Psychiatric Hospitalizations in People With Schizophrenia and Diabetes MedShadow Foundation",
-          "published": "2026-12-09T18:52:19+00:00"
-        },
-        {
-          "title": "How GLP-1 drugs are going beyond diabetes",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pQ2pyb0YxZlN2UEtqNHdxY0NER2ZYRWd2SFBMaFlrdWRGRGRvelMweFRzRGRWWFhsSTJjeDkxNW1meU5iWGp4VzV0cGx6WmxxMTZNOW12ZDhWZWtQbWRScUZZTEJxLVVPa3NVY3B3QQ?oc=5",
-          "source": "Medical Xpress",
-          "summary": "How GLP-1 drugs are going beyond diabetes Medical Xpress",
-          "published": "2026-12-09T18:40:04+00:00"
-        },
-        {
-          "title": "Hamilton Building Supply Surpasses $200,000 Raised for Diabetes Research",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUnZpMG5EQXNmN1V6VlZ3VVpsSS1neWNnVVhodGZ3V2NTeXBnLUl6anBsZlRRR1dSUElnaHNWNWdsZXBCRGRZZlR3ckMwNFlpTTF5WXZMN21aOXpJdE9nSUNxY1ljb0N4NzJJZGcxVXU5WWY4TUhUdy1OWFJIdmZpVmVxTTJiUVZwakhhYUNXRjdZNEZEMGJXY3BPNC1sRURETTF6eUZsalBWcFJ4R2xZMnRlUTF2SS1KV0pIN3QyTG94ZDY2N0pNaFFwcE8xMDRMakRXZUNCV0xKSm9Ob2VHeEJwVWk?oc=5",
-          "source": "LBM Journal",
-          "summary": "Hamilton Building Supply Surpasses $200,000 Raised for Diabetes Research LBM Journal",
-          "published": "2026-12-09T18:18:17+00:00"
-        },
-        {
-          "title": "Rising blood sugar over time may affect brain health in midlife",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV2V2X1pnRDlmWE9rdUFmV2x0SVRWN0EzRjZIcHVFQnQwQmcxdjJGVmh0bXlieGE3R3RyQzI3SzFuX1ZQbTJNTHQzYXFodXZHRmw5cWlyVUtEOVYzbUttTEVyZHY5UnZYenlwZnltNXdVOFo4SGhzdURUbTVRYkRVOGR3U0QyNi1UWTVNOFVnYUtjVzlsWmdpWFI3eWJjUjlkc3hTeFJrY05uenp5bTFtbzR4NA?oc=5",
-          "source": "Medical News Today",
-          "summary": "Rising blood sugar over time may affect brain health in midlife Medical News Today",
-          "published": "2026-12-09T18:04:32+00:00"
-        },
-        {
-          "title": "« On construit sa santé cérébrale dès l’enfance » : la glycémie en cause ?",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVTkySWVHaHpXRGxoM1RfV0xBeUM0NE1ZdG9zTnB3b0ljZ2ZYSUNOV2l2bzVDMVlyaDZia3hiQ25yaUw1ZFZ0dWhRam1rZW0yQUdvYWppMHhQaXREdVhRRUsyaEthQmRTODctVUUzNm1uT3VwUU1pWGExOEdqa0FlWmo0aWdvaVZINm90MDNZV3ktOVRDNGU3Qy1XUy1oTmdCMHFmYU1BWkVBUHpZdWx4Zm1lMllScnNUWjF5bS1Hbw?oc=5",
-          "source": "Le Point",
-          "summary": "« On construit sa santé cérébrale dès l’enfance » : la glycémie en cause ? Le Point",
-          "published": "2026-12-09T18:00:00+00:00"
-        },
-        {
-          "title": "Real-world data show no clear survival benefit with diabetes drug in ALS",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaEZfOUd3NlBUYmlkTk4wckFNbmNGLTA4a2pTcHZ1bW44SkxzdEt4LURvbWJIcWstWVlPeTlfb1ptQm9WTmFnNmtpY2pfS29RRW15UWF3N3h1QWtvb3QxcWhmLWs4bXNKWDNIZHFKeG9ic0dQY09DWEc5ZzI4NnJ6S3Y2S0dxQkJEVXhpUGRZNEh1MzNsR0E?oc=5",
-          "source": "ALS News Today",
-          "summary": "Real-world data show no clear survival benefit with diabetes drug in ALS ALS News Today",
-          "published": "2026-12-09T17:27:37+00:00"
-        },
-        {
-          "title": "Nurses urged to help tackle ‘widespread’ stigma experienced by people with type 1 diabetes",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdE9ySWluTDJieVUwNFplRXJVUlhZMmYxSTZTekJVQ3hZSGxSOUJWVFJoRzVyRFRxWUFNS0JZWGlvaWg4MTN2X3VkZVQ4dy1oM2s2MzRONVpqaEpCd0hWWW90allYNjFqUllDS1R0cDhvUG5qdHlCRFZhWDJZUmhoMnRNdEVZUUhZcXlFUE1hdDdsMHpYWUVhVnRwblY3ZENUNUlhazdvbFhieXRsQjkyUnRad2szU0k4eFpMOG90U0xMTEpkMUltSmo4RFBNZ24wQ0JJdzl3ZERjNmVGS2VJNUZKa1RXMnpHTnRNYXgxQ2c?oc=5",
-          "source": "Nursing in Practice",
-          "summary": "Nurses urged to help tackle ‘widespread’ stigma experienced by people with type 1 diabetes Nursing in Practice",
-          "published": "2026-12-09T17:07:51+00:00"
-        },
-        {
-          "title": "Health Conditions and Medications That May Affect Colonoscopy Prep",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVG4wcmUyN3c4bTJHRllRenZia3hjUWhoUm9kOFhrOGs0bzF6aDliOW5wai1zWURnM0swQ0poNTBaT0ZraVN2VTVHZGdiM3ZiUnpQcWx4REIyTmRnbk1GT19hTFk5ck96VGUzdEJDWFR0VTlwVkhIZ1lGUUt6QWhtcDBBeFc2bVYyTWhCNkNMNzNCOW9GX3JFU1otdkRwTTNSWlNWbHQ3anhSYXF2?oc=5",
-          "source": "University of Utah Health",
-          "summary": "Health Conditions and Medications That May Affect Colonoscopy Prep University of Utah Health",
-          "published": "2026-12-09T17:00:00+00:00"
-        },
-        {
-          "title": "Lance Bass Shines a Spotlight on Life with T1D",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1JBaU1pRkp5U2I2Ym5kcnJPWHB1NWhaTjZZUU9DSFhQTXE0OHpnSk9aMk04VTFBVm02ZlRFN2tuekRhSmVtUVZKRVk5elJHZDcyRDNBNHlDbE9hc3lDajJWUTNkUFJDQnE1WEFHV01JNkw4b2I2V2Zmc1lCNG5EY0V5WWdYQ2s?oc=5",
-          "source": "Breakthrough T1D",
-          "summary": "Lance Bass Shines a Spotlight on Life with T1D Breakthrough T1D",
-          "published": "2026-12-09T16:58:35+00:00"
-        },
-        {
-          "title": "YMCA’s Diabetes Prevention Program Wraps First Session",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSzBQam93NnN1Zm10U3NfRFA5WGRBeHRCb3EweU5rTmRwbVpXUUFuZm1uT3JQMDRIaVk3dkVBby1qTEFJa0lpY2haM090aFc5Y01XbGtJNWJjeDJtT2JZcVFRM0pGckI5bERmLVNJQXF2WDhveTdSZ203dnVYekVkVUp2R0lMemxBd1Q4ME9ub2c3RHZLS2NIZVZINnN1OG5oSUhzczNzcmhWaWRPVGpjSVBTZDVJOXZtdGpaTEJLZFZMWVlGYVljY2NQeDlHZjRIX2xkU1EtakJHdk9hYXh3cFRvX0kxd21U?oc=5",
-          "source": "TAPinto",
-          "summary": "YMCA’s Diabetes Prevention Program Wraps First Session TAPinto",
-          "published": "2026-12-09T16:55:17+00:00"
-        },
-        {
-          "title": "La Sarthe expérimente la \"responsabilité populationnelle\" contre le diabète de type 2",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGxYOGFMQTR2cGdFU1FSTWdsZkdsNDBZMHBNUml4bmsyZ1o3QWo1MjRxa1phSS1uVWNiLXZQcG1ka09PcGl3NmdSNHlxZ3FCN2VxUTNrTjNvSFE2YmVoRzU1djFwckRxRldVMnQ1azlUTTRhdUs2SV9yY2wzU3R5aEZtdVJzc01fVWExX243Z2I?oc=5",
-          "source": "JIM.fr",
-          "summary": "La Sarthe expérimente la \"responsabilité populationnelle\" contre le diabète de type 2 JIM.fr",
-          "published": "2026-12-09T15:57:02+00:00"
-        },
-        {
-          "title": "NFL Players and Staff Recognize Breakthrough T1D Through The 2026 \"My Cause My Cleats\" Campaign",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYkVxTHo0WVpiT0RnZlhZYXJ3UW9RZEtGVlpOcWdYOWtual83WlZUZk9STWxOb2lCZmFKUjFxQTFWdXdhT1NCU3hFSWtEOVVmOWpoOVQ3cU5YeEtfTGhCSXdCN3BPelNBMWpQanBBQ1E2SHUyY1RkR0s3T1VXTmdZa0VvMzJmSjY4X1pOaWtaSmp0c3FQNXZYcnBuT3ZtcWpTYzlMVThPeVBBMFJNVmgzMkZKUGh6UEpfRWdPcGE5SUd0U29EMXZPVU1zQnRGMEUtQ3k1WExaWVFSLWlRRy1oYmpJaG82YjVLTXc?oc=5",
-          "source": "Morningstar",
-          "summary": "NFL Players and Staff Recognize Breakthrough T1D Through The 2026 \"My Cause My Cleats\" Campaign Morningstar",
-          "published": "2026-12-09T15:45:00+00:00"
-        },
-        {
-          "title": "Des complications dangereuses peuvent entraîner la perte de la vue chez les personnes diabétiques.",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGE4UDd4R0syVVZiMXBLLUhFek9wLUpuRnVwZUl6Q00xel9hcnFyZG5haVYxVlNRVGtYR0NsT0M3ajlNc2luV29ldWFpXzd0S0Rxem9Ddk1BamVfZFlKOV9abXdITmJfNkthc005WURkUzZ2dnVacmQ5YWNUT1QyQ2V6aU5nUl8zOW1aZVVMNHgtT0c3dTdHV0xpSHk?oc=5",
-          "source": "Vietnam.vn",
-          "summary": "Des complications dangereuses peuvent entraîner la perte de la vue chez les personnes diabétiques. Vietnam.vn",
-          "published": "2026-12-09T15:42:37+00:00"
-        },
-        {
-          "title": "Service Dogs for People with Type 1 Diabetes | Bloom",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUm9tOV9Qc2tqX21sSzRaRVBPZ3RZRTM2QnVKcUxfSGNxZ1ZLUnF0X0hnb0R6aEEyNEI1N0h0M1kzcDdWeU03bGZZcllRMUJoWUVIN2ZPUEpWZ3V3ZWZwWE5pOVE2RmJEMlNWQWlkdzdNVXA2bjdjVkg4VUFvU3NaSnhGYUQtZlRqNVhfdHkwUXY?oc=5",
-          "source": "WFLA",
-          "summary": "Service Dogs for People with Type 1 Diabetes | Bloom WFLA",
-          "published": "2026-12-09T15:38:54+00:00"
-        },
-        {
-          "title": "Switching to Medicare? Here's what happens to your glucose monitor",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYzZkSG9kcnR2Sl9wVEo5UktsM01EN1RfMXE1clNZUGtzSUdXVU43ZXY0aTFZbEJxVi1DMTF1WEJJZElaOC14MTludkU0M2hkZmdsd3pNV2dfTnM0R01CZVpQMk5fM3R5TnN0bWI5MGpaa3BrZHBqVjFXV01BVUtTOVB0TEl4TVNDOFJ0TE03c3pqb01kRG1pS3J5RG93QzUxSExueFpXY3ZJVGZldVJmWEEyX2gtNTZ5?oc=5",
-          "source": "USA Today",
-          "summary": "Switching to Medicare? Here's what happens to your glucose monitor USA Today",
-          "published": "2026-12-09T15:11:00+00:00"
-        },
-        {
-          "title": "Diabète de type 2, hypertension... L'exposition aux colorants et aux contaminants chimiques favoriseraient les risques",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSjZZODAtZjNPYkZTeDlLb2oxNVNfLXF6V3d2eFoyMEN3aHEzcU5ZODhFZHdmcWFQWUlVXzZpenJiT1pSdVBjVmR2MmpnTUU1NGNqUVFxTVcwUnhIVlNPUFlhSDQwSFJCUzA4eHRRZkVLaXBXaXM2ajU4dWpYTE9QYVZrNmlMcEYxdkppVW41cDFDX014WXU3NkJZWHp2ODZGN2hpQlZKVFgyTnZWSHoyUzBjTm1EaDFRQ01TeGtXS2dwbGxxMHBWWXFISGVmR2dQdEpKeHhPejNmTThJV09ON0NYRldxUUZr?oc=5",
-          "source": "Magicmaman",
-          "summary": "Diabète de type 2, hypertension... L'exposition aux colorants et aux contaminants chimiques favoriseraient les risques Magicmaman",
-          "published": "2026-12-09T14:56:00+00:00"
-        },
-        {
-          "title": "Beta Bionics Initiates Pivotal Study of Fully Closed-Loop iLet System",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOHcwTnI4QllzQ3hPY1J0bkRjOFA4Z20xVWoza3VwV1BCbnpxSzltQ2hOdnoxd3QyQUwtSFFwMXhiT3BHM1A3OVRTeW5uVkY0RDJuWllDSnVkLTVacjFvWkVPYmtGUEFleFhvcnUyMndxWVhsNHktd0RmMXlXUGFzUG9vbDRPRW1zV3lMVExlTlk2VEJPZEFqZ2IyZ2NVbTlGYnlvcVNBRzFFYzNoaHliTFNjbFV1MjZLSW5jZlZHUVY5enc?oc=5",
-          "source": "TradingView",
-          "summary": "Beta Bionics Initiates Pivotal Study of Fully Closed-Loop iLet System TradingView",
-          "published": "2026-12-09T14:28:00+00:00"
-        },
-        {
-          "title": "Program to look at combating diabetes",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNay1ZRE44X2ptOEo2Y2F3cTdmSGdocXlkUDNNOWI5NHNTTWt4YkhoNmU5RXJSSW5wbUl5U094Vld0Y2JGaUVQR2tFQ2RDay1ybnduZElxWDZtMXlYc2V3SWhXeE14TVJMeW5ONUl4cUhXMWFPbnIxZGdjYVRUX1F0OXRWV0hvLVZIRHVWYlcyXzF1MkF6RGdYUTNFZndHWXpvM2taVzZSdTdhUzJDWkp1dUROd3ptcHdNa1dEYzFsczhGM1FlLXFBcHJ2eExmaDZHQU1Vdw?oc=5",
-          "source": "Pauls Valley Democrat",
-          "summary": "Program to look at combating diabetes Pauls Valley Democrat",
-          "published": "2026-12-09T14:00:00+00:00"
+          "published": "2026-12-10T00:23:11+00:00"
         }
       ]
     }
