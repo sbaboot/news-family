@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-18T21:37:14.606751+00:00",
+  "generated_at": "2026-12-19T03:56:24.450975+00:00",
   "sebastien": {
     "monde": {
       "label": "Monde",
       "items": [
         {
-          "title": "Bilan de l'année 2026 au Café des Sports",
-          "link": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261218-bilan-de-l-ann%C3%A9e-2026-au-caf%C3%A9-des-sports",
+          "title": "Au Pérou, une coulée de boue fait au moins 21 morts dans un village de montagne",
+          "link": "https://www.lemonde.fr/international/article/2026/12/19/au-perou-une-coulee-de-boue-fait-au-moins-21-morts_6823117_3210.html",
+          "source": "Le Monde",
+          "summary": "Une conduite d’eau alimentée par un ruisseau a cédé et a provoqué un glissement de terrain sur des habitations situées sur les pentes d’une montagne, dans l’est du pays.",
+          "published": "2026-12-19T02:57:30+00:00"
+        },
+        {
+          "title": "Les Etats-Unis ouvrent la voie à l’expulsion de milliers de réfugiés somaliens n’ayant pas le statut de résident permanent",
+          "link": "https://www.lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html",
+          "source": "Le Monde",
+          "summary": "L’administration de Donald Trump, qui cible régulièrement les Somaliens vivant sur le sol américain, accuse notamment les réfugiés de ce pays d’avoir « recours de manière disproportionnée aux prestations sociales…",
+          "published": "2026-12-19T02:40:37+00:00"
+        },
+        {
+          "title": "Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture",
+          "link": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
+          "source": "Le Monde",
+          "summary": "La capture du président vénézuélien et de son épouse par des militaires américains, le 3 janvier, dans la capitale du pays, avait permis à ce gradé de l’armée de terre de réaliser des gains considérables sur la…",
+          "published": "2026-12-19T00:57:12+00:00"
+        },
+        {
+          "title": "En Côte d’Ivoire, la justice invalide la réélection de Tidjane Thiam à la tête du PDCI-RDA",
+          "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261218-en-c%C3%B4te-d-ivoire-la-justice-invalide-la-r%C3%A9%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda",
           "source": "France 24",
-          "summary": "L'année 2026 touche à sa fin. C'est l'occasion pour le \"Café des Sports\" de revenir sur les grands moments qui ont marqué le monde du sport. Une année riche en émotions, en exploits et en rebondissements. Entre une…",
-          "published": "2026-12-18T21:30:23+00:00"
+          "summary": "En Côte d’Ivoire, nouveau revers judiciaire pour Tidjane Thiam : le tribunal d’Abidjan-Plateau a annulé sa réélection à la tête du PDCI-RDA, plongeant le plus ancien parti politique ivoirien dans l’incertitude. Au…",
+          "published": "2026-12-18T23:56:02+00:00"
         },
         {
-          "title": "Affaire Epstein : les victimes peuvent désormais poursuivre le ministère de la Justice",
-          "link": "https://www.france24.com/fr/am%C3%A9riques/20261218-affaire-epstein-victimes-peuvent-d%C3%A9sormais-poursuivre-minist%C3%A8re-justice-%C3%A9tats-unis",
-          "source": "© Brendan Smialowski, AFP",
-          "summary": "La loi sur la transparence adoptée jeudi par le Congrès américain permet aux victimes de Jeffrey Epstein de poursuivre le ministère de la Justice en cas d'entrave à la publication du dossier d'enquête. Deux plaintes ont…",
-          "published": "2026-12-18T21:23:30+00:00"
+          "title": "L'année bilan du transport de marchandises",
+          "link": "https://www.rfi.fr/fr/podcasts/chronique-des-transports/20261218-l-ann%C3%A9e-bilan-du-transport-de-marchandises",
+          "source": "RFI",
+          "summary": "Qui dit fin décembre dit bilan de l'année ! Le transport n'y échappe pas. 2026 aura été marquée par le blocage de routes, la guerre au Proche-Orient et les difficultés dans le détroit d'Ormuz et la mer Rouge. On peut…",
+          "published": "2026-12-18T23:41:06+00:00"
         },
         {
-          "title": "Washington place sur liste noire Megaspeed Indonésie, au cœur du scandale Nvidia",
-          "link": "https://www.lemonde.fr/international/article/2026/12/18/washington-place-sur-liste-noire-megaspeed-indonesie-au-c-ur-du-scandale-nvidia_6822893_3210.html",
-          "source": "Le Monde",
-          "summary": "Les Etats-Unis ont déjà placé il y a quelques semaines sur sa liste noire les filiales de Megaspeed à Singapour, en Malaisie et en Thaïlande.",
-          "published": "2026-12-18T20:46:05+00:00"
-        },
-        {
-          "title": "Manifestation à Paris : le recours contre l'interdiction du parcours République-Nation rejeté",
-          "link": "https://www.france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre",
-          "source": "© Thibault Camus, AP",
-          "summary": "Le recours des organisateurs contre l’interdiction du parcours République-Nation, prévu samedi 19 décembre dans le cadre de la mobilisation contre la vie chère a été rejeté. La préfecture a proposé un rassemblement…",
-          "published": "2026-12-18T20:32:07+00:00"
-        },
-        {
-          "title": "Des centaines de personnes réunies pour les obsèques du cuisinier chinois tué dans le métro de New York",
-          "link": "https://www.lemonde.fr/international/article/2026/12/18/des-centaines-de-personnes-reunies-pour-les-obseques-du-cuisinier-chinois-tue-dans-le-metro-de-new-york_6822889_3210.html",
-          "source": "Le Monde",
-          "summary": "Le maire de New York, Zohran Mamdani, dont la réaction a été jugée tardive, s’est exprimé et a rendu hommage au cuisinier chinois.",
-          "published": "2026-12-18T20:23:09+00:00"
-        },
-        {
-          "title": "🔴 Adoption définitive des textes budgétaires par l'Assemblée après le rejet des motions de censure",
-          "link": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
+          "title": "La présidentielle va-t-elle gâcher les fêtes de fin d'année?",
+          "link": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261218-la-pr%C3%A9sidentielle-va-t-elle-g%C3%A2cher-les-f%C3%AAtes-de-fin-d-ann%C3%A9e",
           "source": "France 24",
-          "summary": "",
-          "published": "2026-12-18T20:22:56+00:00"
+          "summary": "Comment préserver une bonne ambiance lors du repas du réveillon alors que nous sommes à 4 mois du premier tour de la présidentielle en France ? La fête risque-t-elle d'être gâchée? On en parle avec notre invité, le…",
+          "published": "2026-12-18T22:51:14+00:00"
         },
         {
-          "title": "EN DIRECT, guerre en Ukraine : Valeri Zaloujny, ambassadeur ukrainien au Royaume-Uni et rival de Volodymyr Zelensky, démissionne",
-          "link": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-valeri-zaloujny-ambassadeur-ukrainien-au-royaume-uni-et-rival-de-volodymyr-zelensky-demissionne_6821338_3210.html",
-          "source": "Le Monde",
-          "summary": "Valeri Zaloujny, devenu une icône de la résistance ukrainienne face à l’invasion russe, avait été limogé par le président sur fond de rumeurs de rivalités. En mai 2024, il avait été nommé ambassadeur au Royaume-Uni, un…",
-          "published": "2026-12-18T20:01:36+00:00"
+          "title": "Mamane et Michel Gohou : le pouvoir du rire en Afrique, entre satire et solidarité",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261218-mamane-et-michel-gohou-le-pouvoir-du-rire-en-afrique-entre-satire-et-solidarit%C3%A9",
+          "source": "France 24",
+          "summary": "Ils sont deux figures incontournables de l’humour africain. Le Nigérien Mamane et l’Ivoirien Michel Gohou se retrouvent le 9 janvier 2027 à Lomé, au Togo, pour la deuxième édition du spectacle « Bonne Année ». Un…",
+          "published": "2026-12-18T22:30:20+00:00"
         },
         {
-          "title": "Liban : le Conseil de sécurité de l’ONU autorise la Finul à continuer certaines missions en 2027",
-          "link": "https://www.lemonde.fr/international/article/2026/12/18/liban-le-conseil-de-securite-de-l-onu-autorise-la-finul-a-continuer-certaines-missions-en-2027_6822888_3210.html",
-          "source": "Le Monde",
-          "summary": "La Finul pourra continuer à assister l’armée libanaise pour le déminage, soutenir la marine libanaise, informer le Conseil de sécurité sur « les événements majeurs au sud du fleuve Litani », et maintenir des contacts…",
-          "published": "2026-12-18T19:53:55+00:00"
+          "title": "Sapins effacés, marchés attaqués : comment la désinformation détourne les fêtes de Noël",
+          "link": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261218-sapins-effac%C3%A9s-march%C3%A9s-attaqu%C3%A9s-comment-la-d%C3%A9sinformation-d%C3%A9tourne-les-f%C3%AAtes-de-fin-d-ann%C3%A9e",
+          "source": "France 24",
+          "summary": "Noël approche, et n'échappe pas à la désormais traditionnelle vague de fausses informations. Des publications virales affirment que les traditions de Noël seraient menacées, voire effacées en Occident. Entre photos…",
+          "published": "2026-12-18T22:12:23+00:00"
         },
         {
-          "title": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
-          "link": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html",
-          "source": "Le Monde",
-          "summary": "Selon les dernières analyses, le nombre de passages par le détroit atteint 58 % du volume qu'il atteignait avant la guerre déclenchée fin février.",
-          "published": "2026-12-18T19:25:58+00:00"
+          "title": "États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance",
+          "link": "https://www.france24.com/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-35-ans-prison-pour-meurtre-patron-assurance",
+          "source": "© Steven Hirsch, Pool, New York Post",
+          "summary": "Aux États-Unis, Luigi Mangione a été condamné à plus de 35 ans de prison pour le meurtre de Brian Thompson, PDG d'UnitedHealthcare à New York en 2024.",
+          "published": "2026-12-18T22:03:33+00:00"
         },
         {
-          "title": "VIDEO New York : qui était Jacky Liang, le chef tué par trois adolescents dans le métro ?",
-          "link": "https://www.lemonde.fr/international/video/2026/12/18/new-york-qui-etait-jacky-liang-le-chef-tue-par-trois-adolescents-dans-le-metro_6822879_3210.html",
+          "title": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare, à New York, en 2024",
+          "link": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
           "source": "Le Monde",
-          "summary": "Les obsèques du père de famille et cuisinier d’origine chinoise de 42 ans ont eu lieu le 18 décembre, à New York. Beaucoup réclament également une justice plus sévère pour les auteurs du drame, âgés de 12, 15, 17 ans au…",
-          "published": "2026-12-18T18:26:57+00:00"
+          "summary": "Le jeune homme de 28 ans a été condamné, vendredi, par une cour fédérale de Manhattan pour la traque criminelle qui l’a conduit à assassiner, en pleine rue, le dirigeant d’une entreprise d’assurance santé américaine,…",
+          "published": "2026-12-18T21:55:26+00:00"
         }
       ]
     },
@@ -91,67 +91,67 @@
           "published": "2026-12-19T05:00:00+00:00"
         },
         {
-          "title": "Les gens sont «exaspérés» et «mûrs» pour un grand ménage bureaucratique, estime D’Astous",
-          "link": "https://www.ledevoir.com/politique/quebec/1033694/gens-sont-exasperes-murs-grand-menage-bureaucratique-estime-astous",
-          "source": "Le Devoir",
-          "summary": "Le ministre délégué à l’Efficacité gouvernementale dit préférer textes « ciblés » à un gros projet de loi omnibus.",
-          "published": "2026-12-18T20:43:00+00:00"
-        },
-        {
-          "title": "«S» comme systémique",
-          "link": "https://www.ledevoir.com/opinion/editoriaux/1033685/comme-systemique",
-          "source": "Le Devoir",
-          "summary": "L’arrêt de la Cour suprême sur les interpellations policières aléatoires force une réflexion sur le racisme systémique.",
-          "published": "2026-12-18T20:26:30+00:00"
-        },
-        {
-          "title": "Eisenkot affirme qu’Israël ne quittera pas Gaza dans un «avenir proche»",
-          "link": "https://www.ledevoir.com/monde/moyen-orient/1033679/eisenkot-affirme-israel-ne-quittera-pas-gaza-avenir-proche",
-          "source": "Le Devoir",
-          "summary": "Israël a déplacé la quasi-totalité de la population de Gaza et réduit le territoire à l’état de ruines.",
-          "published": "2026-12-18T19:50:29+00:00"
-        },
-        {
-          "title": "L’ONU autorise la Force intérimaire au Liban à continuer certaines missions en 2027",
-          "link": "https://www.ledevoir.com/monde/ameriques/1033670/onu-autorise-force-interimaire-liban-continuer-certaines-missions-2027",
-          "source": "Le Devoir",
-          "summary": "Déployée depuis 1978 pour surveiller les hostilités avec Israël, la FINUL compte environ 7 500 membres de 50 pays.",
-          "published": "2026-12-18T19:09:00+00:00"
-        },
-        {
-          "title": "Canadien-Sabres | Retour sur les lieux du crime",
-          "link": "https://www.lapresse.ca/sports/hockey/2026-12-18/canadien-sabres/retour-sur-les-lieux-du-crime.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "title": "Québec | Un homme arrêté après avoir agressé une jeune femme",
+          "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-18/quebec/un-homme-arrete-apres-avoir-agresse-une-jeune-femme.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
           "source": "La Presse",
-          "summary": "La réponse de Martin St-Louis allait de soi, mais il l’a prononcée avec un rare éclat d’enthousiasme.",
-          "published": "2026-12-18T18:31:44+00:00"
+          "summary": "Un homme de 27 ans a été arrêté dans le secteur de Sainte-Foy, à Québec, après avoir agressé une femme vendredi soir. L’agresseur et la victime ne se connaissaient pas, selon nos informations.",
+          "published": "2026-12-19T03:52:24+00:00"
         },
         {
-          "title": "Trois tendances en santé douteuses de 2026",
-          "link": "https://www.ledevoir.com/actualites/sante/1033634/tendances-sante-douteuses-2026-peptides-cures-antiparasitaires-irm",
-          "source": "Le Devoir",
-          "summary": "Peptides, cures antiparasitaires et IRM ont fait jaser cette année.",
-          "published": "2026-12-18T18:30:26+00:00"
+          "title": "Canadien 3 – Sabres 4 (P) | Zach Benson achève le Tricolore",
+          "link": "https://www.lapresse.ca/sports/hockey/2026-12-18/canadien-3-sabres-4-p/zach-benson-acheve-le-tricolore.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Les Sabres de Buffalo ont freiné la lancée du Canadien, vendredi soir au KeyBank Center.",
+          "published": "2026-12-19T03:29:48+00:00"
         },
         {
-          "title": "Nouvelle attaque de Kiev contre le pont de Crimée",
-          "link": "https://www.ledevoir.com/monde/europe/1033628/nouvelle-attaque-kiev-contre-pont-crimee",
-          "source": "Le Devoir",
-          "summary": "La circulation routière sur le pont était déjà suspendue depuis les précédentes attaques en novembre.",
-          "published": "2026-12-18T18:03:20+00:00"
+          "title": "Une défaite pour Samuel Montembeault à son retour",
+          "link": "https://www.journaldemontreal.com/2026/12/18/une-defaite-pour-samuel-montembeault-a-son-retour",
+          "source": "Journal de Montreal",
+          "summary": "Le gardien a réalisé 23 arrêts devant le filet des Griffins de Grand Rapids",
+          "published": "2026-12-19T02:44:54+00:00"
         },
         {
-          "title": "«Dunesday», la double sortie qui captive les fans de «Dune» et des «Avengers»",
-          "link": "https://www.ledevoir.com/culture/cinema/1033625/dunesday-double-sortie-captive-fans-dune-avengers",
+          "title": "Dix-sept Premières Nations poursuivent l’Alberta et Ottawa pour leurs droits sur l’eau",
+          "link": "https://www.ledevoir.com/politique/canada/1033766/dix-sept-premieres-nations-poursuivent-alberta-ottawa-droits-eau",
           "source": "Le Devoir",
-          "summary": "Des cinémas américains organisent ce week-end des projections 24h sur 24 pour contenter les amateurs des deux franchises.",
-          "published": "2026-12-18T17:50:31+00:00"
+          "summary": "Elles demandent aux tribunaux de reconnaître que leurs droits sur l’eau sont protégés par la Constitution.",
+          "published": "2026-12-19T01:35:33+00:00"
         },
         {
-          "title": "D’où vient la mode des chandails laids de Noël?",
-          "link": "https://www.ledevoir.com/actualites/societe/1033622/ou-vient-mode-chandails-laids-noel",
-          "source": "Le Devoir",
-          "summary": "Le troisième vendredi de décembre est désigné Journée internationale du pull de Noël depuis 2011.",
-          "published": "2026-12-18T17:44:10+00:00"
+          "title": "Comment jouer au jeu «Solitaire» sans publicités et sans frais ou par abonnement?",
+          "link": "https://www.journaldemontreal.com/2026/12/18/comment-jouer-au-jeu-solitaire-sans-publicites-et-sans-frais-ou-par-abonnement",
+          "source": "Journal de Montreal",
+          "summary": "Longtemps gratuit sur Windows 3 à 7, le jeu Solitaire est truffé de publicités à moins d’opter pour l’abonnement payant.",
+          "published": "2026-12-19T01:13:42+00:00"
+        },
+        {
+          "title": "Geneviève Bujold en cinq films",
+          "link": "https://www.lapresse.ca/cinema/2026-12-18/genevieve-bujold-en-cinq-films.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Discrète au grand écran ces dernières années, l’actrice québécoise Geneviève Bujold s’est éteinte à l’âge de 84 ans, en Californie, où elle résidait depuis les années 1970. La Presse vous propose un bref survol de sa…",
+          "published": "2026-12-19T01:00:00+00:00"
+        },
+        {
+          "title": "Acquittée d’homicide involontaire | « Une victoire pour les patients », dit une anesthésiste",
+          "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-18/acquittee-d-homicide-involontaire/une-victoire-pour-les-patients-dit-une-anesthesiste.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Accusée à tort d’avoir tué un patient sur la table d’opération en 2019, Isabelle Desormeau a été traitée en paria pendant des années. « Ils m’ont détruite », confie l’anesthésiste. Pourtant, elle n’aurait jamais dû être…",
+          "published": "2026-12-19T00:45:00+00:00"
+        },
+        {
+          "title": "L'administration Trump ne peut pas détenir des migrants à Guantanamo, tranche une juge",
+          "link": "https://www.journaldemontreal.com/2026/12/18/ladministration-trump-ne-peut-pas-detenir-des-migrants-a-guantanamo-tranche-une-juge",
+          "source": "Journal de Montreal",
+          "summary": "Une juge américaine a estimé que le gouvernement Trump ne peut pas détenir des migrants en attente d'expulsion sur la base militaire de Guantanamo.",
+          "published": "2026-12-19T00:41:44+00:00"
+        },
+        {
+          "title": "Droits des personnes handicapées | Une victoire et de l’espoir pour Fatima",
+          "link": "https://www.lapresse.ca/actualites/chroniques/2026-12-18/droits-des-personnes-handicapees/une-victoire-et-de-l-espoir-pour-fatima.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Je vous racontais récemment le combat de Fatima Zahra Abderrahmane, brillante étudiante en psychologie et athlète paralympique de 22 ans qui tente depuis des mois d’obtenir davantage de soutien à domicile pour…",
+          "published": "2026-12-19T00:30:00+00:00"
         }
       ]
     },
@@ -159,74 +159,74 @@
       "label": "France",
       "items": [
         {
-          "title": "Un avion Air France qui reliait Paris à Miami dérouté vers l’Islande après un incident à bord",
-          "link": "https://www.lefigaro.fr/international/un-avion-air-france-qui-reliait-paris-a-miami-deroute-vers-l-islande-apres-un-incident-a-bord-20261218",
-          "source": "Le Figaro",
-          "summary": "L’aéronef avait décollé à 16h18 heure française, et a été dérouté alors qu’il était quasiment à mi-chemin.",
-          "published": "2026-12-18T21:35:14+00:00"
+          "title": "Les Etats-Unis ouvrent la voie à l’expulsion de milliers de réfugiés somaliens n’ayant pas le statut de résident permanent",
+          "link": "https://www.lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html",
+          "source": "Le Monde",
+          "summary": "L’administration de Donald Trump, qui cible régulièrement les Somaliens vivant sur le sol américain, accuse notamment les réfugiés de ce pays d’avoir « recours de manière disproportionnée aux prestations sociales…",
+          "published": "2026-12-19T02:40:37+00:00"
         },
         {
-          "title": "Euro de handball : l’exploit des Bleues, qui font chuter les Norvégiennes en demi-finale",
-          "link": "https://www.lefigaro.fr/sports/handball/euro-de-handball-l-exploit-des-bleues-qui-font-chuter-les-norvegiennes-en-demi-finale-20261218",
-          "source": "Le Figaro",
-          "summary": "Les joueuses de l’équipe de France de handball se sont imposées après prolongation, ce vendredi, face aux Norvégiennes (33-32 ap), triples championnes d’Europe en titre, en demi-finale de l’Euro. Elles affronteront les…",
-          "published": "2026-12-18T21:32:35+00:00"
+          "title": "Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture",
+          "link": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
+          "source": "Le Monde",
+          "summary": "La capture du président vénézuélien et de son épouse par des militaires américains, le 3 janvier, dans la capitale du pays, avait permis à ce gradé de l’armée de terre de réaliser des gains considérables sur la…",
+          "published": "2026-12-19T00:57:12+00:00"
         },
         {
-          "title": "Norvège-France : revivez la folle demi-finale des Bleues qui font plier les triples championnes d’Europe",
-          "link": "https://www.lefigaro.fr/sports/handball/en-direct-norvege-france-les-bleues-face-a-un-defi-xxl-en-demi-finale-de-l-euro-20261218",
+          "title": "Euro de handball : victorieuses héroïques des favorites norvégiennes, les Bleues se qualifient pour la finale",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/19/euro-de-handball-victorieuses-heroiques-des-favorites-norvegiennes-les-bleues-se-qualifient-pour-la-finale_6822985_3242.html",
+          "source": "Le Monde",
+          "summary": "Les joueuses françaises ont su livrer un combat de chaque instant, vendredi soir, en Pologne, pour venir à bout (33-32) des championnes en titre, au terme d’un match époustouflant.",
+          "published": "2026-12-19T00:47:17+00:00"
+        },
+        {
+          "title": "Un homme condamné à perpétuité pour les viols et le meurtre de Vanesa, 14 ans, en 2022 dans le Lot-et-Garonne",
+          "link": "https://www.lemonde.fr/societe/article/2026/12/19/un-homme-condamne-a-perpetuite-pour-les-viols-et-le-meurtre-de-vanesa-14-ans-en-2022-dans-le-lot-et-garonne_6822952_3224.html",
+          "source": "Le Monde",
+          "summary": "L’adolescente, enlevée à la sortie de son collège à Tonneins, avait été violée puis étranglée avec une ceinture de sécurité. La défense a pointé des dysfonctionnements dans la prise en charge de son meurtrier…",
+          "published": "2026-12-19T00:06:20+00:00"
+        },
+        {
+          "title": "Présidentielle 2027 : Bruno Retailleau, invité surprise d’une famille d’origine algérienne dans une émission de David Pujadas",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-bruno-retailleau-invite-surprise-d-une-famille-d-origine-algerienne-dans-une-emission-de-david-pujadas_6822919_823448.html",
+          "source": "Le Monde",
+          "summary": "Dans un programme baptisé « Devine qui vient dîner », le journaliste propose à des particuliers de recevoir chez eux un candidat à la présidentielle dont ils ignorent l’identité jusqu’au dernier moment, à l’instar de…",
+          "published": "2026-12-18T23:48:55+00:00"
+        },
+        {
+          "title": "Mobilisation du samedi 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris",
+          "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-samedi-19-decembre-la-justice-confirme-l-interdiction-du-parcours-entre-republique-et-nation-a-paris_8335875.html#xtor=RSS-3-[lestitres]",
+          "source": "France Info",
+          "summary": "La préfecture de police avait interdit jeudi le parcours entre les deux places déclaré par la coordination nationale des gilets jaunes, l'Interfac et des organisations lycéennes et étudiantes ainsi que le syndicat…",
+          "published": "2026-12-18T23:11:19+00:00"
+        },
+        {
+          "title": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
+          "link": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-[lestitres]",
+          "source": "France Info",
+          "summary": "Les budgets de l'Etat et de la Sécurité sociale pour 2027, adoptés vendredi soir, comportent près de 60 milliards d'euros d'économies pour ramener le déficit à 5% en 2027.",
+          "published": "2026-12-18T23:04:54+00:00"
+        },
+        {
+          "title": "Donald Trump annonce qu’il rencontrera Kim Jong-un «l’année prochaine»",
+          "link": "https://www.lefigaro.fr/international/donald-trump-annonce-qu-il-rencontrera-kim-jong-un-l-annee-prochaine-20261218",
           "source": "Le Figaro",
-          "summary": "L’équipe de France féminine de handball a réussi l’exploit d’éliminer la Norvège (33-32 a.p.), championne olympique, d’Europe et du monde en titre, en demi-finales de l’Euro.",
-          "published": "2026-12-18T21:30:25+00:00"
+          "summary": "Le président américain a affirmé vendredi prévoir de rencontrer le dirigeant nord-coréen, alors qu’il recevait le président sud-coréen dans sa résidence de Floride.",
+          "published": "2026-12-18T23:02:16+00:00"
+        },
+        {
+          "title": "«Ces parasites l’ont bien mérité» : Luigi Mangione, ce bourgeois diplômé, auteur d’un manifeste rageur contre le système de santé américain",
+          "link": "https://www.lefigaro.fr/international/ces-parasites-l-ont-bien-merite-luigi-mangione-ce-bourgeois-diplome-auteur-d-un-manifeste-rageur-contre-le-systeme-de-sante-americain-20241211",
+          "source": "Le Figaro",
+          "summary": "PORTRAIT - Ce jeune ingénieur de 28 ans, issu d’une riche famille du Maryland, a été condamné vendredi par une juge fédérale de New York à un peu plus de 35 ans de prison pour la mort de Brian Thompson. Ce dernier,…",
+          "published": "2026-12-18T23:01:47+00:00"
         },
         {
           "title": "Euro de handball : les Bleues réalisent l'exploit en éliminant la Norvège (33-32), meilleure nation mondiale, et se qualifient pour la finale",
           "link": "https://www.franceinfo.fr/sports/handball/euro-de-handball-les-bleues-realisent-l-exploit-en-eliminant-la-norvege-33-32-meilleure-nation-mondiale-et-se-qualifient-pour-la-finale_8335812.html#xtor=RSS-3-[lestitres]",
           "source": "France Info",
           "summary": "Les Françaises rejoignent l'Allemagne en finale après avoir écarté les triples championnes d'Europe en titre.",
-          "published": "2026-12-18T21:29:20+00:00"
-        },
-        {
-          "title": "Stage de Hamza «la Douane» dans les cuisines présidentielles : l’Elysée confirme la rencontre avec Macron et calme le jeu",
-          "link": "https://www.liberation.fr/politique/stage-de-hamza-la-douane-dans-les-cuisines-presidentielles-lelysee-calme-le-jeu-20261218_G36V5Q7MOFAWRCGTTJSVY2G3HE/",
-          "source": "Liberation",
-          "summary": "Au lendemain de l’annonce d’un stage dans les cuisines présidentielles décroché par le collégien, connu pour avoir arrosé la foule du canal Saint-Martin pendant la canicule cet été, la présidence assure ce vendredi 18…",
-          "published": "2026-12-18T21:20:32+00:00"
-        },
-        {
-          "title": "Le ministre de l'Economie salue l'adoption d'un budget 2027 \"équilibré et ambitieux\" permettant de réduire le déficit public \"à 5% du PIB\"",
-          "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]",
-          "source": "France Info",
-          "summary": "Aucune des quatre dernières motions de censure de la gauche n'a été adoptée vendredi soir validant de fait les deux textes budgétaires.",
-          "published": "2026-12-18T21:14:26+00:00"
-        },
-        {
-          "title": "«Le Mainate» de Luc-Michel Fouassier, revivre de sa plume",
-          "link": "https://www.liberation.fr/culture/livres/le-mainate-de-luc-michel-fouassier-revivre-de-sa-plume-20261218_WPV7S6WXEBBCRNBQUU3YRMU6RA/",
-          "source": "Liberation",
-          "summary": "Un homme accablé retrouve l’allégresse grâce à la compagnie d’un oiseau bourru et bavard.",
-          "published": "2026-12-18T21:06:00+00:00"
-        },
-        {
-          "title": "Autoroutes : en plein bras de fer avec Vinci, le gouvernement refuse de prolonger les concessions du groupe",
-          "link": "https://www.lefigaro.fr/conjoncture/autoroutes-en-plein-bras-de-fer-avec-vinci-le-gouvernement-refuse-de-prolonger-les-concessions-du-groupe-20261218",
-          "source": "Le Figaro",
-          "summary": "Vinci avait suggéré au gouvernement d’allonger d’un an ses contrats pour compenser la hausse de sa taxation, contenue dans le budget pour 2027.",
-          "published": "2026-12-18T21:04:49+00:00"
-        },
-        {
-          "title": "Emmanuel Macron a-t-il promis un stage à Hamza « la douane » ? L’Elysée répond à la polémique et assure que l’adolescent, connu des réseaux sociaux, n’a « aucun passe-droit »",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/18/emmanuel-macron-a-t-il-promis-un-stage-a-hamza-la-douane-l-elysee-repond-a-la-polemique-et-assure-que-l-adolescent-connu-des-reseaux-sociaux-n-a-aucun-passe-droit_6822894_823448.html",
-          "source": "Le Monde",
-          "summary": "Invité jeudi soir sur BFM-TV, le collégien a raconté avoir obtenu un rendez-vous à l’Elysée le 22 décembre après avoir croisé Emmanuel et Brigitte Macron sur les Champs-Elysées, aux abords du marché de Noël.",
-          "published": "2026-12-18T20:48:24+00:00"
-        },
-        {
-          "title": "Tsahal voué à «rester très longtemps» à Gaza selon Eisenkot, appel au calme après les manifestations pro-Nétanyahou… L’actu en Israël ce vendredi 18 décembre",
-          "link": "https://www.liberation.fr/international/moyen-orient/tsahal-voue-a-rester-tres-longtemps-a-gaza-selon-eisenkot-appel-au-calme-apres-les-manifestations-pro-netanyahou-lactu-en-israel-ce-vendredi-18-decembre-20261218_Q3ZILRSXXZGLVMIFHWNZZCXQPI/",
-          "source": "Liberation",
-          "summary": "L’essentiel des informations du jour au sujet de l’Etat hébreu.",
-          "published": "2026-12-18T20:46:29+00:00"
+          "published": "2026-12-18T22:58:44+00:00"
         }
       ]
     },
@@ -325,6 +325,27 @@
       "label": "Actualites diabete",
       "items": [
         {
+          "title": "Pas seulement les sucreries, de nombreux facteurs provoquent des fluctuations de la glycémie",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVk1nR242WWg1dXp1eGhORVluanNHQVRuaElGLTRONkFIYkkwUGJfZG1SY25uSGQ1bHZ4SFlxeXVRMHNmZTFQbHExSmE4OVd5TTRJdEhNX0RsU3ZJQWpjRDJMNlFnVVVOVEx2MlhIcEhEVGdZTUZaR0ZrREdJYnAweTFhZ3laYW1faTJuLTJmWUdlTHFqZUxkajAxLWl4c1k4RWc?oc=5",
+          "source": "Laodong.vn",
+          "summary": "Pas seulement les sucreries, de nombreux facteurs provoquent des fluctuations de la glycémie Laodong.vn",
+          "published": "2026-12-19T03:30:00+00:00"
+        },
+        {
+          "title": "Mounjaro Users With Type 2 Diabetes Reached Strict Blood Sugar and Weight Goals More Often Than Ozempic Users",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX0xPWDZEa0prRlF2RHQzM1NpQWVNNFBxRXFaZzRhQmt3eVZDZmFMWkVDVGFKZXFSZ0N0T1JSbDY2Y05rc3B2RjFQcXlDN0tRLTdaQkx2RzhEVElnN0U1Rk80WHV5dlp0dWdqRlRmbU5MYm5Jak5pak1aRUFadTdXMTZpTQ?oc=5",
+          "source": "Medical Daily",
+          "summary": "Mounjaro Users With Type 2 Diabetes Reached Strict Blood Sugar and Weight Goals More Often Than Ozempic Users Medical Daily",
+          "published": "2026-12-19T02:10:31+00:00"
+        },
+        {
+          "title": "Update after The Chase star collapses",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRFljYmpkZ0puSmJhUlhUZU9OajREMzJ3c0k4N0ZDeERoRE5XWVN1Vy1QUlFDZHhoZDNYNW92Tm42c21VQ0lPN3I5VzVmZ0N3NGlBbXM3ZlhvVU5PLTBlZ2NUZW83MkNGajZGWEM5bmgyb0hYUlVhRUxra29IcmN2eW8xN2RfVVJCei1JYnhLOGxfZ1NtWVhNVjZnNnVSWUlFd1JWT0ZseDZRSWRBR2ZyUGZ2THZDUHQ4emp5TW1CdW5Nd0tGOWU5bjRqaW9MY1BCQ05JNnpfb19lMkF4bDZJcjE2T0pFa3ZOWGUyNUUtb2xfQ0nSAfgBQVVfeXFMTW43TE9uSUM4aUFTb3Z6b0M1amxEaGtRRlpBWWhJdGpzZG44UUcxYm1HdENWZENkOVNQbU9UdUVQcXpWNkJTUXAzNXRlOWFsMklUX1RNUEtOVlc0cUFsQlE5OC1BQkxaUHpPeGVqemxCbFQ2STBzVlBoN0FFaThUUlBvTExFVThrejgzTTNPNjhMYS12MWhTN28zRUFNSEowR01qUDU3d3BELTB2aGQxZGZaZ3NwOHBZZDJ5UHUzR3pFRWE2WnF4RXBBQkJfTWlpbUl4bGJfSm9VQTVocXdjU0tGNmlFUWRCVjhQOWVlNzhqa1NacEpucDE?oc=5",
+          "source": "News.com.au",
+          "summary": "Update after The Chase star collapses News.com.au",
+          "published": "2026-12-19T01:25:52+00:00"
+        },
+        {
           "title": "Andrea Petkovic says Zverev's diabetes is the only asterisk his season deserves",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT0d5TWZfR3hxMExCaWUxR0phS0FiZWVGTnAzalZyZ2pUUXBTTXY2cDhHelRxV21QMkNjMFdnMGZ2ZDdKRUdlc09PTWFfYi1aVE0xcjFmZ0FEOEZ5ZHhpTl9NcUFZUjk0YzJJRUcweU0tUWRhQ0Nha2F3enctdjMtaVBwOVhTWWVDRVJZdnpQZnlfemN6THdKM01uenNKQktxeVEtcWFpY3lvUlRpbFZOQXBqajh0b2pqSzhCczBMV1RaNVd1bGMzNFdZbm5STTNVS1hMSmpmMWNOOXhBOUE?oc=5",
           "source": "Tennis World USA",
@@ -350,7 +371,14 @@
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTW9DYVBmQllvX3dHRGdvWHhvbjhnMTdhWmJZdE9oTHgwSkJBbEJETmhjYUFicERMSUU2TVJOVzl5LTZXX2NvdWVnZ0w5N2xfZTM3amhwcG5LdVhsc21qVXE5UDFwWHhaUjg5ZUp1dnRpTkptbTZZaEpLX25rOTVkdm96THhGTmdRb2NF?oc=5",
           "source": "UCLA Health",
           "summary": "Research ongoing for type 1 diabetes treatments UCLA Health",
-          "published": "2026-12-18T20:08:05+00:00"
+          "published": "2026-12-18T20:09:52+00:00"
+        },
+        {
+          "title": "Primary Care Pharmacy–Led Diabetes Management Enhanced by Endocrinology Telementoring",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNek1obmRkbE1xc3F6bG9TbmpxeTRhX2tOQXNhTDZHM0hxRHpsdUptMzMzZHBPTFZtWlgtc0I1SXd4VzJiaS1jTVBXY1NEQkZtRjVIZzdJbTMyNjJXUWFNQ3RtLUk1UUhMbzYzMTR3d3lZdDZhYXU3X3Z0c3Z1bXhxNm90UWZBdHdtSjRISjFJaWJHSXpIM1c0WDdkREtVcWpaZFlqVDlOYlhLTGo2ME9ENw?oc=5",
+          "source": "The American Journal of Managed Care",
+          "summary": "Primary Care Pharmacy–Led Diabetes Management Enhanced by Endocrinology Telementoring The American Journal of Managed Care",
+          "published": "2026-12-18T20:00:00+00:00"
         },
         {
           "title": "Tree nuts linked to lower diabetes risk",
@@ -381,13 +409,6 @@
           "published": "2026-12-18T17:47:00+00:00"
         },
         {
-          "title": "Obésité : Glemway, la nouvelle injection de Novo Nordisk autorisée aux Etats-Unis promet une perte de poids de 20",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNd0RBVUlDSTVSMHcxcnFSWE5SVHI2eXdVbGxNVzk4WFVDU2lPUmNYaGd6VEZzQTZoYkE0Vy05dHFTbXNWc0NDNTlPTDg0dWF1ZTZ0eWhGVV9NeUNrME0zVmZPNTBmaWs0aWJzcmVOTGJ2NnpFSnFINVFnZ0Q1dVY4cjZPakNHSW1TcHdLWmwxVW5Eb2dvVTh4ZDhiZEdXRkZrekNsdEFnbmI1NjZPVnJ2NnBHcTB1RGl4ZHg5aGxUc3BSNUVSQnJKWXZmdzlDR2ZYbGVTODZDdUdWRHpIdmdnMndKdEpqUjdmMjBmOUJoT1hkdGx4cTR3?oc=5",
-          "source": "Doctissimo",
-          "summary": "Obésité : Glemway, la nouvelle injection de Novo Nordisk autorisée aux Etats-Unis promet une perte de poids de 20 Doctissimo",
-          "published": "2026-12-18T17:43:27+00:00"
-        },
-        {
           "title": "Eledon Pharmaceuticals Receives Landmark $20M Commitment from Breakthrough T1D",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOenE1THNtZmtVQllDdG9PMlBGVWUxeElNaVd0dDcyU2dHNUtRVU5IQjBtMXNhTUplNXM5M2JKc1ZEYWNCMFQ5RjU1VnJGWl8tOGNuZGZfU3FZakx6X1BMdEJuNE5FRFFabDh5emdrNXZVRkxXYkFPWThENXcxcjRfZEI2ZVlFQQ?oc=5",
           "source": "Breakthrough T1D",
@@ -406,7 +427,7 @@
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdllKVnU0Ym96NS1vNHdkVEIyVEgwY0NiSUk3UkN4VWwxUExpbzhpTGROR21sRXl5VmxfM21hVlJtTkdEcHJpR1RRT0kyUVlvZWxETUNldE9JUWlHUXBSdFhkU0RfZjRJT0xPVDZEbE1fVnZOOV9nTEZmTXJTYVBrTlRFcG10V2lEbFJvWmMwUDZ0czR4T0JlNWR6dE1uUkFxNHlsZ1JPYw?oc=5",
           "source": "The Journal Record",
           "summary": "OU Health center marks 25 years in diabetes research network The Journal Record",
-          "published": "2026-12-18T17:17:36+00:00"
+          "published": "2026-12-18T17:18:54+00:00"
         },
         {
           "title": "Could Your Gut Bacteria Make the Flu Hit Harder With Diabetes?",
@@ -414,13 +435,6 @@
           "source": "Dr. Axe",
           "summary": "Could Your Gut Bacteria Make the Flu Hit Harder With Diabetes? Dr. Axe",
           "published": "2026-12-18T17:03:27+00:00"
-        },
-        {
-          "title": "UAB leads $11.45 million study to optimize telehealth care for rural adults with diabetes and hypertension",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTl9WVWJ2Zzl0YjExZ0ZTX092QVJ5VDZJbHpqMGVjbU5mR2xVUFFlVGhGX19sSjBMeXI1MkFOb1J2eUhtMnllUmxnakxhV1Q1WXZsTUV4R0FUQ3pEZC1xbEZxTi1qdmNKMGpmSWRKOE44Wnk4Tzh2WFR4dXlwZjRfSjhGT2k1aUVyWFE1MWpiUUlwUHVESHVZXzhqWTBQczJtdDE1OV9BT3lFakRoR1hhb2poYUkxbnBfVjRLV3Y5cU9KcVFTR0VORkVja21CRW1wV0RXOWtLV2I0SmFTQ2RBLWppMVc?oc=5",
-          "source": "The University of Alabama at Birmingham",
-          "summary": "UAB leads $11.45 million study to optimize telehealth care for rural adults with diabetes and hypertension The University of Alabama at Birmingham",
-          "published": "2026-12-18T16:38:01+00:00"
         },
         {
           "title": "The Chase Mark Labbett's diabetes diagnosis after nurse asks 'are you sure'",
@@ -442,6 +456,13 @@
           "source": "Midi Libre",
           "summary": "Le médicament anti-obésité et diabète Foundayo arrive en France : date, prix, remboursement… Tout savoir sur ce nouveau traitement Midi Libre",
           "published": "2026-12-18T15:51:00+00:00"
+        },
+        {
+          "title": "Spirit of North Carolina Award Goes to NCBiotech Grantee",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOHlYNnBxVkpNaXhNbWxtanZsMEk2V2NhVnBhbXlocmh2NVFwV3kyUjF3Nk4tbFdiRTQxaXNuQnF1dWM1Wk5xOXVJLThVMTNNTlpkTTNUZG5GbE1uWUsyNDVCSVZlOFZpOGR0UEZxaU5vWWp0c2syc1JzYmtrTzZ4dnhrSTVSMWV6b1d5SlVVUjNpVW5JZkFpSlloYXg3SFE?oc=5",
+          "source": "BioBuzz",
+          "summary": "Spirit of North Carolina Award Goes to NCBiotech Grantee BioBuzz",
+          "published": "2026-12-18T15:41:28+00:00"
         },
         {
           "title": "Diabète, infertilité, douleurs digestives, traitement… Ce que l’on ne connaît pas de cette maladie génétique héréditaire",
@@ -486,6 +507,27 @@
           "published": "2026-12-18T13:50:23+00:00"
         },
         {
+          "title": "Obésité/diabète : le comprimé Foundayo de Lilly disponible en France dès lundi",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaTBYRXF3dVgtbE1ESnA2M1ZsVVBhWnczX1Zkam5MLUdNSkJEY2ZkWU5oWEdMNXEwWnhXbE9nRGw4TWpUME92NVFsbG1yMHJyaUtDRkdhVWIzRzJndmpaRHBNZ2JnOW14c1BBcll5V090V0hRR0R2WVVfd05qdXBOVzdOV0t3U1pSUzB2aXY2S2ctdjRuUXg0cXpJZUNFMmxfbU5pN1Q5ZDJIX2ZiaWNKZWIyNXgwcHZWSkY0?oc=5",
+          "source": "Le Figaro",
+          "summary": "Obésité/diabète : le comprimé Foundayo de Lilly disponible en France dès lundi Le Figaro",
+          "published": "2026-12-18T13:29:09+00:00"
+        },
+        {
+          "title": "‘Dad, I think I’m about to die’: Jemima’s unseen diabetes battle",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaDZadHo2REJ6TmNJS2drT0F3anpIOFFmc0d0UVdwSUhicW1mYzlUaGZzWndJSEFvYy1TakY1Qk5sZUdIY1BSUlVHMFhSNk1rM1k3NF9RWHNoTHRobzRPbDZoaEdGbE1aUjNvLWlKWEx4d05IM25STXBLel9COGs5WWNGZ25yblZmOUpSZW93dnVReUNCWV9qYjhUTm1ZVmZSS2dtZElEaXZwbl9jR2c0blFUcUFCWUFUNno5N0tmV0lyUUVreGEweE5reUdsMWlh?oc=5",
+          "source": "The Australian",
+          "summary": "‘Dad, I think I’m about to die’: Jemima’s unseen diabetes battle The Australian",
+          "published": "2026-12-18T13:03:08+00:00"
+        },
+        {
+          "title": "Century submits IND for CNTY-813 for type 1 diabetes",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRFN4enh1V2tjTHdleEZ5TmRwUHZNdWROYXdIelZBUjlETHh5YlZzSU5NWWVGU3FUY1AzYXpmcU94amJIYlpXMGRjejVaTEd4OUIwcE1hWk1FVjBQd054WmRBdlFMVDhKYk5uUGxsQnBBUUpXQ1RWN2VwVTlDMzR5Mm9lOWphVUM2RWtTV29OTEZzREdwMUE4UQ?oc=5",
+          "source": "BioWorld News",
+          "summary": "Century submits IND for CNTY-813 for type 1 diabetes BioWorld News",
+          "published": "2026-12-18T13:00:00+00:00"
+        },
+        {
           "title": "Obésité et diabète : le nouveau traitement oral Foundayo, du laboratoire Lilly, sera disponible en France dès lundi mais ne sera pas remboursé",
           "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQenA4a1FHS0NZNDJwYU1mMzZhNU1JaXNPb1NBMWVFajBmakhSc3JsWXNLa0VkYWw5RHBnZ3RfSFdZSnNwb05rQ1BoMG1fY2hzUEx4V0RnUnF2XzZMcnN1RmdocGtxRFRzYVFqYTdodk1XZGdGRExzRWVIcVdwa0VGQXJBeXpTTWxkNlY0dGtqTnpxaUdyUWVFdTZZczRGeDNCR0RsVFM1aVlBSTVtY2pXcEFrbzloSkZ4d0FIWDJ3cHpzUGF3NG5aQ29FWk9hNG5mOUFfY0V3SjBnU0RiTVlsVXFTS1hVbWVqRUN6WElmaW40VUlfelRCcFd6NFZ2emdRU2hld09Gemd6RHM4Uzd5NUFKR1BPbk5teFA2Q3JR?oc=5",
           "source": "Sud Ouest",
@@ -505,13 +547,6 @@
           "source": "La Voix du Nord",
           "summary": "Le comprimé Foundayo de Lilly contre l’obésité et le diabète sera en vente dès lundi dans les pharmacies en France La Voix du Nord",
           "published": "2026-12-18T12:29:54+00:00"
-        },
-        {
-          "title": "Obésité/diabète : le comprimé Foundayo de Lilly disponible en France dès lundi",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mc3FVdUxxLWw1a01BVXNKUm50dlVOdVdvWFNOZzEybHRHVURJN2dJQ3AxRDRSWEhpMEcyU2wwZXEySUlJVTMxMm1DUDFmQWlGSnVzWUxhUlp1ZDNOYTBHSmxB?oc=5",
-          "source": "TradingView",
-          "summary": "Obésité/diabète : le comprimé Foundayo de Lilly disponible en France dès lundi TradingView",
-          "published": "2026-12-18T12:07:09+00:00"
         },
         {
           "title": "Test au sucre pendant la grossesse : pourquoi l'HGPO n'est pas forcément aussi terrible qu'on le croit",
@@ -568,41 +603,6 @@
           "source": "Medscape",
           "summary": "Automated Insulin Shows Promise for Pregnant Patients Medscape",
           "published": "2026-12-18T10:12:06+00:00"
-        },
-        {
-          "title": "Exercise May Reduce Diabetes Progression in Prediabetes, Review Finds",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcnVhWU9WS2FvanlxcUMzQm1VWmYtWUQxc3F6bGMxWnA0dEhfbEhkSjducW1JamlSb2FFUGcweS1wUHJkSUp6YzZYaDBVTUQ0VVdKMmdxRUVSTW5Pd2V1dXFkWnl2OHhQR2lJaTNtSkdOREJMZUF0blVKUW1MX3JQa05TTWJ4UG9aQVFCSzZzZXUtOUZxeC1hbA?oc=5",
-          "source": "Bioengineer.org",
-          "summary": "Exercise May Reduce Diabetes Progression in Prediabetes, Review Finds Bioengineer.org",
-          "published": "2026-12-18T09:58:30+00:00"
-        },
-        {
-          "title": "Prediabetes Reversal May Lower Pancreatic Cancer Risk",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzdYV1V4bkZlU0Q1NGdGS2JfaGx5dHA5UnJWWkdPYUZkcEZ0Rm1qTWxLRll0aVRwYVZ3LS1yM2Y4UEZzS1pHWEpxZ25jSkNrT1hnNHMzcUFDU3FpUXdZb0pld2xuQmY2dXlVSF94TXFtV0RFUmhTNHZkajJTVWdxOTgxaUs3V1ZMbWVBT0hCbWloMFZ0Q1cwTXRPLWkxWVQyVElDUzZ3?oc=5",
-          "source": "Medscape",
-          "summary": "Prediabetes Reversal May Lower Pancreatic Cancer Risk Medscape",
-          "published": "2026-12-18T09:48:01+00:00"
-        },
-        {
-          "title": "WellSpan program helps prevent Type 2 diabetes",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wMXRfLWJLRzlfc0Vua0xIYWloOUZ0WXRPdzQ2Ylg3VUIwUWRHVWNtdG5PYzdDM2o4QUlpbFYzZmZXRVlxdDNMc25MNHh5ZWJibHIzZ04yakYzUFJnOWJoOFZPczJnX0RkbkNzQ29rX3lydk9pYXo0Nkl4X0M?oc=5",
-          "source": "WellSpan Health",
-          "summary": "WellSpan program helps prevent Type 2 diabetes WellSpan Health",
-          "published": "2026-12-18T09:40:52+00:00"
-        },
-        {
-          "title": "ASK THE DOCTORS: Research ongoing for Type 1 diabetes treatments",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWVNJd05hQVprN05wM2JvamhoMXRXeFVNUDVsaXBnMTlxdldudGU4a3BBQXZzWlhRNERET3Nqa1VMNE15T0hJMlAxYVZjejRXNmktTGtNZHJJRVV3MzJnbUZpazFZeW5TTlZPbEx2WVNlN1FwNXFKa0R6Zm43YmswMDU4SzJMMGQ4NDA0dnRvZ1lUZFhoVGpGV0ltcUozYnJieHVMQS1jazZaVm1nbDN0Sk9MZU1kaW5DZ2dTMUtyT2ZyWkVZOWdVb1BuZFREZXpnVVUzc2l1c3QwYlFyWW9LMF9qcXVZUQ?oc=5",
-          "source": "Rockdale Citizen",
-          "summary": "ASK THE DOCTORS: Research ongoing for Type 1 diabetes treatments Rockdale Citizen",
-          "published": "2026-12-18T09:00:00+00:00"
-        },
-        {
-          "title": "FDA approves Lilly’s Foundayo pill for Type 2 diabetes",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaVJkemtfNU9VMDhrek9jajhKb1lZUzI5enBCb2xNbkEwaVBBa2ZHUFYweS01dVAwRS1ybEJvTFZCS0hwNWw4SzRVU21GdmJpaUJrQzJOMDZLa0dDb2o5cnZjR3U0WmUwaE96TVI1ZnBXUXhLSXZuaTBoRUNJR09qcnJ3T0l2VjY5OGc?oc=5",
-          "source": "The Hamilton County Reporter",
-          "summary": "FDA approves Lilly’s Foundayo pill for Type 2 diabetes The Hamilton County Reporter",
-          "published": "2026-12-18T08:48:17+00:00"
         }
       ]
     }
