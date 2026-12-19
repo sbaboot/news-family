@@ -1,9 +1,44 @@
 {
-  "generated_at": "2026-12-19T20:53:40.706613+00:00",
+  "generated_at": "2026-12-19T23:43:41.462479+00:00",
   "sebastien": {
     "monde": {
       "label": "Monde",
       "items": [
+        {
+          "title": "Le mandat de la Monusco prolongé d’un an",
+          "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an",
+          "source": "France 24",
+          "summary": "L'ONU prolonge d'un an le mandat de ses Casques bleus en République démocratique du Congo.",
+          "published": "2026-12-19T21:30:34+00:00"
+        },
+        {
+          "title": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
+          "link": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
+          "source": "© Ariel Schalit, AP Photo",
+          "summary": "Plusieurs milliers de manifestants ont répondu à l'appel de Benjamin Netanyahu à manifester samedi soir à Tel-Aviv pour contester le gouvernement de Gadi Eisenkot. Les jours précédents, des manifestations du camp de…",
+          "published": "2026-12-19T21:25:11+00:00"
+        },
+        {
+          "title": "Les diasporas africaines peuvent-elles vraiment développer l'Afrique ?",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-les-diasporas-africaines-peuvent-elles-vraiment-d%C3%A9velopper-l-afrique",
+          "source": "France 24",
+          "summary": "Des dizaines de milliards de dollars sont envoyés chaque année par les migrants vers les pays africains. Présentées comme le sixième continent de l'Afrique, les diasporas sont régulièrement désignées comme un moteur de…",
+          "published": "2026-12-19T21:24:02+00:00"
+        },
+        {
+          "title": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
+          "link": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html",
+          "source": "Le Monde",
+          "summary": "Alors que Donald Trump a prédit des événements « spectaculaires » à Cuba dans les deux prochaines années, son homologue cubain dénonce une « guerre multidimensionnelle » menée par Washington, mêlant sanctions,…",
+          "published": "2026-12-19T21:19:27+00:00"
+        },
+        {
+          "title": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
+          "link": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e",
+          "source": "France 24",
+          "summary": "Une semaine après l'arrivée de Gadi Eisenkot au pouvoir en Israël, rien n'a changé pour l'heure dans la bande de Gaza. Le frappes se poursuivent sur l'enclave, et la situation humanitaire est toujours extrême. Les trois…",
+          "published": "2026-12-19T20:53:22+00:00"
+        },
         {
           "title": "Poutine défend sa guerre au G20, hommage à Ginette Kolinka, premiers pas d'Eisenkot en Israël",
           "link": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261219-poutine-d%C3%A9fend-sa-guerre-au-g20-hommage-%C3%A0-ginette-kolinka-premiers-pas-d-eisenkot-en-isra%C3%ABl",
@@ -15,8 +50,8 @@
           "title": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
           "link": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
           "source": "Le Monde",
-          "summary": "Alors que la tension monte à Tel-Aviv, la fracture entre communautés s’exacerbe, sur fond d’accusations de trahison et de violences visant la minorité arabe.",
-          "published": "2026-12-19T20:05:41+00:00"
+          "summary": "Des manifestants ont bloqué l’un des principaux axes routiers de la métropole de Tel-Aviv. Selon la police, six policiers ont été blessés et ont nécessité des soins médicaux.",
+          "published": "2026-12-19T20:05:37+00:00"
         },
         {
           "title": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
@@ -38,41 +73,6 @@
           "source": "Le Monde",
           "summary": "« Nous élaborons actuellement un protocole d’urgence de l’UE visant à coordonner les interventions afin d’apporter un soutien rapide aux Etats membres confrontés à des actes hostiles ne constituant pas pour autant une…",
           "published": "2026-12-19T18:48:05+00:00"
-        },
-        {
-          "title": "🔴 Manifestations en direct : 73 000 personnes mobilisées selon le ministère de l'Intérieur, des tensions en fin de journée",
-          "link": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
-          "source": "France 24",
-          "summary": "",
-          "published": "2026-12-19T18:26:32+00:00"
-        },
-        {
-          "title": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
-          "link": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
-          "source": "Le Monde",
-          "summary": "L’incident, survenu à la mine de cuivre de Los Bronces, à quelque 65 kilomètres à l’est de Santiago, a contraint à arrêter six usines de traitement de l’eau potable en raison d’un excès de manganèse.",
-          "published": "2026-12-19T17:07:52+00:00"
-        },
-        {
-          "title": "En Cisjordanie, les opérations israéliennes se poursuivent après une alerte sécuritaire",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-en-cisjordanie-les-op%C3%A9rations-isra%C3%A9liennes-se-poursuivent-apr%C3%A8s-une-alerte-s%C3%A9curitaire",
-          "source": "France 24",
-          "summary": "Une alerte des services israéliens sur la possibilité d’une attaque de grande ampleur a entraîné un renforcement des opérations en Cisjordanie. Plusieurs villes ont été encerclées, des routes fermées et des points de…",
-          "published": "2026-12-19T16:53:58+00:00"
-        },
-        {
-          "title": "À Paris, des cortèges sauvages malgré les interdictions",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-%C3%A0-paris-des-cort%C3%A8ges-sauvages-malgr%C3%A9-les-interdictions",
-          "source": "France 24",
-          "summary": "Au canal Saint-Martin, la tension est montée en marge de la mobilisation du 19 décembre. Des groupes ont formé des barricades avec du mobilier urbain, tandis que des cortèges non autorisés se sont constitués malgré les…",
-          "published": "2026-12-19T16:50:44+00:00"
-        },
-        {
-          "title": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables »",
-          "link": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html",
-          "source": "Le Monde",
-          "summary": "Trois navires marchands ont été frappés, vendredi, par des drones en mer Noire, près des côtes roumaines, provoquant un incendie à bord de l’un d’eux et la disparition de son capitaine.",
-          "published": "2026-12-19T16:39:46+00:00"
         }
       ]
     },
@@ -84,17 +84,38 @@
       "label": "Quebec",
       "items": [
         {
-          "title": "Surf des neiges | Une première victoire en Coupe du monde pour Arnaud Gaudet",
-          "link": "https://www.lapresse.ca/sports/sports-d-hiver/2026-12-19/surf-des-neiges/une-premiere-victoire-en-coupe-du-monde-pour-arnaud-gaudet.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "title": "Des milliers de manifestants s’opposent à Eisenkot dans les rues d’Israël",
+          "link": "https://www.ledevoir.com/monde/moyen-orient/1033817/milliers-manifestants-opposent-eisenkot-rues-israel",
+          "source": "Le Devoir",
+          "summary": "Plusieurs d’entre eux ont exprimé leur souhait de voir Benjamin Nétanyahou revenir au pouvoir.",
+          "published": "2026-12-19T22:36:00+00:00"
+        },
+        {
+          "title": "Cyberattaque menée contre l’Alberta | Les renseignements de 350 000 Albertains volés, affirme le gouvernement",
+          "link": "https://www.lapresse.ca/actualites/national/2026-12-19/cyberattaque-menee-contre-l-alberta/les-renseignements-de-350-000-albertains-voles-affirme-le-gouvernement.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
           "source": "La Presse",
-          "summary": "Le Québécois Arnaud Gaudet s’est imposé samedi au slalom en parallèle de la Coupe du monde de surf des neiges alpin de Davos, en Suisse. Du même coup, il a remporté la première médaille d’or de sa carrière dans le…",
-          "published": "2026-12-19T20:42:35+00:00"
+          "summary": "Le gouvernement albertain le craignait : environ 350 000 personnes pourraient être touchées par la fuite de données qui a suivi la cyberattaque de cette semaine, selon un communiqué officiel.",
+          "published": "2026-12-19T22:22:40+00:00"
+        },
+        {
+          "title": "Un incendie fait sept morts dans un hôpital militaire en Russie",
+          "link": "https://www.ledevoir.com/monde/europe/1033814/incendie-fait-sept-morts-hopital-militaire-russie",
+          "source": "Le Devoir",
+          "summary": "Une enquête a été ouverte visant des responsables de l’établissement public fédéral.",
+          "published": "2026-12-19T21:56:15+00:00"
+        },
+        {
+          "title": "Tarification carbone dans l’industriel: le Canada devrait s’inspirer d’autres marchés",
+          "link": "https://www.ledevoir.com/actualites/environnement/1033811/tarification-carbone-industriel-canada-devrait-inspirer-autres-marches",
+          "source": "Le Devoir",
+          "summary": "Cette mesure permettrait de réduire les émissions de 72 millions de tonnes d’ici 2040.",
+          "published": "2026-12-19T21:01:00+00:00"
         },
         {
           "title": "Israël | Des milliers de partisans de Nétanyahou manifestent contre le nouveau gouvernement",
           "link": "https://www.lapresse.ca/international/moyen-orient/2026-12-19/israel/des-milliers-de-partisans-de-netanyahou-manifestent-contre-le-nouveau-gouvernement.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
           "source": "La Presse",
-          "summary": "Plusieurs milliers de partisans de l’ancien premier ministre israélien Benyamin Nétanyahou ont commencé à affluer samedi soir à Tel-Aviv pour manifester contre le gouvernement de Gadi Eisenkot, qui a exhorté au calme…",
+          "summary": "L’ancien premier ministre israélien Benyamin Nétanyahou a promis samedi à ses partisans de continuer à se « battre » dans la rue et « partout ailleurs », alors que leur manifestation contre le nouveau gouvernement de…",
           "published": "2026-12-19T19:50:57+00:00"
         },
         {
@@ -105,32 +126,18 @@
           "published": "2026-12-19T19:40:43+00:00"
         },
         {
-          "title": "Un an plus tard, Phillip Danault est aux anges",
-          "link": "https://www.journaldemontreal.com/2026/12/19/un-an-plus-tard-phillip-danault-est-aux-anges",
-          "source": "Journal de Montreal",
-          "summary": "Il ne regrette vraiment d’être redevenu un joueur du Canadien de Montréal.",
-          "published": "2026-12-19T19:03:46+00:00"
+          "title": "Les États-Unis veulent donner un rôle à l’IA dans le contrôle aérien",
+          "link": "https://www.ledevoir.com/monde/etats-unis/1033808/etats-unis-veulent-donner-role-ia-controle-aerien",
+          "source": "Le Devoir",
+          "summary": "Le secrétaire des Transports avaient signifié qu’ils n’avaient pas l’intention de remplacer les contrôleurs aériens.",
+          "published": "2026-12-19T19:32:25+00:00"
         },
         {
-          "title": "Explosions en Serbie | Le renseignement américain pointe la Russie du doigt",
-          "link": "https://www.lapresse.ca/international/europe/2026-12-19/explosions-en-serbie/le-renseignement-americain-pointe-la-russie-du-doigt.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "title": "Explosions en Serbie | Le renseignement américain montre la Russie du doigt",
+          "link": "https://www.lapresse.ca/international/europe/2026-12-19/explosions-en-serbie/le-renseignement-americain-montre-la-russie-du-doigt.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
           "source": "La Presse",
           "summary": "Le renseignement américain estime que les services secrets russes sont à l’origine des explosions qui ont fait au moins 16 morts en Serbie la semaine dernière, a rapporté samedi le New York Times, citant des…",
           "published": "2026-12-19T18:52:54+00:00"
-        },
-        {
-          "title": "Explosions en Serbie: le renseignement américain pointe la Russie du doigt",
-          "link": "https://www.journaldemontreal.com/2026/12/19/explosions-en-serbie-le-renseignement-americain-pointe-la-russie-du-doigt",
-          "source": "Journal de Montreal",
-          "summary": "Explosions en Serbie: le renseignement américain pointe la Russie du doigt.",
-          "published": "2026-12-19T18:52:04+00:00"
-        },
-        {
-          "title": "L’heure de se relever pour le CH",
-          "link": "https://www.journaldemontreal.com/2026/12/19/canadien---wild",
-          "source": "Journal de Montreal",
-          "summary": "Après une défaite frustrante, il est bon d'avoir rapidement la chance de se reprendre. À voir dès 19h, ce soir, sur nos ondes.",
-          "published": "2026-12-19T18:39:20+00:00"
         },
         {
           "title": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
@@ -140,18 +147,11 @@
           "published": "2026-12-19T18:20:51+00:00"
         },
         {
-          "title": "Cuisiner un repas des Fêtes à moins de 100 $, c’est possible?",
-          "link": "https://www.journaldemontreal.com/2026/12/19/cuisiner-un-repas-des-fetes-a-moins-de-100--cest-possible",
-          "source": "Journal de Montreal",
-          "summary": "Est-ce possible de préparer un savoureux repas du temps des Fêtes pour quatre personnes à moins de 100 $?",
-          "published": "2026-12-19T18:19:00+00:00"
-        },
-        {
-          "title": "On a trouvé l’une des vallées les plus charmantes de Suisse, et presque personne n’en parle",
-          "link": "https://www.journaldemontreal.com/2026/11/29/on-a-trouve-lune-des-vallees-les-plus-charmantes-de-suisse-et-presque-personne-nen-parle",
-          "source": "Journal de Montreal",
-          "summary": "À la frontière italienne, dans le sud de la Suisse, la vallée de Muggio est l’un des secrets les mieux gardés d’Europe.",
-          "published": "2026-12-19T18:00:00+00:00"
+          "title": "Le Hamas dénonce un «mépris flagrant» du cessez-le-feu après les propos d’Eisenkot",
+          "link": "https://www.ledevoir.com/monde/moyen-orient/1033802/hamas-denonce-mepris-flagrant-cessez-feu-apres-propos-eisenkot",
+          "source": "Le Devoir",
+          "summary": "Sur le terrain, les frappes se poursuivent, et ont fait au moins six morts palestiniens.",
+          "published": "2026-12-19T17:15:50+00:00"
         }
       ]
     },
@@ -159,80 +159,87 @@
       "label": "France",
       "items": [
         {
-          "title": "EN DIRECT - Coupe de France : Akliouche s’offre un doublé, le PSG sérieux pour son entrée en lice",
-          "link": "https://www.lefigaro.fr/sports/football/live/coupe-de-france/2026/2701948/saint-pierre-milizac-paris-sg",
+          "title": "Saint-Pierre Milizac-PSG : Francis-Le-Blé dans le soir d’une vie, Akliouche clinique, Gueguen rend fou Godts… Les tops et les flops",
+          "link": "https://www.lefigaro.fr/sports/football/coupe-de-france/saint-pierre-milizac-psg-francis-le-ble-dans-le-soir-d-une-vie-akliouche-clinique-gueguen-rend-fou-godts-les-tops-et-les-flops-20261220",
           "source": "Le Figaro",
-          "summary": "Pour le compte des 32es de finale de la Coupe de France, le Paris Saint-Germain se déplace, ce samedi soir, au Stade Francis-Le Blé de Brest pour y affronter l’équipe de National 2, Saint-Pierre Milizac.",
-          "published": "2026-12-19T20:52:02+00:00"
+          "summary": "DÉCRYPTAGE - Le PSG n’a laissé aucune chance aux amateurs de Milizac (0-6), ce samedi en 32es de finale. Lors d’une soirée hors du temps, la magie de la Coupe a opéré autant sur la pelouse détrempée que dans les…",
+          "published": "2026-12-19T23:31:21+00:00"
         },
         {
-          "title": "«Votre projet n’est pas libéral» : François Bayrou répond à David Lisnard et dénonce des « injonctions méprisantes»",
-          "link": "https://www.lefigaro.fr/politique/votre-projet-n-est-pas-liberal-francois-bayrou-repond-a-david-lisnard-et-denonce-des-injonctions-meprisantes-20261219",
+          "title": "Mobilisations du 19 décembre : partout en France, des manifestations empêchées et éclatées en cortèges spontanés",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html",
+          "source": "Le Monde",
+          "summary": "Alors que les autorités avaient alerté sur le risque d’un nouveau 17 octobre, la journée s’est déroulée dans l’ensemble sans incident majeur, samedi, à Paris, Lyon ou Marseille. Dans la capitale, l’injonction à une…",
+          "published": "2026-12-19T23:25:51+00:00"
+        },
+        {
+          "title": "Le projet de loi «casseurs-payeurs» en février à l'Assemblée, annonce Lecornu",
+          "link": "https://www.lefigaro.fr/politique/le-projet-de-loi-casseurs-payeurs-en-fevrier-a-l-assemblee-annonce-lecornu-20261220",
           "source": "Le Figaro",
-          "summary": "«Il faut partir maintenant», lui avait demandé le maire de Cannes samedi matin. «On vous voit et entend depuis des décennies et des décennies, ce qui a tendance à devenir fatigant», avait-il ajouté.",
-          "published": "2026-12-19T20:50:43+00:00"
+          "summary": "Le projet de loi «casseurs-payeurs» a été adopté fin octobre au Sénat, quelques jours après une journée du 17 octobre marquée par des pillages à grande échelle à travers le pays.",
+          "published": "2026-12-19T23:14:19+00:00"
+        },
+        {
+          "title": "Le dessinateur François Walthéry, créateur de \"Natacha\" et figure majeure de l’histoire du Journal \"Spirou\", est mort à l'âge de 80 ans",
+          "link": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html#xtor=RSS-3-[lestitres]",
+          "source": "France Info",
+          "summary": "L'artiste a fait rayonner la bande dessinée franco-belge notamment grâce à Natacha, une hôtesse de l'air qui incarne l'aventure au féminin depuis plus de cinquante ans.",
+          "published": "2026-12-19T22:47:17+00:00"
         },
         {
           "title": "EN DIRECT - Mobilisation du 19 décembre : 73.000 manifestants et 662 interpellations dans toute la France, «la situation est maîtrisée», affirme Laurent Nuñez",
           "link": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219",
           "source": "Le Figaro",
           "summary": "Deux mois après les émeutes qui ont embrasé la France, les «gilets jaunes» et plusieurs organisations lycéennes et étudiantes appelaient à manifester contre la vie chère. La mobilisation a été moins importante que…",
-          "published": "2026-12-19T20:41:02+00:00"
+          "published": "2026-12-19T22:38:02+00:00"
         },
         {
-          "title": "Présidentielle 2027 : dans le Nord, Édouard Philippe poursuit sa campagne sans «renverser la table»",
-          "link": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-dans-le-nord-edouard-philippe-poursuit-sa-campagne-sans-renverser-la-table-20261219",
+          "title": "Les notes de Stade Français-Toulouse : Vili et Ward libèrent Paris, Ramos passe à côté, l’entrée fracassante de Dupont",
+          "link": "https://www.lefigaro.fr/sports/rugby/top-14/les-notes-de-stade-francais-toulouse-vili-et-ward-liberent-paris-ramos-passe-a-cote-l-entree-fracassante-de-dupont-20261219",
           "source": "Le Figaro",
-          "summary": "Distancé dans les sondages, le maire du Havre a rencontré des élus et des chefs d’entreprise locaux et a déroulé un peu plus son programme.",
-          "published": "2026-12-19T20:27:50+00:00"
+          "summary": "Après la victoire héroïque des Parisiens face aux champions de France (32-28), découvrez les notes attribuées par nos spécialistes présents au Stade de France.",
+          "published": "2026-12-19T22:32:30+00:00"
         },
         {
-          "title": "«Dans la famille “qui se fait du souci pour les plus riches”, je voudrais…» : Le Figaro a testé le jeu de LFI pour convaincre vos parents à Noël de voter Mélenchon",
-          "link": "https://www.lefigaro.fr/elections/presidentielles/dans-la-famille-qui-se-fait-du-souci-pour-les-plus-riches-je-voudrais-le-figaro-a-teste-le-jeu-de-lfi-pour-convaincre-vos-parents-a-noel-de-voter-melenchon-20261219",
-          "source": "Le Figaro",
-          "summary": "Après avoir suggéré aux jeunes de gauche d’esquiver grand-tante Jacqueline, La France Insoumise leur propose d’essayer de convaincre par les idées plus que par le chantage affectif. À l’aide d’un jeu des 7 familles.",
-          "published": "2026-12-19T20:10:16+00:00"
-        },
-        {
-          "title": "Dossiers Epstein : «Apprenez à dire la vérité», tance Melania Trump",
-          "link": "https://www.lefigaro.fr/international/dossiers-epstein-apprenez-a-dire-la-verite-tance-melania-trump-20261219",
-          "source": "Le Figaro",
-          "summary": "«Je pense que quelque chose était sur le point de sortir et donc elle a fait cette conférence de presse surprise à la Maison Blanche, qui a peut-être même surpris Trump», a estimé Thomas Massie, représentant républicain.",
-          "published": "2026-12-19T20:10:05+00:00"
-        },
-        {
-          "title": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
-          "link": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
-          "source": "Le Monde",
-          "summary": "Alors que la tension monte à Tel-Aviv, la fracture entre communautés s’exacerbe, sur fond d’accusations de trahison et de violences visant la minorité arabe.",
-          "published": "2026-12-19T20:05:41+00:00"
-        },
-        {
-          "title": "Mobilisation du 19 décembre : 73 000 manifestants en France selon la police, 100 000 selon un syndicat étudiant",
-          "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html#xtor=RSS-3-[lestitres]",
+          "title": "Mobilisation du 19 décembre : \"Ça a été extrêmement compliqué\" pour les forces de l'ordre, estime Laurent Nuñez, mais \"le dispositif a parfaitement fonctionné\"",
+          "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
           "source": "France Info",
-          "summary": "Des dizaines de milliers de personnes ont défilé samedi dans toute la France pour protester notamment contre la vie chère.",
-          "published": "2026-12-19T19:41:06+00:00"
+          "summary": "Le ministre de l'Intérieur a déclaré lors d'un point presse que 662 personnes ont été interpellées samedi en marge des manifestations dans toute la France contre la vie chère.",
+          "published": "2026-12-19T22:03:43+00:00"
         },
         {
-          "title": "Nantes déjà sorti, Auxerre, Brest, Le Havre qualifiés dans la douleur et la surprise des Ulis : le récap des 32e de finale de la Coupe de France",
-          "link": "https://www.franceinfo.fr/sports/foot/coupe-de-france/nantes-deja-sorti-auxerre-brest-le-havre-qualifies-dans-la-douleur-et-la-surprise-des-ulis-le-recap-des-32e-de-finale-de-la-coupe-de-france_8336385.html#xtor=RSS-3-[lestitres]",
+          "title": "Le PSG fait le métier face aux amateurs de Milizac et se qualifie sans ciller pour les 16e de finale de la Coupe de France",
+          "link": "https://www.franceinfo.fr/sports/foot/coupe-de-france/le-psg-fait-le-metier-face-aux-amateurs-de-milizac-et-se-qualifie-sans-ciller-pour-les-16e-de-finale-de-la-coupe-de-france_8336913.html#xtor=RSS-3-[lestitres]",
           "source": "France Info",
-          "summary": "Les clubs de Ligue 1 faisaient leur entrée dans la compétition, ce week-end, lors des 32e de finale de la Coupe de France.",
-          "published": "2026-12-19T19:34:24+00:00"
+          "summary": "Il n'y a pas eu de suspense entre le leader de la Ligue 1 et le club breton, qui évolue en National 2, samedi à Brest (0-6).",
+          "published": "2026-12-19T21:51:18+00:00"
         },
         {
-          "title": "Mobilisation du 19 décembre : 73 000 manifestants face à 70 000 policiers et gendarmes ce samedi, selon le ministère de l’Intérieur",
-          "link": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/",
-          "source": "Liberation",
-          "summary": "Redoutant un 17 octobre bis, les autorités ont interdit les manifestations dans les centres-villes. A Paris, Bordeaux ou Marseille, des cortèges sauvages ont tenté d’y pénétrer, provoquant des affrontements avec les…",
-          "published": "2026-12-19T19:30:19+00:00"
+          "title": "Présidentielle 2027 : la victoire de David Lisnard satisferait de plus en plus de Français, selon un sondage",
+          "link": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-la-victoire-de-david-lisnard-satisferait-de-plus-en-plus-de-francais-selon-un-sondage-20261219",
+          "source": "Le Figaro",
+          "summary": "Seuls les élus du Rassemblement national Marine Le Pen et Jordan Bardella font mieux. Raphaël Glucksmann progresse également.",
+          "published": "2026-12-19T21:45:41+00:00"
+        },
+        {
+          "title": "«Votre projet n’est pas libéral» : François Bayrou répond à David Lisnard et dénonce des «injonctions méprisantes»",
+          "link": "https://www.lefigaro.fr/politique/votre-projet-n-est-pas-liberal-francois-bayrou-repond-a-david-lisnard-et-denonce-des-injonctions-meprisantes-20261219",
+          "source": "Le Figaro",
+          "summary": "«Il faut partir maintenant», lui avait demandé le maire de Cannes samedi matin. «On vous voit et entend depuis des décennies et des décennies, ce qui a tendance à devenir fatigant», avait-il ajouté.",
+          "published": "2026-12-19T21:45:38+00:00"
         }
       ]
     },
     "tech": {
       "label": "Veille technologique",
       "items": [
+        {
+          "title": "Claude rendu plus bête en secret ? Voici ce qu’Anthropic a vraiment avoué",
+          "link": "https://www.frandroid.com/culture-tech/3372311_claude-rendu-plus-bete-en-secret-voici-ce-quanthropic-a-vraiment-avoue",
+          "source": "Frandroid",
+          "summary": "Sur X, un post très partagé accuse Anthropic d'avoir secrètement réduit les capacités de Claude pour tous ses abonnés. Évidemment, la réalité est bien plus nuancée.",
+          "published": "2026-12-19T21:09:00+00:00"
+        },
         {
           "title": "Après sa descente aux enfers, Marathon est devenu ce qu’il aurait dû être",
           "link": "https://www.numerama.com/pop-culture/2403559-marathon-est-devenu-ce-quil-aurait-du-etre.html",
@@ -309,13 +316,6 @@
           "source": "Frandroid",
           "summary": "Le LG UltraGear 27G550B-B est un écran gaming IPS de 27 pouces qui monte à 300 Hz en Full HD. Il est disponible pour 159,99 euros au lieu de 249,99 euros sur Amazon.",
           "published": "2026-12-19T16:33:00+00:00"
-        },
-        {
-          "title": "Chauffage d’appoint pour le télétravail : deux modèles Dreo à -18 % avec le code XMAS",
-          "link": "https://www.clubic.com/actualite-643789-chauffage-d-appoint-pour-le-teletravail-deux-modeles-dreo-a--18-avec-le-code-xmas.html",
-          "source": "Clubic",
-          "summary": "Quand on travaille à la maison, chauffer l'ensemble de son logement pour profiter d'un peu de confort à son bureau peut vite faire grimper la facture énergétique. Avec ses chauffages d'appoint connectés, Dreo propose…",
-          "published": "2026-12-19T16:30:00+00:00"
         }
       ]
     }
@@ -325,11 +325,46 @@
       "label": "Actualites diabete",
       "items": [
         {
+          "title": "Plus de 1,5 million d’Algériens vivent avec le diabète sans le savoir",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMFdxQUpKcnd0NWJlRl96Wm5OU09kRGxLLXp2aFd4UU9JY0hSLVBLaDVubGdqVGNFRVdxMkRzRWN2ejZlaUtUaVpyQjN1RDVKcEowRHNtUlJrbWNFZklPUzVtVF80dDg2dEVZR2lnaHNMajktVGh4SmZlbzdibjFob3BsdzdxUUZXblFQTnJsTHZXX3p0RWlz?oc=5",
+          "source": "La patrie news",
+          "summary": "Plus de 1,5 million d’Algériens vivent avec le diabète sans le savoir La patrie news",
+          "published": "2026-12-19T21:01:11+00:00"
+        },
+        {
+          "title": "Cardiovascular Health Behaviours Linked to Improved Diabetes Survival",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPemxxN3dQYmZYdHllUXdMcnNNSTV1bGt3a0hDZUxRWndsQmNJSzNQb1VlbGZHSFVnOEJIUmgtdU52S21JTkd3STJpZGxscnlJdmU1TkY4SzVGTURpSTBTekItSjF6eUFjZ241TnZibnpXdF9yYTRFb3RFV2piT2ItVHBXcWt4aDZ4Q2gzUDM4dVlWN2lvSFU5ZWJIRnVQYUxkVjd5ZTFkSDVFazFqemJLR1NlTQ?oc=5",
+          "source": "EMJ",
+          "summary": "Cardiovascular Health Behaviours Linked to Improved Diabetes Survival EMJ",
+          "published": "2026-12-19T19:47:36+00:00"
+        },
+        {
+          "title": "The cheap holiday staples that may increase your chronic disease risk",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3hCV29EaFlsS3FoQlBsQnAtTi1aOS1rUmprSms2cDF0ZkVlTy1pQjJ5M2ZYYmRHWGpGN2dBdF9IUVJHNEtlemlSVXczenYxdC1FR0Y0Rmk4aG5OclJhRGpqTEhTa3RpLUJDQ2ViUEozajVxWTUxUUIzUXpWcVh6OTBhSERHVlh4cGZtQzNwdXN3cjRZb3FHU29OQQ?oc=5",
+          "source": "Daily Mail",
+          "summary": "The cheap holiday staples that may increase your chronic disease risk Daily Mail",
+          "published": "2026-12-19T19:28:59+00:00"
+        },
+        {
+          "title": "Jerome James Karn III. Obituary Dec 15, 2026",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxWEpPZ2tJY2xiUndIZFluMUc3QVFsNEtYalpUNjlGTGdyMXVUUUhEZnZEdDB6VjZlZjFsUTJ2aDZTVTItYWxEemlEOURXVGczVTgwdkd0cENUeFhlc2JZNkpZODEwNXZkS1RRWWlpeFBZTDg?oc=5",
+          "source": "Divine Mercy Funeral Home",
+          "summary": "Jerome James Karn III. Obituary Dec 15, 2026 Divine Mercy Funeral Home",
+          "published": "2026-12-19T18:52:47+00:00"
+        },
+        {
           "title": "Radical new therapy for Type 1 diabetes gets its first human test",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWhqS2ZMODBBX2hHR3hXZzZTRmJ5RlB0RVhFSTZuaWRiblo4NnlXRE1naVdZWlRRNk9VUmt3NFl1d3hhQi1ycWh2VlkwbUxOR2dVSzJwRW1FNWc3VzlLN3EzUGdxUzFWOGx2UG1FR0NuRzBUSGpTUU04dElhdURUMC1rOE1IZTBuYjRjNkZEc1pGRFZCUEJGOE16U2pOV0YzZFFHS0NWQ2s4cWhLRklZ?oc=5",
           "source": "The Washington Post",
           "summary": "Radical new therapy for Type 1 diabetes gets its first human test The Washington Post",
           "published": "2026-12-19T18:00:00+00:00"
+        },
+        {
+          "title": "Wearables Reveal Daily Glucose Variation in Type 2 Diabetes",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXZMazM5UzhFUWxGWkpJS25pMWd6U255UEdFODhtZ3lyQXVmY3dMMkFEWlU2Z1ZILWRWTlcwYzh1NV9kbV9NRzFQU0NjMG1OdmpfWFNXOEtyWnZZU3U2bUFCS001d1FEZ0F5OVVUdXp0VVBXcFpHZ25pUGN5RlMwTDNtUHdKakVWY25JQUd2QjJ3SE91bm5qNnVGUUlJcW56ZTRV?oc=5",
+          "source": "EMJ",
+          "summary": "Wearables Reveal Daily Glucose Variation in Type 2 Diabetes EMJ",
+          "published": "2026-12-19T17:16:45+00:00"
         },
         {
           "title": "PARIS : Santé - « La berbérine n'est pas du sémaglutide et n'agit pas comme un médicament",
@@ -346,13 +381,6 @@
           "published": "2026-12-19T16:45:00+00:00"
         },
         {
-          "title": "Cardiovascular Health Behaviours Linked to Improved Diabetes Survival",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPemxxN3dQYmZYdHllUXdMcnNNSTV1bGt3a0hDZUxRWndsQmNJSzNQb1VlbGZHSFVnOEJIUmgtdU52S21JTkd3STJpZGxscnlJdmU1TkY4SzVGTURpSTBTekItSjF6eUFjZ241TnZibnpXdF9yYTRFb3RFV2piT2ItVHBXcWt4aDZ4Q2gzUDM4dVlWN2lvSFU5ZWJIRnVQYUxkVjd5ZTFkSDVFazFqemJLR1NlTQ?oc=5",
-          "source": "EMJ",
-          "summary": "Cardiovascular Health Behaviours Linked to Improved Diabetes Survival EMJ",
-          "published": "2026-12-19T15:04:08+00:00"
-        },
-        {
           "title": "Le diabète de type 2 serait un facteur de risque pour la maladie d'Alzheimer",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSm5NQy0ydzhFWmcySEdjcmREYUVSM3M5c2J1V1k1Rkt6QkpwMEhIZ2NRNTZ5eV9LbThIV1hTeGllZjg4MGFCRTB3TDhnUHBFVmVKeWUtOXVnb1pXR2I5RlQtYU5FanJHakFuUG51ZGY2MjV1V0VIX0lZa0RPckFoMmNxLWlSM1RVcjZQVDI2R3UtOHUzc2RZSUlFMjg4ek41czQ1cndqa0dGN2VMemNBdXBpSHFHSkZQUEFKejBKbGs4SUhMTjRWNlJCWTcwTXk0Z2loYlo5RDE0dmtnN1lYVHY1SW1vQTFwVHc?oc=5",
           "source": "Le Quotidien",
@@ -365,13 +393,6 @@
           "source": "International Business Times",
           "summary": "Mounjaro Users With Type 2 Diabetes More Often Met Strict Blood Sugar and Weight Goals Than Ozempic Users International Business Times",
           "published": "2026-12-19T14:15:27+00:00"
-        },
-        {
-          "title": "Deux aliments du repas de Noël intéressent les spécialistes du diabète et de l’inflammation",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT3A4UThxYU1uUDlHSkx5SVBaUTkzb1FvMDBzeUV3OTVXUGYzU1lsMi1uN3hfaGdlNU1oVFF2VGpnSG1vckpncmE4ZkRWZEVjY0dxQzA1VUNhSThiRExTbDRfdk03elRmbFc3ODFZMjBwSmFWSmFsM1ZLbUZZTlE3SjFVb2JyenBtbjBYMmlNeUc5TTdkSVVPV0Exc0pTd3NiV2pIUkVCSDhGR0VzT0kteE1MTkRfUDRHdjJUNHBmR2hKaWFvT2d0cU5DUkdTZXl3bUM4UExVU0pXNlF6aUJFeU56NG03RDRUWW5yN0dwUzUyZw?oc=5",
-          "source": "Top Santé",
-          "summary": "Deux aliments du repas de Noël intéressent les spécialistes du diabète et de l’inflammation Top Santé",
-          "published": "2026-12-19T13:50:00+00:00"
         },
         {
           "title": "Doctor lists 5 vital organs that can be damaged by uncontrolled diabetes: From heart to peripheral nerves | Health",
@@ -407,13 +428,6 @@
           "source": "Le Tribunal du Net",
           "summary": "Foundayo : le comprimé de Lilly contre l'obésité et le diabète arrive en pharmacie ce lundi, qui peut en bénéficier et ce qu'on sait du prix Le Tribunal du Net",
           "published": "2026-12-19T09:47:00+00:00"
-        },
-        {
-          "title": "Researchers reveal scale of prevalence of a condition that can cause type 2 diabetes and high blood pressure",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWnByOGNKN0N1QnRRUUJ4azFDeWh2S0w1bzJoZnRYMVQyYzZmclBsSUNOeGtxWjFfVlBIUkh4WTFWR25ianJXM2JlWUEzUVBEN3JLVUxWVmVEQ1NFQ1FiRlF5U3MtYnZhNzNISkwyaUNoaVpDZ05zTnV2R2wzcmYzQy1RbC0wODBSQTQyUXdMeGVNQWU0S05CY2psUHFSdUFvbnhrblJTc3NIdnlHRGlPTzNVNUQzRkJaeHQyYUo1MjlPNDU4b2wycVJNeFZhNXpMcDQwNkJCZm8zajQzNzU3SWNCVjRwUXkydGVQcnJ3?oc=5",
-          "source": "University of Birmingham",
-          "summary": "Researchers reveal scale of prevalence of a condition that can cause type 2 diabetes and high blood pressure University of Birmingham",
-          "published": "2026-12-19T08:07:44+00:00"
         },
         {
           "title": "\"C’était un grand défi”: à 21 ans, il traverse 27 pays en courant pour sensibiliser au diabète",
@@ -493,13 +507,6 @@
           "published": "2026-12-18T16:38:01+00:00"
         },
         {
-          "title": "The Chase Mark Labbett's diabetes diagnosis after nurse asks 'are you sure'",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaFFXYk5hQ3BiaE5sb1loZzFRRm1YVldPay1JZExNekVDWERhNE1XazBMaU01bEItcnA0cy1ONl9rTXBpeGNmbjhCbnZWamRaTXlxVEI5Xzk0S0xZdUtVOVVQWW5TVTBBS1c2bTJuS1ptNHJ2U0JRU3I0UU5ubElTWURKUk1aY2JGR0piS3NQX29rRFNORjFTTVgwXzdjZ9IBowFBVV95cUxOaW1IV3IxTU9TOUtyUFBucmV3TlVpMkZZcUVrRmZwZUJPVlRQTkEzblhtOTRFcVo5dWV1Q0tQZFRuajFJNkd1LU1Ld2hmN0c4a0U3WWluWTlMejU0OEc5NVlKT3AzMk5GNjI2SjJrcFBaN0VQb1R3a3lJVTBqM0hpaFhCNk9Ga3NvNVd1QlRSZGVHaFNsay1xN2dGdUtwYTlxeXZN?oc=5",
-          "source": "Liverpool Echo",
-          "summary": "The Chase Mark Labbett's diabetes diagnosis after nurse asks 'are you sure' Liverpool Echo",
-          "published": "2026-12-18T16:19:00+00:00"
-        },
-        {
           "title": "Linagliptin Shows Similar Rates of Recurrent Cardiovascular Events",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPai1wQkY4bGYzaG5lNXVIM1FTaXZXendqOHdvMFY1eUpLcV9tQTFiQ2dyY21odWtkMWM1ODI0YzQ1ajVYcEh2UDFqc192YUtiU1paVnUtU2dTZnI0LUIzamRNMG9FSHFDVXJKcE1DMXVaOHNOZUs1cS1TZVcxczJFU21jQU9INmI4bkRKd1I3TWxnWWU2MHh2VXA0UGJRbjBNbUI1REtpQ1VfTDhF?oc=5",
           "source": "EMJ",
@@ -542,13 +549,6 @@
           "published": "2026-12-18T13:50:23+00:00"
         },
         {
-          "title": "Century submits IND for CNTY-813 for type 1 diabetes",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRFN4enh1V2tjTHdleEZ5TmRwUHZNdWROYXdIelZBUjlETHh5YlZzSU5NWWVGU3FUY1AzYXpmcU94amJIYlpXMGRjejVaTEd4OUIwcE1hWk1FVjBQd054WmRBdlFMVDhKYk5uUGxsQnBBUUpXQ1RWN2VwVTlDMzR5Mm9lOWphVUM2RWtTV29OTEZzREdwMUE4UQ?oc=5",
-          "source": "BioWorld News",
-          "summary": "Century submits IND for CNTY-813 for type 1 diabetes BioWorld News",
-          "published": "2026-12-18T13:00:00+00:00"
-        },
-        {
           "title": "Obésité et diabète : le nouveau traitement oral Foundayo, du laboratoire Lilly, sera disponible en France dès lundi mais ne sera pas remboursé",
           "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQenA4a1FHS0NZNDJwYU1mMzZhNU1JaXNPb1NBMWVFajBmakhSc3JsWXNLa0VkYWw5RHBnZ3RfSFdZSnNwb05rQ1BoMG1fY2hzUEx4V0RnUnF2XzZMcnN1RmdocGtxRFRzYVFqYTdodk1XZGdGRExzRWVIcVdwa0VGQXJBeXpTTWxkNlY0dGtqTnpxaUdyUWVFdTZZczRGeDNCR0RsVFM1aVlBSTVtY2pXcEFrbzloSkZ4d0FIWDJ3cHpzUGF3NG5aQ29FWk9hNG5mOUFfY0V3SjBnU0RiTVlsVXFTS1hVbWVqRUN6WElmaW40VUlfelRCcFd6NFZ2emdRU2hld09Gemd6RHM4Uzd5NUFKR1BPbk5teFA2Q3JR?oc=5",
           "source": "Sud Ouest",
@@ -577,6 +577,13 @@
           "published": "2026-12-18T11:59:00+00:00"
         },
         {
+          "title": "Obésité/diabète: le comprimé Foundayo de Lilly disponible en France dès lundi",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56bjI5azRJMnpGWThKY3ZJeUlfbHJPOUM1dXZSVXljdkJfZ2lYWkdBTUF6d2lNdG0tRXZHWFJVSHhoRXpvckVZZ281Mlo0NjhrTG9kLVA3WTFhZk5tRlNZbWZ3?oc=5",
+          "source": "TradingView",
+          "summary": "Obésité/diabète: le comprimé Foundayo de Lilly disponible en France dès lundi TradingView",
+          "published": "2026-12-18T11:34:09+00:00"
+        },
+        {
           "title": "12 Million People Could Be Living With Type 1 Diabetes By 2049",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmlZZXNUNDU1bThCNGxKWjFHQnp5aUJTU3kwbnAyR3ZSbkNCWUpWaGQzdHVwLWZCZFJwVGZDSjVCc1hsY1I4dHVvLVF2RHRBQnN0WHp3VXM2cy1ZN2FlOXBadFFwaVVIeEs5UVNESDk2UUV3Q3dGUkhSekxhdUFNRHB6U2wtZzVHVEdmTzNQM1g5UE16Qm0tNlNXajRDMFlUWFptUDlGSmdhRHR6REVXQXI5TDBoSUNyWEtEcGh2Nmo2eHc?oc=5",
           "source": "Yahoo Health",
@@ -596,13 +603,6 @@
           "source": "Medscape",
           "summary": "Prediabetes Reversal May Lower Pancreatic Cancer Risk Medscape",
           "published": "2026-12-18T09:48:01+00:00"
-        },
-        {
-          "title": "WellSpan program helps prevent Type 2 diabetes",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wMXRfLWJLRzlfc0Vua0xIYWloOUZ0WXRPdzQ2Ylg3VUIwUWRHVWNtdG5PYzdDM2o4QUlpbFYzZmZXRVlxdDNMc25MNHh5ZWJibHIzZ04yakYzUFJnOWJoOFZPczJnX0RkbkNzQ29rX3lydk9pYXo0Nkl4X0M?oc=5",
-          "source": "WellSpan Health",
-          "summary": "WellSpan program helps prevent Type 2 diabetes WellSpan Health",
-          "published": "2026-12-18T09:40:52+00:00"
         }
       ]
     }
