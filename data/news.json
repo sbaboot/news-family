@@ -1,9 +1,37 @@
 {
-  "generated_at": "2026-12-19T23:43:41.462479+00:00",
+  "generated_at": "2026-12-20T03:44:32.839746+00:00",
   "sebastien": {
     "monde": {
       "label": "Monde",
       "items": [
+        {
+          "title": "Dans la Genève internationale",
+          "link": "https://www.rfi.fr/fr/podcasts/si-loin-si-proche/20261220-dans-la-gen%C3%A8ve-internationale",
+          "source": "RFI",
+          "summary": "En 2026, on célèbre 80 ans de présence onusienne à Genève dans son Palais des Nations, où vient d’ouvrir une nouvelle expérience immersive le « Portail des Nations ». L’occasion de partir à la découverte des différents…",
+          "published": "2026-12-20T02:00:36+00:00"
+        },
+        {
+          "title": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
+          "link": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
+          "source": "Le Monde",
+          "summary": "Pour le deuxième samedi consécutif, des milliers de manifestants de droite et d’extrême droite ont contesté, à Tel-Aviv, la légitimité d’un exécutif soutenu par des députés arabes, lors d’un rassemblement qui a donné…",
+          "published": "2026-12-20T01:46:06+00:00"
+        },
+        {
+          "title": "L'Ukraine rave encore : \"On voulait montrer cette soif de vivre\" en Ukraine",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-l-ukraine-rave-encore-on-voulait-montrer-cette-soif-de-vivre-en-ukraine",
+          "source": "France 24",
+          "summary": "Après cinq ans de guerre en Ukraine, Mélina Huet et Assiya Hamza ont choisi de montrer la vie à travers de la scène underground et de la culture rave.",
+          "published": "2026-12-19T23:57:31+00:00"
+        },
+        {
+          "title": "A table ! Le chef Nicolas Cloiseau présente ses bûches de Noël",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-a-table-le-chef-nicolas-cloiseau-pr%C3%A9sente-ses-b%C3%BBches-de-no%C3%ABl",
+          "source": "France 24",
+          "summary": "Le chef de la Maison du Chocolat, Nicolas Cloiseau, présente ses dernières créations à quelques jours du réveillon de Noël !",
+          "published": "2026-12-19T23:40:16+00:00"
+        },
         {
           "title": "Le mandat de la Monusco prolongé d’un an",
           "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an",
@@ -29,7 +57,7 @@
           "title": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
           "link": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html",
           "source": "Le Monde",
-          "summary": "Alors que Donald Trump a prédit des événements « spectaculaires » à Cuba dans les deux prochaines années, son homologue cubain dénonce une « guerre multidimensionnelle » menée par Washington, mêlant sanctions,…",
+          "summary": "Alors que Donald Trump a prédit des événements « spectaculaires » à Cuba dans les deux prochaines années, La Havane dénonce une « guerre multidimensionnelle » menée par Washington, mêlant sanctions, désinformation et…",
           "published": "2026-12-19T21:19:27+00:00"
         },
         {
@@ -45,34 +73,6 @@
           "source": "France 24",
           "summary": "Au sommaire de l'émissionio : Donald Trump offre une tribune à Vladimir Poutine au G20 tandis que Zelensky, qui n'était pas invité, rejoint les Européens à Bruxelles ; en France, le Rassemblement National s'invite de…",
           "published": "2026-12-19T20:40:37+00:00"
-        },
-        {
-          "title": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
-          "link": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
-          "source": "Le Monde",
-          "summary": "Des manifestants ont bloqué l’un des principaux axes routiers de la métropole de Tel-Aviv. Selon la police, six policiers ont été blessés et ont nécessité des soins médicaux.",
-          "published": "2026-12-19T20:05:37+00:00"
-        },
-        {
-          "title": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
-          "link": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html",
-          "source": "Le Monde",
-          "summary": "Le président serbe par intérim, Aleksandar Cupic, a annoncé, samedi, à l’issue d’une réunion des plus hauts responsables gouvernementaux et des services de sécurité du pays, que Belgrade allait solliciter une assistance…",
-          "published": "2026-12-19T19:50:50+00:00"
-        },
-        {
-          "title": "Le Népal réclame \"des comptes\" à Israël après la mort de quatre Casques bleus népalais en Syrie",
-          "link": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ABl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie",
-          "source": "© Ghaith Alsayed, AP",
-          "summary": "Le chef de la diplomatie népalaise s'est rendu à Damas samedi après la mort de quatre Casques bleus népalais lors d'une frappe israélienne mercredi. Aux côtés de son homologue syrien, il a appelé l'ONU et Israël à…",
-          "published": "2026-12-19T19:07:21+00:00"
-        },
-        {
-          "title": "EN DIRECT, guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence »",
-          "link": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
-          "source": "Le Monde",
-          "summary": "« Nous élaborons actuellement un protocole d’urgence de l’UE visant à coordonner les interventions afin d’apporter un soutien rapide aux Etats membres confrontés à des actes hostiles ne constituant pas pour autant une…",
-          "published": "2026-12-19T18:48:05+00:00"
         }
       ]
     },
@@ -84,80 +84,101 @@
       "label": "Quebec",
       "items": [
         {
-          "title": "Des milliers de manifestants s’opposent à Eisenkot dans les rues d’Israël",
-          "link": "https://www.ledevoir.com/monde/moyen-orient/1033817/milliers-manifestants-opposent-eisenkot-rues-israel",
-          "source": "Le Devoir",
-          "summary": "Plusieurs d’entre eux ont exprimé leur souhait de voir Benjamin Nétanyahou revenir au pouvoir.",
-          "published": "2026-12-19T22:36:00+00:00"
-        },
-        {
-          "title": "Cyberattaque menée contre l’Alberta | Les renseignements de 350 000 Albertains volés, affirme le gouvernement",
-          "link": "https://www.lapresse.ca/actualites/national/2026-12-19/cyberattaque-menee-contre-l-alberta/les-renseignements-de-350-000-albertains-voles-affirme-le-gouvernement.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "title": "Canadien 4 – Wild 3 (P) | Larkin donne la victoire au Tricolore en prolongation",
+          "link": "https://www.lapresse.ca/sports/hockey/2026-12-19/canadien-4-wild-3-p/larkin-donne-la-victoire-au-tricolore-en-prolongation.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
           "source": "La Presse",
-          "summary": "Le gouvernement albertain le craignait : environ 350 000 personnes pourraient être touchées par la fuite de données qui a suivi la cyberattaque de cette semaine, selon un communiqué officiel.",
-          "published": "2026-12-19T22:22:40+00:00"
+          "summary": "Le Canadien a encore une fois gaspillé une avance de deux buts, mais cette fois, il a réussi à récolter malgré tout les deux points.",
+          "published": "2026-12-20T02:59:44+00:00"
         },
         {
-          "title": "Un incendie fait sept morts dans un hôpital militaire en Russie",
-          "link": "https://www.ledevoir.com/monde/europe/1033814/incendie-fait-sept-morts-hopital-militaire-russie",
+          "title": "Onze tués à Gaza, le Hamas dénonce un « mépris » du cessez-le-feu",
+          "link": "https://www.journaldemontreal.com/2026/12/19/onze-tues-a-gaza-le-hamas-denonce-un--mepris--du-cessez-le-feu",
+          "source": "Journal de Montreal",
+          "summary": "Au moins 11 personnes ont été tuées samedi par l'armée israélienne dans la bande de Gaza, le Hamas dénonçant « un mépris flagrant » du cessez-le-feu",
+          "published": "2026-12-20T02:55:47+00:00"
+        },
+        {
+          "title": "Kim Jong Un livre sa feuille de route pour 2027, sans évoquer encore le nucléaire",
+          "link": "https://www.journaldemontreal.com/2026/12/19/kim-jong-un-livre-sa-feuille-de-route-pour-2027-sans-evoquer-encore-le-nucleaire",
+          "source": "Journal de Montreal",
+          "summary": "Kim Jong Un a prononcé un «discours important» pour 2027 au comité central du parti au pouvoir depuis 1949 en Corée du Nord.",
+          "published": "2026-12-20T02:40:53+00:00"
+        },
+        {
+          "title": "SpaceX va tenter de rattraper les deux étages de sa mégafusée Starship",
+          "link": "https://www.journaldemontreal.com/2026/12/19/spacex-va-tenter-de-rattraper-les-deux-etages-de-sa-megafusee-starship",
+          "source": "Journal de Montreal",
+          "summary": "SpaceX va réaliser un nouveau vol test dimanche, au cours duquel la société tentera de rattraper les deux étages de sa mégafusée Starship.",
+          "published": "2026-12-20T02:36:25+00:00"
+        },
+        {
+          "title": "Face aux robotaxis, les chauffeurs de taxi londoniens s'accrochent à leur «connaissance» du terrain",
+          "link": "https://www.journaldemontreal.com/2026/12/19/face-aux-robotaxis-les-chauffeurs-de-taxi-londoniens-saccrochent-a-leur-connaissance-du-terrain",
+          "source": "Journal de Montreal",
+          "summary": "Déjà concurrencés par les chauffeurs Uber ou Bolt, les «black cabs», emblématiques taxis londoniens, se préparent à affronter les robotaxis.",
+          "published": "2026-12-20T02:31:22+00:00"
+        },
+        {
+          "title": "L’Allemagne rend hommage aux victimes de l’attentat du marché de Noël à Berlin, dix ans après",
+          "link": "https://www.ledevoir.com/monde/europe/1033832/allemagne-rend-hommage-victimes-attentat-marche-noel-berlin-dix-ans-apres",
           "source": "Le Devoir",
-          "summary": "Une enquête a été ouverte visant des responsables de l’établissement public fédéral.",
-          "published": "2026-12-19T21:56:15+00:00"
+          "summary": "Cette attaque, revendiquée par le groupe État islamique, avait fait 12 morts et des dizaines de blessés.",
+          "published": "2026-12-20T02:11:31+00:00"
         },
         {
-          "title": "Tarification carbone dans l’industriel: le Canada devrait s’inspirer d’autres marchés",
-          "link": "https://www.ledevoir.com/actualites/environnement/1033811/tarification-carbone-industriel-canada-devrait-inspirer-autres-marches",
+          "title": "La Serbie sollicite l’aide internationale pour enquêter sur des explosions",
+          "link": "https://www.ledevoir.com/monde/europe/1033829/serbie-sollicite-aide-internationale-enqueter-explosions",
           "source": "Le Devoir",
-          "summary": "Cette mesure permettrait de réduire les émissions de 72 millions de tonnes d’ici 2040.",
-          "published": "2026-12-19T21:01:00+00:00"
+          "summary": "Les autorités maintiennent la piste du sabotage parmi les hypothèses envisagées.",
+          "published": "2026-12-20T01:46:07+00:00"
         },
         {
-          "title": "Israël | Des milliers de partisans de Nétanyahou manifestent contre le nouveau gouvernement",
-          "link": "https://www.lapresse.ca/international/moyen-orient/2026-12-19/israel/des-milliers-de-partisans-de-netanyahou-manifestent-contre-le-nouveau-gouvernement.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "title": "Le fédéral prendra en charge les soins traumatiques des pompiers volontaires",
+          "link": "https://www.ledevoir.com/politique/canada/1033826/federal-prendra-charge-soins-traumatiques-pompiers-volontaires",
+          "source": "Le Devoir",
+          "summary": "Le gouvernement Carney couvrira aussi les traitements médicaux et remboursera les frais déjà engagés.",
+          "published": "2026-12-20T01:04:08+00:00"
+        },
+        {
+          "title": "Lignes de vie | Un clochard au Ritz, un conte de Noël",
+          "link": "https://www.lapresse.ca/dialogue/chroniques/2026-12-19/lignes-de-vie/un-clochard-au-ritz-un-conte-de-noel.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
           "source": "La Presse",
-          "summary": "L’ancien premier ministre israélien Benyamin Nétanyahou a promis samedi à ses partisans de continuer à se « battre » dans la rue et « partout ailleurs », alors que leur manifestation contre le nouveau gouvernement de…",
-          "published": "2026-12-19T19:50:57+00:00"
+          "summary": "Une fois par mois, l’ancienne cheffe d’antenne Sophie Thibault discute de ses passions, en mots et en images.",
+          "published": "2026-12-20T01:00:00+00:00"
         },
         {
-          "title": "Affaire Epstein | Melania Trump demande des excuses à un élu républicain",
-          "link": "https://www.lapresse.ca/international/etats-unis/2026-12-19/affaire-epstein/melania-trump-demande-des-excuses-a-un-elu-republicain.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "title": "Quand le malaise s’invite aux Fêtes",
+          "link": "https://www.lapresse.ca/societe/2026-12-19/quand-le-malaise-s-invite-aux-fetes.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
           "source": "La Presse",
-          "summary": "Melania Trump a demandé des excuses samedi au représentant républicain Thomas Massie, qui a estimé que des révélations embarrassantes pour la première dame américaine devaient se trouver dans les documents encore…",
-          "published": "2026-12-19T19:40:43+00:00"
-        },
-        {
-          "title": "Les États-Unis veulent donner un rôle à l’IA dans le contrôle aérien",
-          "link": "https://www.ledevoir.com/monde/etats-unis/1033808/etats-unis-veulent-donner-role-ia-controle-aerien",
-          "source": "Le Devoir",
-          "summary": "Le secrétaire des Transports avaient signifié qu’ils n’avaient pas l’intention de remplacer les contrôleurs aériens.",
-          "published": "2026-12-19T19:32:25+00:00"
-        },
-        {
-          "title": "Explosions en Serbie | Le renseignement américain montre la Russie du doigt",
-          "link": "https://www.lapresse.ca/international/europe/2026-12-19/explosions-en-serbie/le-renseignement-americain-montre-la-russie-du-doigt.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "Le renseignement américain estime que les services secrets russes sont à l’origine des explosions qui ont fait au moins 16 morts en Serbie la semaine dernière, a rapporté samedi le New York Times, citant des…",
-          "published": "2026-12-19T18:52:54+00:00"
-        },
-        {
-          "title": "Le traitement des dossiers de paye au fédéral plus lent quand ils sont en français",
-          "link": "https://www.ledevoir.com/politique/canada/1033805/traitement-dossiers-paye-federal-plus-lent-quand-ils-sont-francais",
-          "source": "Le Devoir",
-          "summary": "Une enquête de la Commissaire aux langues officielles révèle qu’il faut en moyenne trois semaines de plus.",
-          "published": "2026-12-19T18:20:51+00:00"
-        },
-        {
-          "title": "Le Hamas dénonce un «mépris flagrant» du cessez-le-feu après les propos d’Eisenkot",
-          "link": "https://www.ledevoir.com/monde/moyen-orient/1033802/hamas-denonce-mepris-flagrant-cessez-feu-apres-propos-eisenkot",
-          "source": "Le Devoir",
-          "summary": "Sur le terrain, les frappes se poursuivent, et ont fait au moins six morts palestiniens.",
-          "published": "2026-12-19T17:15:50+00:00"
+          "summary": "« Encore célibataire ? » « Le bébé, c’est pour quand ? » « As-tu perdu du poids ? » À table, lors des nombreux rassemblements familiaux du temps des Fêtes, ces questions peuvent nous prendre de court. On peut se sentir…",
+          "published": "2026-12-20T00:30:00+00:00"
         }
       ]
     },
     "france": {
       "label": "France",
       "items": [
+        {
+          "title": "Plus de 30 000 spectateurs au stade Chaban-Delmas pour un match de sixième division : les Girondins de Bordeaux établissent un nouveau record",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/20/plus-de-30-000-spectateurs-au-stade-chaban-delmas-pour-un-match-de-sixieme-division-les-girondins-de-bordeaux-etablissent-un-nouveau-record_6823579_3242.html",
+          "source": "Le Monde",
+          "summary": "Dans une immense ferveur teintée de nostalgie, les Bordelais ont célébré leur retour pour un soir dans leur stade historique, samedi, par une victoire (3-0) face aux Croisés de Bayonne. Deuxième du classement, le club…",
+          "published": "2026-12-20T03:26:03+00:00"
+        },
+        {
+          "title": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
+          "link": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
+          "source": "Le Monde",
+          "summary": "Pour le deuxième samedi consécutif, des milliers de manifestants de droite et d’extrême droite ont contesté, à Tel-Aviv, la légitimité d’un exécutif soutenu par des députés arabes, lors d’un rassemblement qui a donné…",
+          "published": "2026-12-20T01:46:06+00:00"
+        },
+        {
+          "title": "Stade Français-Toulouse : vive inquiétude pour le Parisien Halaifonua, évacué en urgence à l’hôpital",
+          "link": "https://www.lefigaro.fr/sports/rugby/top-14/stade-francais-toulouse-vive-inquietude-pour-le-parisien-halaifonua-evacue-en-urgence-a-l-hopital-20261220",
+          "source": "Le Figaro",
+          "summary": "Victime d’un KO impressionnant en fin de match, le troisième-ligne tongien du Stade Français a été touché aux cervicales.",
+          "published": "2026-12-20T01:00:00+00:00"
+        },
         {
           "title": "Saint-Pierre Milizac-PSG : Francis-Le-Blé dans le soir d’une vie, Akliouche clinique, Gueguen rend fou Godts… Les tops et les flops",
           "link": "https://www.lefigaro.fr/sports/football/coupe-de-france/saint-pierre-milizac-psg-francis-le-ble-dans-le-soir-d-une-vie-akliouche-clinique-gueguen-rend-fou-godts-les-tops-et-les-flops-20261220",
@@ -194,13 +215,6 @@
           "published": "2026-12-19T22:38:02+00:00"
         },
         {
-          "title": "Les notes de Stade Français-Toulouse : Vili et Ward libèrent Paris, Ramos passe à côté, l’entrée fracassante de Dupont",
-          "link": "https://www.lefigaro.fr/sports/rugby/top-14/les-notes-de-stade-francais-toulouse-vili-et-ward-liberent-paris-ramos-passe-a-cote-l-entree-fracassante-de-dupont-20261219",
-          "source": "Le Figaro",
-          "summary": "Après la victoire héroïque des Parisiens face aux champions de France (32-28), découvrez les notes attribuées par nos spécialistes présents au Stade de France.",
-          "published": "2026-12-19T22:32:30+00:00"
-        },
-        {
           "title": "Mobilisation du 19 décembre : \"Ça a été extrêmement compliqué\" pour les forces de l'ordre, estime Laurent Nuñez, mais \"le dispositif a parfaitement fonctionné\"",
           "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
           "source": "France Info",
@@ -213,20 +227,6 @@
           "source": "France Info",
           "summary": "Il n'y a pas eu de suspense entre le leader de la Ligue 1 et le club breton, qui évolue en National 2, samedi à Brest (0-6).",
           "published": "2026-12-19T21:51:18+00:00"
-        },
-        {
-          "title": "Présidentielle 2027 : la victoire de David Lisnard satisferait de plus en plus de Français, selon un sondage",
-          "link": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-la-victoire-de-david-lisnard-satisferait-de-plus-en-plus-de-francais-selon-un-sondage-20261219",
-          "source": "Le Figaro",
-          "summary": "Seuls les élus du Rassemblement national Marine Le Pen et Jordan Bardella font mieux. Raphaël Glucksmann progresse également.",
-          "published": "2026-12-19T21:45:41+00:00"
-        },
-        {
-          "title": "«Votre projet n’est pas libéral» : François Bayrou répond à David Lisnard et dénonce des «injonctions méprisantes»",
-          "link": "https://www.lefigaro.fr/politique/votre-projet-n-est-pas-liberal-francois-bayrou-repond-a-david-lisnard-et-denonce-des-injonctions-meprisantes-20261219",
-          "source": "Le Figaro",
-          "summary": "«Il faut partir maintenant», lui avait demandé le maire de Cannes samedi matin. «On vous voit et entend depuis des décennies et des décennies, ce qui a tendance à devenir fatigant», avait-il ajouté.",
-          "published": "2026-12-19T21:45:38+00:00"
         }
       ]
     },
@@ -388,18 +388,18 @@
           "published": "2026-12-19T15:00:00+00:00"
         },
         {
+          "title": "Joe’s family is heading away for Christmas. The ‘bloody sad’ reason he’ll be home alone",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2JhOTBUWnpIWTB3VWFhcDB2M2V5S2FBLU9KSkRmRXFlZkk5NlIzcEtfN2l3ZU5hdFN5NVVwakVfRXVSVjl1ZElELVBiZzRRVllGR3Z5WUtjZ3dMeXN5alRkSWpoMHhKbXJkREpCX0tRM0hfUHMwN0g1MmNUYzROUnhsOVFrWXJnRXBHLTZ0cUpZdlhDMXlITW55QWtTakhqV2NSUzZuRDZGRUVXMW5RRjBPVQ?oc=5",
+          "source": "Stuff",
+          "summary": "Joe’s family is heading away for Christmas. The ‘bloody sad’ reason he’ll be home alone Stuff",
+          "published": "2026-12-19T15:00:00+00:00"
+        },
+        {
           "title": "Mounjaro Users With Type 2 Diabetes More Often Met Strict Blood Sugar and Weight Goals Than Ozempic Users",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWZzUzZEZDT2x3UjJDMTRqdUFaSGowbkJBd3FabC1LOElTLXh5Ym85R21CUG1kd0hPS1FUNk5BblBiMVBfaTZvZnVWRVU2NW1NT1M0cDZSU202azYyNnhLQ0JQbFM2TFBHbzZv?oc=5",
           "source": "International Business Times",
           "summary": "Mounjaro Users With Type 2 Diabetes More Often Met Strict Blood Sugar and Weight Goals Than Ozempic Users International Business Times",
           "published": "2026-12-19T14:15:27+00:00"
-        },
-        {
-          "title": "Doctor lists 5 vital organs that can be damaged by uncontrolled diabetes: From heart to peripheral nerves | Health",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQckNWUjQtV0l3d01mOXg1dTUzVnMtT1QyM0ItVDc1bV9vRG9hVTRYX1lycFpsLTNtY3BlNE10TWtQaTVKMFF6dDlYSWNkdWdXVnRjWURnczNOVnNHczR2Zlp1dXZmcUdyZl9PcGdaQnJ0NU1MeDBBcnlNMHpyT0RHSlJJNWg5eTQwanZ4SjBSTHhZZTY4dnZkNjR6UkwwcVlRMVdPcWNZLTFOVFVNMVk5ODc3eVMyRmR6Ym44cjJhX1d5Z2xjNWg3VTVLQzkzVDZObFV5V19uYlpDY3hpMTVtUDNSUG5JREE5N1ZpMGhZbWE4Yi1hN09wSzNQU0x6U0VVaXNr0gGIAkFVX3lxTE9SUnlxUW9ZaUtpRHhVVlc4N1o0czAtNWIzdXRoUlVPY1pHWXNwdzVJSlFSTFNBdDdjUkRvOE1mb2FTOTl6ZFhMQzB5Ulh0a1U5dlMtVUEyNDRESWlYZ051cVZHNEJDV0o0c1E4VnBIOGsycWstaExHOHZGWFJHbDFCU1FSZjJKOGpMX3BMNmU3NkpiT2JKR0o5NkVLT2RVOV9jQW9LNWptb09ncHVfMG1fbHZlaHVXdS1jeFJPZXdpcjV6cVdOeDZuUTJMVHI2VmdCNDNyNk1tSkZDYWxodDdCd1FUdjNSTDF6Q244Yko4aDZ1c1Z5MjAyNE8xTlp3LUxKTUx3bHAxdA?oc=5",
-          "source": "Hindustan Times",
-          "summary": "Doctor lists 5 vital organs that can be damaged by uncontrolled diabetes: From heart to peripheral nerves | Health Hindustan Times",
-          "published": "2026-12-19T13:41:37+00:00"
         },
         {
           "title": "Mounjaro Users With Type 2 Diabetes Reached Strict Blood Sugar and Weight Goals More Often Than Ozempic Users",
@@ -451,13 +451,6 @@
           "published": "2026-12-19T05:00:00+00:00"
         },
         {
-          "title": "Diabetes guidelines for 2027: Look at fatty liver, heart and kidney health too",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWTExX3gyYkd5RWNlMG53bnI1M3VSeC14WkhXb0NuREZsUWtDTE9DUjVHang4V2VRbFUyU2JDWGNaNW1ReUxYTFlIeDduMWExVkNWZmtkWmVkZ2RTNWRfSUg5Mm5hemhRM3VhV1A3bEkwenA0S0hKN3JfM25KUmhlMlFUa0c2MUczRHRWOTNxQ0NEcUlfeWZ2TW5fUzBVb25HcmYtaGt6U1N5cHpxVUxkdWJhWU9GOFRxbVduMTJKNHhIdmZpTjVwOW5GaEZ3NkZfNHVV0gHaAUFVX3lxTFBUZ1d1QS00Q0NGdW9Uc3Nxd3FlUmoyWmRwYk1uR1hqQ3ltN0NpT2pfd3R4SW9zX0ZhcktRMG1DUmZJWWNmeENWcXgzVG9sNWt3MDV5MkRLMU9uX2FCTzJjd1E3N0trZmJkdlBZTllzc0NSZFlVUDNic1oybFRiUDBpLWM5NUgwalhicThrYXJsdXBHS3ZBQTRaOVhVenAxekRjUDB5R2pxaXR2R2ZuUHZhem9wMG01cDFHVGIyRThVRGlFYmpNOXZMYkVUd05jTnZqQW5lajIxd013?oc=5",
-          "source": "The Indian Express",
-          "summary": "Diabetes guidelines for 2027: Look at fatty liver, heart and kidney health too The Indian Express",
-          "published": "2026-12-19T03:53:33+00:00"
-        },
-        {
           "title": "Family honors Haley Brinkmeyer by helping children with diabetes",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHBEb0M0dU1wWENQUVZVWFBEQTBfZWlyYzRQeHZLZVQ2cmlySDA5dVVsRU5ZcDZSb2s4bkFyNENsNzZRZWpDWGxDREdFVnp3eEhBNFkyTWZXZjFJWjhQQXp4NFc3V2ZkdElDLVNGenlpdXR6ODBNUFo4dnZSdThkSFc2a0dieVROMzg2UzVpeFlXdTdZbUg4OHZrQ0I2cEQw?oc=5",
           "source": "14 News",
@@ -484,20 +477,6 @@
           "source": "Yorkshire Live",
           "summary": "The Chase's Mark Labbett diabetes diagnosis and Christmas panto heartbreak Yorkshire Live",
           "published": "2026-12-18T17:47:00+00:00"
-        },
-        {
-          "title": "OU Health center marks 25 years in diabetes research network",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdllKVnU0Ym96NS1vNHdkVEIyVEgwY0NiSUk3UkN4VWwxUExpbzhpTGROR21sRXl5VmxfM21hVlJtTkdEcHJpR1RRT0kyUVlvZWxETUNldE9JUWlHUXBSdFhkU0RfZjRJT0xPVDZEbE1fVnZOOV9nTEZmTXJTYVBrTlRFcG10V2lEbFJvWmMwUDZ0czR4T0JlNWR6dE1uUkFxNHlsZ1JPYw?oc=5",
-          "source": "The Journal Record",
-          "summary": "OU Health center marks 25 years in diabetes research network The Journal Record",
-          "published": "2026-12-18T17:18:54+00:00"
-        },
-        {
-          "title": "Could Your Gut Bacteria Make the Flu Hit Harder With Diabetes?",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2xNUGREWHF4d0lWYThtTWROUzVvM1BkR3c0SFhVT1d0ZGMtMjB6VnBReDNtUEFKSGQxV0U3ZUtGWmNzenV6aXlWWWluMjZaN2M1TEREdjlfc3ZWRzNzbGNFVVhFRmlsWnQ4NDFFMFZ4TUtDTlJTalRtTXMzLWFKXzNiaWdHY0RyZGZHUlVSbjk5cjhTMUZXN20zZ2JTT18wbUg0dGhOM3k?oc=5",
-          "source": "Dr. Axe",
-          "summary": "Could Your Gut Bacteria Make the Flu Hit Harder With Diabetes? Dr. Axe",
-          "published": "2026-12-18T17:03:27+00:00"
         },
         {
           "title": "UAB leads $11.45 million study to optimize telehealth care for rural adults with diabetes and hypertension",
@@ -540,13 +519,6 @@
           "source": "SciTechDaily",
           "summary": "Two Common Types of Diabetes Drugs Linked to Lower Risk of Parkinson’s Disease SciTechDaily",
           "published": "2026-12-18T15:03:58+00:00"
-        },
-        {
-          "title": "The Latest Improvements to Automated Insulin Delivery Systems in Children",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUNmanZueVpEcFNDTTNSbDY1d25ybDlFdVZhVFFnejRZZUk3ZU5yVmhrQkRPamxvZHRtV2xFRjFxQ3hFMTRxcDJJM1kxN3hvUnFfemFleVVITG4wTkxTRUQzbHpqdXh5X3E4Q1BoX09yNVI0UGhaNDVmQUJZWGlKbm5saENJNFJzckl1Y25udVhOaWpnS0lV?oc=5",
-          "source": "UVA Health",
-          "summary": "The Latest Improvements to Automated Insulin Delivery Systems in Children UVA Health",
-          "published": "2026-12-18T13:50:23+00:00"
         },
         {
           "title": "Obésité et diabète : le nouveau traitement oral Foundayo, du laboratoire Lilly, sera disponible en France dès lundi mais ne sera pas remboursé",
@@ -603,6 +575,34 @@
           "source": "Medscape",
           "summary": "Prediabetes Reversal May Lower Pancreatic Cancer Risk Medscape",
           "published": "2026-12-18T09:48:01+00:00"
+        },
+        {
+          "title": "WellSpan program helps prevent Type 2 diabetes",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wMXRfLWJLRzlfc0Vua0xIYWloOUZ0WXRPdzQ2Ylg3VUIwUWRHVWNtdG5PYzdDM2o4QUlpbFYzZmZXRVlxdDNMc25MNHh5ZWJibHIzZ04yakYzUFJnOWJoOFZPczJnX0RkbkNzQ29rX3lydk9pYXo0Nkl4X0M?oc=5",
+          "source": "WellSpan Health",
+          "summary": "WellSpan program helps prevent Type 2 diabetes WellSpan Health",
+          "published": "2026-12-18T09:40:52+00:00"
+        },
+        {
+          "title": "FDA approves Lilly’s Foundayo pill for Type 2 diabetes",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaVJkemtfNU9VMDhrek9jajhKb1lZUzI5enBCb2xNbkEwaVBBa2ZHUFYweS01dVAwRS1ybEJvTFZCS0hwNWw4SzRVU21GdmJpaUJrQzJOMDZLa0dDb2o5cnZjR3U0WmUwaE96TVI1ZnBXUXhLSXZuaTBoRUNJR09qcnJ3T0l2VjY5OGc?oc=5",
+          "source": "The Hamilton County Reporter",
+          "summary": "FDA approves Lilly’s Foundayo pill for Type 2 diabetes The Hamilton County Reporter",
+          "published": "2026-12-18T08:48:17+00:00"
+        },
+        {
+          "title": "Eye on Health: Managing diabetes and the holidays in Greater Lowell",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLTVhb2dOYzRMYnlTUWJVVEg5eER2M3psZnBIZklHejRnQTgtNEZIbTRUT1dSUm9qQkpnTkdKV21kVU9VVzhBWHhQb01tdWZyTmkzYjNNUTJ2dWJOSm16bUJyenp0Q1RkUVhZSGk4amRTNV9maG9KOXhLcnl2N0xia3RHTEI2MHZTZkxHc2NMYnNoUlhfYlNJXzVDWnIxb3lXbkhsMll0Zw?oc=5",
+          "source": "Lowell Sun",
+          "summary": "Eye on Health: Managing diabetes and the holidays in Greater Lowell Lowell Sun",
+          "published": "2026-12-18T07:06:09+00:00"
+        },
+        {
+          "title": "“C’était un grand défi”: à 21 ans, il traverse 27 pays en courant pour sensibiliser au diabète",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY1Zqd3FWMUN5TW5hNmRMeTZ5VDY2SloxRXROTVQzdUJBeVZIanpqUmM0UFQ4WFpRMU1hbGtSYlBZcUZSc2J3NXFZLUhwZ05DYWZTSmVPRUhOWHhmYW1oQ2xhNHRqUkFFa2c2dzE3Nlp3bzFCc3ZUd2RkYWQtN0lrck5lZGhYS0VLalhJQVdndVJPVk5MZHlYRnRNZnQySGQxZHJNMEh3ak9Nd0Zjd0FlSXhzRmRrR0REQTh3WWFyV1lMVE1CRVdGZkd6QlZXaHIzQUZEbW9zbVphbUdtdlRiWUdOTWhqbktEOUZJRnNTNjI?oc=5",
+          "source": "BFM",
+          "summary": "“C’était un grand défi”: à 21 ans, il traverse 27 pays en courant pour sensibiliser au diabète BFM",
+          "published": "2026-12-18T05:00:00+00:00"
         }
       ]
     }
