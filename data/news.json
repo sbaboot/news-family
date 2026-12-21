@@ -1,14 +1,70 @@
 {
-  "generated_at": "2026-12-20T21:07:13.245437+00:00",
+  "generated_at": "2026-12-21T04:03:08.576798+00:00",
   "sebastien": {
     "monde": {
       "label": "Monde",
       "items": [
         {
-          "title": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
+          "title": "Le sort d’Eleni, retraitée de 91 ans expulsée de son logement, émeut la Grèce",
+          "link": "https://www.lemonde.fr/international/article/2026/12/21/le-sort-d-eleni-retraitee-de-91-ans-expulsee-de-son-logement-emeut-la-grece_6823876_3210.html",
+          "source": "Le Monde",
+          "summary": "Chassée de son appartement alors qu’elle dormait, Eleni Vasilaki a trouvé refuge dans un centre municipal pour sans-abri avant d’être prise en charge par une fondation privée. Son histoire, qui a suscité l’indignation,…",
+          "published": "2026-12-21T03:30:09+00:00"
+        },
+        {
+          "title": "El Niño en Équateur : à San Vicente, des inondations meurtrières emportent le cimetière",
+          "link": "https://www.france24.com/fr/am%C3%A9riques/20261221-el-ni%C3%B1o-en-%C3%A9quateur-%C3%A0-san-vicente-des-inondations-meurtri%C3%A8res-emportent-le-cimeti%C3%A8re",
+          "source": "© Ariel Ochoa, AFP",
+          "summary": "Quatre cours d'eau ont débordé vendredi à San Vicente, un village du Pacifique en Équateur, provoquant des torrents de boue qui ont emporté maisons, véhicules et même le cimetière. Le bilan s'est alourdi à 19 morts et…",
+          "published": "2026-12-21T02:43:45+00:00"
+        },
+        {
+          "title": "Moyen-Orient en direct : Emmanuel Macron attendu au Liban pour fêter Noël avec les troupes",
+          "link": "https://www.france24.com/fr/moyen-orient/20261221-moyen-orient-en-direct-emmanuel-macron-attendu-liban-noel-finul-ormuz-iran",
+          "source": "© Teresa Suarez, AP",
+          "summary": "Emmanuel Macron doit se rendre lundi auprès des Casques bleus français déployés au Liban pour célébrer les fêtes de fin d'année, dans un climat de fortes tensions entre le mouvement pro-iranien Hezbollah et les…",
+          "published": "2026-12-21T01:43:51+00:00"
+        },
+        {
+          "title": "Présidentielle 2027 : nos invités nous livrent leurs pronostics",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-pr%C3%A9sidentielle-2027-nos-invit%C3%A9s-nous-livrent-leurs-pronostics",
+          "source": "France 24",
+          "summary": "Pour la dernière émission de l'année, on fait le point sur les derniers sondages, on revient sur les temps forts politiques de 2026 et on se risque à quelques pronostics pour 2027 ! Avec Damien Lecomte, docteur en…",
+          "published": "2026-12-20T23:21:27+00:00"
+        },
+        {
+          "title": "La junte malienne interdit les ONG critiques des autorités",
+          "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s",
+          "source": "France 24",
+          "summary": "Le Mali où la conduite de la guerre et le recul des libertés publiques en question. Dix civils, dont au moins quatre enfants, ont été tués dans une frappe de drone attribuée à l'armée malienne. Dans le même temps, les…",
+          "published": "2026-12-20T22:22:30+00:00"
+        },
+        {
+          "title": "Marie-Cécile Zinsou : quand les arbres d'Afrique nous racontent le monde",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-marie-c%C3%A9cile-zinsou-quand-les-arbres-d-afrique-nous-racontent-le-monde",
+          "source": "France 24",
+          "summary": "Et si les arbres pouvaient nous raconter l'histoire du monde ? C'est dans un jardin à Ouidah, au Bénin, que Marie-Cécile Zinsou, fondatrice de la Fondation Zinsou et figure majeure de l'art contemporain africain, a…",
+          "published": "2026-12-20T21:22:42+00:00"
+        },
+        {
+          "title": "Karim Emile Bitar : \"le Hezbollah est d'autant plus défiant envers l'Etat qu'il est affaibli\"",
+          "link": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261220-karim-emile-bitar-le-hezbollah-est-d-autant-plus-d%C3%A9fiant-envers-l-etat-qu-il-est-affaibli",
+          "source": "France 24",
+          "summary": "Démonstration de force ce dimanche du Hezbollah à Beyrouth, 200 000 partisans rassemblés près du siège du gouvernement. Depuis 3 semaines, le mouvement chiite conteste la volonté gouvernementale de le désarmer, et…",
+          "published": "2026-12-20T21:18:12+00:00"
+        },
+        {
+          "title": "Emmanuel Macron attendu lundi au Liban pour le traditionnel Noël des troupes, auprès du contingent français de la Finul",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html",
+          "source": "Le Monde",
+          "summary": "Alors que la mission de la Force intérimaire des Nations unies au Liban (Finul), s’apprête à réduire sa présence au Liban, Paris défend un maintien temporaire des Casques bleus dans une région sous haute tension.",
+          "published": "2026-12-20T21:05:18+00:00"
+        },
+        {
+          "title": "EN DIRECT, guerre en Ukraine : en Crimée, la circulation toujours suspendue sur le pont de Kertch, visé par des bombardements ukrainiens",
           "link": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html",
           "source": "Le Monde",
-          "summary": "Des attaques russes, dimanche, contre la capitale ukrainienne ont blessé deux personnes, a fait savoir le maire de la ville, Vitali Klitschko, sur Telegram. L’armée ukrainienne a revendiqué une « attaque massive par…",
+          "summary": "Seuls les trains circulaient encore depuis les précédentes attaques de novembre contre ce pont inauguré en 2018 par le président russe, Vladimir Poutine, et que l’armée ukrainienne veut voir finir « au fond de la mer…",
           "published": "2026-12-20T19:19:29+00:00"
         },
         {
@@ -17,62 +73,6 @@
           "source": "France 24",
           "summary": "",
           "published": "2026-12-20T18:42:43+00:00"
-        },
-        {
-          "title": "En Iran, l’audace d’une jeune fille qui a osé pénétrer sur un terrain de football saluée par la Prix Nobel de la paix Narges Mohammadi",
-          "link": "https://www.lemonde.fr/international/article/2026/12/20/en-iran-l-audace-d-une-jeune-fille-qui-a-ose-penetrer-sur-un-terrain-de-football-saluee-par-la-prix-nobel-de-la-paix-narges-mohammadi_6823780_3210.html",
-          "source": "Le Monde",
-          "summary": "Le geste d’Arefeh Azimi relance le débat sur la place des femmes dans les stades iraniens, six ans après le drame de « Blue Girl », une supportrice arrêtée pour avoir voulu entrer dans un stade et qui s’était immolée.",
-          "published": "2026-12-20T18:34:01+00:00"
-        },
-        {
-          "title": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance en l’Etat »",
-          "link": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html",
-          "source": "Le Monde",
-          "summary": "Des dizaines de milliers de partisans du mouvement chiite ont manifesté dans la capitale libanaise, dimanche, pour exiger le retrait de deux décisions gouvernementales visant ses activités militaires. Deux personnes ont…",
-          "published": "2026-12-20T18:30:47+00:00"
-        },
-        {
-          "title": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
-          "link": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
-          "source": "© Raghed Waked, Reuters",
-          "summary": "Emmanuel Macron devrait se rendre lundi au Liban auprès des soldats français de la Finul, selon une source proche du dossier. Ce déplacement, qui n'a pas été officiellement confirmé, intervient après l'adoption par…",
-          "published": "2026-12-20T18:17:58+00:00"
-        },
-        {
-          "title": "Soudan : des dizaines de morts, dont enfants tués en plein match de football dans un camp",
-          "link": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
-          "source": "© Maxar technologies via Reuters (archive)",
-          "summary": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, selon l'ONU. Parmi les victimes, plusieurs enfants qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par…",
-          "published": "2026-12-20T17:56:50+00:00"
-        },
-        {
-          "title": "Gaza : des drones israéliens font trois morts, selon les secours palestiniens",
-          "link": "https://www.lemonde.fr/international/article/2026/12/20/gaza-des-drones-israeliens-font-trois-morts-selon-les-secours-palestiniens_6823774_3210.html",
-          "source": "Le Monde",
-          "summary": "Depuis l’investiture du gouvernement de Gadi Eisenkot, il y a dix jours, les opérations militaires israéliennes à Gaza ont fait plusieurs dizaines de morts, dont des enfants.",
-          "published": "2026-12-20T17:11:48+00:00"
-        },
-        {
-          "title": "« Nelson Mandela apparaît, tenant la main de son épouse. Apothéose de sanglots » : le jour où Anne a pleuré de joie",
-          "link": "https://www.lemonde.fr/intimites/article/2026/12/20/nelson-mandela-apparait-tenant-la-main-de-son-epouse-apotheose-de-sanglots-le-jour-ou-anne-a-pleure-de-joie_6823771_6190330.html",
-          "source": "Le Monde",
-          "summary": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Anne Bobin, 57 ans, responsable marketing à Courbevoie (Hauts-de-Seine), revient sur le…",
-          "published": "2026-12-20T17:00:00+00:00"
-        },
-        {
-          "title": "D'où viennent les marchés de Noël ?",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-d-o%C3%B9-viennent-march%C3%A9s-de-no%C3%ABl-histoire-culture-prime",
-          "source": "France 24",
-          "summary": "Depuis près de 600 ans, tous les mois de décembre, les marchés de Noël envahissent les rues de nos villes européennes. Mais connaissez-vous l'origine de ces témoins de l'Histoire et de la fin d'année ?",
-          "published": "2026-12-20T16:39:22+00:00"
-        },
-        {
-          "title": "RD Congo : près de 7 000 morts d’Ebola, le patron de l’OMS sur place",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-rd-congo-pr%C3%A8s-de-7-000-morts-d-ebola-le-patron-de-l-oms-sur-place",
-          "source": "France 24",
-          "summary": "La République démocratique du Congo reste confrontée à une grave épidémie d’Ebola. En six mois, plus de 13 500 cas ont été recensés et près de 6 800 personnes sont mortes. Le directeur général de l’OMS s’est rendu…",
-          "published": "2026-12-20T16:34:26+00:00"
         }
       ]
     },
@@ -84,80 +84,136 @@
       "label": "Quebec",
       "items": [
         {
-          "title": "La police de Montréal veut utiliser des drones lors d’appels d’urgence",
-          "link": "https://www.ledevoir.com/actualites/justice/1033871/police-montreal-veut-utiliser-drones-lors-appels-urgence",
+          "title": "Une fuite de carburant reporte le lancement de la fusée Starship de SpaceX",
+          "link": "https://www.ledevoir.com/actualites/science/1033931/fuite-carburant-reporte-lancement-fusee-starship-spacex",
           "source": "Le Devoir",
-          "summary": "Cette technologie pourrait être utilisée dans des situations impliquant un tireur actif.",
-          "published": "2026-12-20T19:53:08+00:00"
+          "summary": "SpaceX a indiqué qu’elle ferait une nouvelle tentative lundi si le problème pouvait être résolu rapidement.",
+          "published": "2026-12-21T01:42:40+00:00"
         },
         {
-          "title": "Box-office nord-américain | Avengers : Doomsday bat Dune : Part Three et signe un premier week-end record",
-          "link": "https://www.lapresse.ca/cinema/2026-12-20/box-office-nord-americain/avengers-doomsday-bat-dune-part-three-et-signe-un-premier-week-end-record.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "title": "Des gouvernements locaux poursuivent Trump pour avoir débaptisé le lac Ontario",
+          "link": "https://www.ledevoir.com/monde/etats-unis/1033928/gouvernements-locaux-poursuivent-trump-avoir-debaptise-lac-ontario",
+          "source": "Le Devoir",
+          "summary": "Deux gouvernements locaux du nord de l’État de New York contestent la décision.",
+          "published": "2026-12-21T01:31:00+00:00"
+        },
+        {
+          "title": "Week-end particulièrement occupé pour les pompiers de Montréal",
+          "link": "https://www.journaldemontreal.com/2026/12/20/week-end-particulierement-occupe-pour-les-pompiers-de-montreal",
+          "source": "Journal de Montreal",
+          "summary": "Les pompiers du SIM n’ont pas chômé ce week-end, alors que la métropole a été le théâtre de cinq incendies en l’espace de 24 heures.",
+          "published": "2026-12-21T01:07:20+00:00"
+        },
+        {
+          "title": "Les Canadiens mitigés par les conseils pour faire face aux cyberattaques",
+          "link": "https://www.ledevoir.com/economie/techno/1033925/canadiens-mitiges-conseils-faire-face-cyberattaques",
+          "source": "Le Devoir",
+          "summary": "Le gouvernement fédéral a invité le public à prendre des précautions, comme garder de l’argent liquide.",
+          "published": "2026-12-21T01:00:00+00:00"
+        },
+        {
+          "title": "Le pire de l’IA avant le meilleur",
+          "link": "https://www.lapresse.ca/dialogue/chroniques/2026-12-20/le-pire-de-l-ia-avant-le-meilleur.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
           "source": "La Presse",
-          "summary": "Le film de superhéros Avengers : Doomsday a réalisé un démarrage record lors de son premier week-end, récoltant 365 millions de dollars au box-office nord-américain, selon les estimations du secteur publiées dimanche.",
-          "published": "2026-12-20T19:39:10+00:00"
+          "summary": "« Les méfaits de l’IA filent à la vitesse de la machine, ses bienfaits avancent au rythme des institutions. » Turbulences en vue, prévient Azeem Azhar, un Britannique qui scrute cette industrie comme pas un, dans son…",
+          "published": "2026-12-21T01:00:00+00:00"
         },
         {
-          "title": "L’OTAN devrait relever de nouveaux défis encore plus complexes en 2027",
-          "link": "https://www.ledevoir.com/politique/1033868/otan-devrait-relever-nouveaux-defis-encore-plus-complexes-2027",
+          "title": "Quoi retenir de la fin de semaine?",
+          "link": "https://www.ledevoir.com/actualites/1033922/quoi-retenir-fin-semaine",
           "source": "Le Devoir",
-          "summary": "La pression s’intensifie sur les gouvernements, notamment ceux criblés de dettes, comme la Belgique et la France.",
-          "published": "2026-12-20T19:37:25+00:00"
+          "summary": "L’actualité du week-end des 19 et 20 décembre en résumé.",
+          "published": "2026-12-21T00:18:00+00:00"
         },
         {
-          "title": "Projet-pilote | Le SPVM veut utiliser des drones lors d’appels d’urgence",
-          "link": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-20/projet-pilote/le-spvm-veut-utiliser-des-drones-lors-d-appels-d-urgence.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "title": "Voici les 5 meilleures séries de l'automne à la télé et sur nos plateformes",
+          "link": "https://www.journaldemontreal.com/2026/12/31/voici-les-5-meilleures-series-de-lautomne-a-la-tele-et-sur-nos-plateformes",
+          "source": "Journal de Montreal",
+          "summary": "Profitez-en pour les rattraper durant la pause des Fêtes.",
+          "published": "2026-12-21T00:00:00+00:00"
+        },
+        {
+          "title": "Redoux pour Noël | « On prend la neige qu’on peut »",
+          "link": "https://www.lapresse.ca/actualites/2026-12-20/redoux-pour-noel/on-prend-la-neige-qu-on-peut.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
           "source": "La Presse",
-          "summary": "Le Service de police de Montréal (SPVM) s’apprête à tester un drone qui interviendra lors de certains appels d’urgence. Ces appareils pourraient souvent arriver sur les lieux avant les agents.",
-          "published": "2026-12-20T19:31:35+00:00"
+          "summary": "Comme de nombreuses destinations de plein air, Saint-Sauveur attend toujours sa première bordée. La Presse a rencontré des visiteurs venus profiter du fin tapis blanc avant le redoux de Noël.",
+          "published": "2026-12-20T23:50:05+00:00"
         },
         {
-          "title": "Plusieurs stations de ski sont enfin ouvertes, après une arrivée tardive du froid",
-          "link": "https://www.ledevoir.com/actualites/environnement/1033865/plusieurs-stations-ski-sont-enfin-ouvertes-apres-arrivee-tardive-froid",
-          "source": "Le Devoir",
-          "summary": "Ski Saint-Bruno, Mont Sainte-Anne et Mont Sutton sont prêtes à accueillir les amateurs de sports d’hiver.",
-          "published": "2026-12-20T18:44:00+00:00"
+          "title": "Le Rocket ramené sur terre par les Hammers",
+          "link": "https://www.journaldemontreal.com/2026/12/20/le-rocket-ramene-sur-terre-par-les-hammers",
+          "source": "Journal de Montreal",
+          "summary": "Le club-école du Canadien est impuissant à Hamilton.",
+          "published": "2026-12-20T22:52:14+00:00"
         },
         {
-          "title": "Un incendie force un restaurant à fermer ses portes quelques jours avant la fin de ses opérations",
-          "link": "https://www.ledevoir.com/actualites/societe/1033862/incendie-force-restaurant-fermer-portes-quelques-jours-avant-fin-operations",
-          "source": "Le Devoir",
-          "summary": "Un incendie de cinquième alarme s’est déclaré dimanche dans le quartier Saint-Henri à Montréal.",
-          "published": "2026-12-20T18:06:00+00:00"
-        },
-        {
-          "title": "Des abris de fortune considérés comme des « bâtiments » par Montréal",
-          "link": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-20/des-abris-de-fortune-consideres-comme-des-batiments-par-montreal.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "Des documents internes de la Ville de Montréal révèlent que les abris de fortune en bois et en bâches installés dans les campements de sans-abri sont considérés comme des bâtiments à part entière, ce qui permet aux…",
-          "published": "2026-12-20T18:02:39+00:00"
-        },
-        {
-          "title": "État de New York | Des gouvernements locaux poursuivent Trump pour avoir débaptisé le lac Ontario",
-          "link": "https://www.lapresse.ca/international/etats-unis/2026-12-20/etat-de-new-york/des-gouvernements-locaux-poursuivent-trump-pour-avoir-debaptise-le-lac-ontario.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "Deux gouvernements locaux du nord de l’État de New York contestent la décision de l’administration Trump de rebaptiser le lac Ontario en « lac America », qu’ils jugent « mesquine et illégale ».",
-          "published": "2026-12-20T17:05:07+00:00"
-        },
-        {
-          "title": "Nordik Spa Village cesse temporairement les services offerts par ses massothérapeutes masculins",
-          "link": "https://www.ledevoir.com/actualites/justice/1033859/nordik-spa-village-cesse-temporairement-services-offerts-massotherapeutes-masculins",
-          "source": "Le Devoir",
-          "summary": "L’entreprise est visée par une action collective pour agressions sexuelles.",
-          "published": "2026-12-20T16:59:06+00:00"
-        },
-        {
-          "title": "Le Canada a augmenté ses exportations vers les pays autres que les États-Unis en 2026",
-          "link": "https://www.ledevoir.com/economie/1033856/canada-augmente-exportations-vers-pays-autres-etats-unis-2026",
-          "source": "Le Devoir",
-          "summary": "La Pologne, le Mexique, la Chine, le Japon, les Philippines et la Turquie font partie de ses partenaires stratégiques.",
-          "published": "2026-12-20T16:41:00+00:00"
+          "title": "«Lac d’Amérique»: deux gouvernements américains contestent la décision de Trump",
+          "link": "https://www.journaldemontreal.com/2026/12/20/lac-damerique-deux-gouvernements-americains-contestent-la-decision-de-trump",
+          "source": "Journal de Montreal",
+          "summary": "Deux gouvernements aux États-Unis ont intenté un procès contre le président Trump après sa décision de renommer le lac Ontario en «lac d’Amérique».",
+          "published": "2026-12-20T22:40:30+00:00"
         }
       ]
     },
     "france": {
       "label": "France",
       "items": [
+        {
+          "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine avant la trêve de Noël",
+          "link": "https://www.lefigaro.fr/international/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-avant-la-treve-de-noel-20261221",
+          "source": "Le Figaro",
+          "summary": "Seuls les trains circulaient encore depuis les précédentes attaques de novembre contre ce pont inauguré en 2018 par Vladimir Poutine.",
+          "published": "2026-12-21T02:53:16+00:00"
+        },
+        {
+          "title": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
+          "link": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
+          "source": "Le Monde",
+          "summary": "Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris. Cinq des neuf suspects ont été placés en détention…",
+          "published": "2026-12-21T02:07:30+00:00"
+        },
+        {
+          "title": "Boxe : terrible désillusion pour Tony Yoka battu par K.-O. par Jarrell Miller",
+          "link": "https://www.lefigaro.fr/sports/boxe/boxe-terrible-desillusion-pour-tony-yoka-battu-par-k-o-par-miller-20261221",
+          "source": "Le Figaro",
+          "summary": "Le Français a été arrêté au 4e round après avoir pourtant envoyé au tapis l’Américain dans la première reprise.",
+          "published": "2026-12-21T00:57:34+00:00"
+        },
+        {
+          "title": "Ormuz : l'agence de sécurité maritime signale un début d'incendie à bord d'un vraquier",
+          "link": "https://www.lefigaro.fr/international/ormuz-l-agence-de-securite-maritime-signale-un-debut-d-incendie-a-bord-d-un-vraquier-20261221",
+          "source": "Le Figaro",
+          "summary": "L’agence, qui est chargée de diffuser des alertes à la navigation marchande et de faciliter si besoin la coordination avec les autorités militaires, a appelé les autres navigants dans la zone à la «prudence».",
+          "published": "2026-12-21T00:18:29+00:00"
+        },
+        {
+          "title": "Dans le Morbihan, les tensions persistent après le placement d’un enfant de la communauté des gens du voyage",
+          "link": "https://www.lemonde.fr/societe/article/2026/12/21/dans-le-morbihan-les-tensions-persistent-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_6823810_3224.html",
+          "source": "Le Monde",
+          "summary": "Le parquet de Lorient affirme avoir ordonné le placement provisoire du mineur, âgé de 9 ans, après des signalements de violences physiques et d’agressions sexuelles intrafamiliales. La famille, citée par un collectif de…",
+          "published": "2026-12-20T23:38:20+00:00"
+        },
+        {
+          "title": "«Never Vance» : les ambitions présidentielles de JD Vance mises à l’épreuve après des huées lors d’un discours en Arizona",
+          "link": "https://www.lefigaro.fr/international/never-vance-les-ambitions-presidentielles-de-jd-vance-mises-a-l-epreuve-apres-des-huees-lors-d-un-discours-en-arizona-20261220",
+          "source": "Le Figaro",
+          "summary": "Pressenti pour être candidat à la présidentielle de 2028, JD Vance est confronté à la colère d’une partie de la jeunesse conservatrice après la défaite des républicains aux élections de mi-mandat.",
+          "published": "2026-12-20T23:12:07+00:00"
+        },
+        {
+          "title": "Coupe de France : Sochaux surprend le Paris FC, les autres cadors de Ligue 1 qualifiés, la belle histoire pour Endoume",
+          "link": "https://www.franceinfo.fr/sports/foot/coupe-de-france/coupe-de-france-sochaux-cree-la-surprise-en-eliminant-le-paris-fc-l-ol-s-en-sort-aux-tirs-au-but-contre-nancy-l-om-et-rennes-en-promenade_8337600.html#xtor=RSS-3-[lestitres]",
+          "source": "France Info",
+          "summary": "Les derniers matchs des 32es de finale de Coupe de France se tiennent sur les pelouses de l'Hexagone, dimanche.",
+          "published": "2026-12-20T22:06:35+00:00"
+        },
+        {
+          "title": "Le sacre des « Etouffeuses » : les Françaises à nouveau reines d’Europe du handball",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/20/le-sacre-des-etouffeuses-les-francaises-a-nouveau-reines-d-europe-du-handball_6823788_3242.html",
+          "source": "Le Monde",
+          "summary": "Au terme d’une campagne en dents de scie, l’équipe de France féminine de handball a remporté, dimanche à Katowice, en Pologne, son deuxième championnat d’Europe, en livrant une leçon face à l’Allemagne (28-18), en…",
+          "published": "2026-12-20T21:56:03+00:00"
+        },
         {
           "title": "Cinquante ans après le sauvetage de Ramsès II, les rayons gamma continuent à protéger le patrimoine",
           "link": "https://www.lefigaro.fr/sciences/cinquante-ans-apres-le-sauvetage-de-ramses-ii-les-rayons-gamma-continuent-a-proteger-le-patrimoine-20261220",
@@ -171,62 +227,6 @@
           "source": "Le Figaro",
           "summary": "Selon le ministre de l’Intérieur, Laurent Nuñez, ils ciblaient des «médias proches de l’extrême droite, des personnalités de La France insoumise et de tout autre bord politique».",
           "published": "2026-12-20T20:50:29+00:00"
-        },
-        {
-          "title": "Marseille Endoume hérite de l'OL, Concarneau affrontera le PSG, un derby breton Brest-Rennes… Découvrez les affiches des 16es de finale de la Coupe de France",
-          "link": "https://www.franceinfo.fr/sports/foot/coupe-de-france/marseille-endoume-herite-de-l-ol-concarneau-affrontera-le-psg-un-derby-breton-brest-rennes-decouvrez-les-affiches-des-16es-de-finale-de-la-coupe-de-france_8337903.html#xtor=RSS-3-[lestitres]",
-          "source": "France Info",
-          "summary": "Le tirage au sort, effectué dimanche, avant le dernier match des 32es de finale, n'a pas mis de club de Ligue 1 sur la route ni du PSG, ni de l'OM, de l'AS Monaco ou de l'OL.",
-          "published": "2026-12-20T20:34:33+00:00"
-        },
-        {
-          "title": "Libye : après 42 ans d'absence, la France a rouvert son consulat général à Benghazi",
-          "link": "https://www.lefigaro.fr/international/libye-apres-42-ans-d-absence-la-france-a-rouvert-son-consulat-general-a-benghazi-20261220",
-          "source": "Le Figaro",
-          "summary": "Le nouveau consul «sera chargé d’accompagner la communauté française locale, d’œuvrer à l’approfondissement des relations franco-libyennes dans tous les domaines d’intérêt commun et de promouvoir ainsi les intérêts de…",
-          "published": "2026-12-20T20:32:11+00:00"
-        },
-        {
-          "title": "\"Il faut beaucoup de courage pour faire ce qu'elle a fait\" : en Iran, la vidéo d'une adolescente sans voile dans un stade de football devient virale",
-          "link": "https://www.franceinfo.fr/monde/iran/en-iran-le-courage-d-une-jeune-fille-dans-un-stade-de-football-bouleverse-le-pays_8337876.html#xtor=RSS-3-[lestitres]",
-          "source": "France Info",
-          "summary": "Arefeh Azimi, 13 ans, est-elle en train de devenir le niveau visage de l'insoumission de la jeunesse iranienne ? Alors que l’accès des femmes dans les stades de football est un combat de longue date, sa course filmée en…",
-          "published": "2026-12-20T20:18:44+00:00"
-        },
-        {
-          "title": "La Poste belge ciblée par une cyberattaque",
-          "link": "https://www.lefigaro.fr/secteur/high-tech/la-poste-belge-ciblee-par-une-cyberattaque-20261220",
-          "source": "Le Figaro",
-          "summary": "Vendredi, c’est l’administration fiscale belge qui avait annoncé avoir été la victime d’une cyberattaque, marquée par le vol de données à caractère personnel de contribuables belges.",
-          "published": "2026-12-20T20:15:49+00:00"
-        },
-        {
-          "title": "En Israël, l’espoir d’une nouvelle ère politique ne va pas jusqu’au rêve de paix : le récit de l’envoyé spécial du Figaro",
-          "link": "https://www.lefigaro.fr/international/en-israel-l-espoir-d-une-nouvelle-ere-politique-ne-va-pas-jusqu-au-reve-de-paix-le-recit-de-l-envoye-special-du-figaro-20261220",
-          "source": "Le Figaro",
-          "summary": "Le remplacement de Benyamin Netanyahou par Gadi Eisenkot au poste de premier ministre nourrit les attentes de la société israélienne sur un retour à l’état de droit. Mais les défis sécuritaires restent les mêmes et le…",
-          "published": "2026-12-20T20:15:40+00:00"
-        },
-        {
-          "title": "Savoie : démantèlement d'un réseau de stupéfiants fournissant les stations de ski",
-          "link": "https://www.lefigaro.fr/actualite-france/savoie-demantelement-d-un-reseau-de-stupefiants-fournissant-les-stations-de-ski-20261220",
-          "source": "Le Figaro",
-          "summary": "Dix personnes ont été interpellées à la suite d’une opération judiciaire menée le 15 décembre. Le réseau, dirigé par des ressortissants albanais installés à Lyon, acheminait les substances vers la vallée de Tarentaise.",
-          "published": "2026-12-20T20:12:11+00:00"
-        },
-        {
-          "title": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine selon l'OMS",
-          "link": "https://www.franceinfo.fr/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms_8337885.html#xtor=RSS-3-[lestitres]",
-          "source": "France Info",
-          "summary": "Selon Pékin, aucune des trois personnes infectées n'a voyagé en dehors de la ville d'Urumqi, dans le nord-est du pays, au cours des 14 jours ayant précédé l'apparition des symptômes.",
-          "published": "2026-12-20T20:05:13+00:00"
-        },
-        {
-          "title": "Coupe de France : Sochaux surprend le Paris FC, les autres cadors de Ligue 1 qualifiés, la belle histoire pour Endoume",
-          "link": "https://www.franceinfo.fr/sports/foot/coupe-de-france/coupe-de-france-sochaux-cree-la-surprise-en-eliminant-le-paris-fc-l-ol-s-en-sort-aux-tirs-au-but-contre-nancy-l-om-et-rennes-en-promenade_8337600.html#xtor=RSS-3-[lestitres]",
-          "source": "France Info",
-          "summary": "Les derniers matchs des 32es de finale de Coupe de France se tiennent sur les pelouses de l'Hexagone, dimanche.",
-          "published": "2026-12-20T19:58:48+00:00"
         }
       ]
     },
@@ -325,6 +325,83 @@
       "label": "Actualites diabete",
       "items": [
         {
+          "title": "Ethiopian Review Estimates Poor Diabetes Health Literacy at 34%",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTjdkTWNQOGNkS2pPTXVlTU1CR05VdU5CRzJiT3luU2VUUWhkQVpUa0RfWkdiWXFqQXNFSzljVXRKbGF4X21ObGxac210NDQxXzhUWU5LWl9BRWdTYUwtQ1B4X19WTEgwWEphT1M3Q0xNSVBoWUxScEJlZFlaTzg4cGQwNHBjYWE4V3JNT2I4VzA?oc=5",
+          "source": "Bioengineer.org",
+          "summary": "Ethiopian Review Estimates Poor Diabetes Health Literacy at 34% Bioengineer.org",
+          "published": "2026-12-21T03:51:13+00:00"
+        },
+        {
+          "title": "Recognising and managing hyperglycaemia in people with diabetes",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQWhCNmJLVFlZUkhEcXRjaFNBeVJ5dnZid2hFNHJwZHVEM0h0LUNka1pyVjJEeFFXZ0Q0WHFyMlZPODdVa3hpclNjdExqMzYwbGg2OHJmcFFqMThUQV8wVlZHMEJ0a2tfOXZET2Z5NmJVVVNrdWtkeWdkVXY1Mm93TjVmbzZYS0NmQVNtMzctNXZCdjI5NWV4eUFfT09mSlFpY2Nadkl6UnJqaVU0MXpjby1EbVBRdTZkWUJ5UU1Zcw?oc=5",
+          "source": "Nursing Times",
+          "summary": "Recognising and managing hyperglycaemia in people with diabetes Nursing Times",
+          "published": "2026-12-21T03:21:50+00:00"
+        },
+        {
+          "title": "Thicker Necks Linked to Higher Diabetes and Hypertension Rates",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFFJTllGZ2RTeFRHRUVLWFpFdkY4QVFIQzdfNGpSQ1NZTlhVQUhaVnJtRkRGWnBicXgzVjMzbWx6R3F2Vk0xeXpheFlBQzFSVTh6OHJJb0tDZmFXTEtqVG10NGJGZ2xabHFETHloZHNfMklJZF8xZGphNFBmODI2dENFdDFkd2Mz?oc=5",
+          "source": "조선일보",
+          "summary": "Thicker Necks Linked to Higher Diabetes and Hypertension Rates 조선일보",
+          "published": "2026-12-21T03:02:08+00:00"
+        },
+        {
+          "title": "Cambodian Lawmakers Raise Concerns Over Diabetes Risks Among Factory Workers",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQblNidlUyMHZzbFA3QVFLRFVTNWVzU29LbTRlTXVFc0p6Q3doeVpvdDh2OGtSM1ctRDE2RHUyekFsY253MjZqc29FMUx0MzJHd0VUTXpWeV84LXY0TTlVTHJpN2lDMUNwVHVkbHQ3QW85NzVUeENnVGJwMEhzU0NBMDlsbko5ZmI2QjJobFlybGRuRkdOLTZ1SDI3NnQxRW5SX1o4ZGhtQTlNSHVsbWc?oc=5",
+          "source": "Cambodianess",
+          "summary": "Cambodian Lawmakers Raise Concerns Over Diabetes Risks Among Factory Workers Cambodianess",
+          "published": "2026-12-21T02:52:16+00:00"
+        },
+        {
+          "title": "JW Pharmaceutical launches diabetes combination drug Empagard in Korea",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wYWEwX3BON2gtZ1pQTmcyd1hwRk56WEU4OUwtb0pwMU9iUlZvOVFiMXZUb0dlQk5TQkxBcmNhYXY3T2ZrWm5YTm11V3dTcVRVajdPdEY4elVEX1E4Zm5feGFlbjVic0w3eDdfUTJB0gFyQVVfeXFMTXJncTllV0VfOW9lRXB3UzkxdlhLRTJMel9uS3lpS2t6ME1pUXJ6dVJMTmV0SlRBN09UX2lGLTNqR1BCVklVVFJoanlLUHQ0UmdYYkpKY2RkczQyN2ktV1J4dEw3ZEV3WVJfaGo1UHprZldB?oc=5",
+          "source": "Korea Biomedical Review",
+          "summary": "JW Pharmaceutical launches diabetes combination drug Empagard in Korea Korea Biomedical Review",
+          "published": "2026-12-21T02:25:32+00:00"
+        },
+        {
+          "title": "Ce que mangent les utilisateurs de GLP-1 pourrait avoir plus d’importance pour le climat que la quantité qu’ils mangent",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTHZUMVFGbjM1LWRBZVROZG9pT3hSVkxCa0ItM3NxOHlvMTBYRDB3ZVF0VHpFRWlCcHV3cTcyZE9tdzZXM2lFZlFFUTI0M3ZTdDYzc1JCSjlsbUhCMWROV09XOGNRQWp0cnprTjlrcExjZWhHSDliQzEyRTlmdXV1MGFKSDBKQU5jcFJuQTVpRlMzcWpYckRxT3FRblp5STVrZ3BDdEJXcUJhdTRtUmc5WDMxMUx2YUNTY2w5REd5NlNwS2tJRGlNZU5rTllKWWllMmkzb2htMA?oc=5",
+          "source": "ma-clinique.fr",
+          "summary": "Ce que mangent les utilisateurs de GLP-1 pourrait avoir plus d’importance pour le climat que la quantité qu’ils mangent ma-clinique.fr",
+          "published": "2026-12-21T02:20:20+00:00"
+        },
+        {
+          "title": "Metformin Downgraded In New US Guidelines For Type 2 Diabetes",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWJHVWRLX1dNbzRucGRZZGxkLXFydnVCbl9zRUw2RjBNdjIxMDg3TV9ZYUNnTmwyT0oyQWY0WTQ4ZjdIWW5QQkIxVkl1UHhJb3V5dm9rUEZCWTVYSjY4QTlwVzNSSGR6VFVRMmRKSURsMFg5bERyUGFhZlFoMURJN3Bhd2M0cnRUcHhlMTdWQXk2QTVoWDNjcFFudEhxcVQ5bWppZkpn?oc=5",
+          "source": "CodeBlue",
+          "summary": "Metformin Downgraded In New US Guidelines For Type 2 Diabetes CodeBlue",
+          "published": "2026-12-21T02:03:46+00:00"
+        },
+        {
+          "title": "JW Pharmaceutical launches combination drug Empagard for type 2 diabetes",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVJMdnVCc0lkWjd3RkVmMEc1a3JYUEcwX3ZFaXRQQ1JRdGtqR2pnSWtaZmlJNzV6Nm53MEF1RDcwUm1qekxQakZNY3BjUzlWUHl6UW5DY1ozald0aTZBWDlQcTJnQklNY3B2VGdYZ2xRYzJPZDRFc042dHNWMWdsQdIBlAFBVV95cUxOSnFDVk1pSDNkcVRtOFJDalRPc0VJZDlXY3FsUVBNdmNyWnVIVEZzZnhXbU1UZGt5LXNPYWp6b1RrekluQmo5MVNFWmtVOU53Wi10LVA5eEFuZXZiSGJuZFVlNWhiMHVodVFfd0VjVWpmLTZURFBJYlpBVERVLVk1c2hhQWFKRXJJdW8ySzZPX2lOWElI?oc=5",
+          "source": "Chosunbiz",
+          "summary": "JW Pharmaceutical launches combination drug Empagard for type 2 diabetes Chosunbiz",
+          "published": "2026-12-21T00:48:00+00:00"
+        },
+        {
+          "title": "Vascular Aging Raises Diabetes Risk: How Exercise, Natto and Mackerel Support Metabolic Health",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONFBSVmpOY2thVEktRVhFM3JOaENUeDJFNk9KZzZCR3ZTbDVlY2IwdUNjbTNfSVVxN1BFeldMSUVjdHhfczZyOXpmeGFDTWgwMTdmMkVMaWRXdElSQ3pmMzM0LV9BY05ibUptbzNtclVMOFJxOGVCMUltNVN2dVhOQ1BtaWRXRC1XRkE?oc=5",
+          "source": "헬스조선",
+          "summary": "Vascular Aging Raises Diabetes Risk: How Exercise, Natto and Mackerel Support Metabolic Health 헬스조선",
+          "published": "2026-12-21T00:00:00+00:00"
+        },
+        {
+          "title": "How 5 low-cost lifestyle changes can help manage blood sugar spikes",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ3oxQ3BUWFJOakF2dXN5LTNXODI4TEl1WGFRdmF2QlNDeHVpMnJwUXp6WWtyMGgtaFJZV0Y2SktYM1pmRTVNcVJVdlZEZWItZ2x6RWY1YnlYSHB4UF9jRHRkckxJaFVFanhBMzI5Z1VfdzJSbEQyMDVfdXRZSGxnVUJUV3B1Q2ltTXhyeXd3cmVaVHZpUGZqX2RId0ZrQUp3TndBRHN6Z0Q5NE0?oc=5",
+          "source": "Yahoo Health",
+          "summary": "How 5 low-cost lifestyle changes can help manage blood sugar spikes Yahoo Health",
+          "published": "2026-12-20T23:30:00+00:00"
+        },
+        {
+          "title": "DIABÈTE : L’insuline hebdomadaire bientôt disponible en Algérie",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFpVT2pfX0UtNnp5MFNwaTA1Y2RzN2dERjQtUl9GME92UDBhdEs0ckhpUFByQlB2QU04U0FVUkx0NWxJYVRWSDZhQ2RlT0FTZFpnNGtDaGNiOURjRVN2R195YXJKY0xDemxtV2VyakhkVS1UUmdQR3RJcHJnY1RpdV9xdjhkZ0ZlRFFPM1JfelduMmpCMlY0bQ?oc=5",
+          "source": "lecourrier-dalgerie.com",
+          "summary": "DIABÈTE : L’insuline hebdomadaire bientôt disponible en Algérie lecourrier-dalgerie.com",
+          "published": "2026-12-20T23:24:00+00:00"
+        },
+        {
           "title": "Twiist Adds Dexcom G7, iLet 3D Algorithm Cleared by FDA",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVGVWVVAzMnVwcWo3VmZCNzBkMzd5enlZYXRHTGpzVFgyNmdUNEFUeVdXcGFqdjR6d3lVcWprcmlPSG9KQ3hSRjNITURHQXlzOFI3eERMSTdrNmItTUo1aEZsa2d2Z0FKUDFsb3JQZG81QjJ5cVBtSlRua0RUZ0VsNXFocjJRLWtyNVpr?oc=5",
           "source": "HCPLive",
@@ -360,6 +437,13 @@
           "published": "2026-12-20T16:05:38+00:00"
         },
         {
+          "title": "Andorra’s Diabetes Association warns that Ozempic is being prescribed to people without diabetes",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3hocGhCNXpORG9FYXNDaVliRWFvVVJKVVg2M0trY0hBYWkzemxhVW9xTXN3RXVSd0tiMklnZHdDSU5KTEp5dHAyaW02dFZwelBoZVNxSjRIVWlmVjEzQjQxNXdRazg5Y0tYeUY0TUloTkNoMHc5cVFqLU8yYjhacFBJRTJleWNfSTBhdGxaUEpPeWc?oc=5",
+          "source": "La Veu Lliure",
+          "summary": "Andorra’s Diabetes Association warns that Ozempic is being prescribed to people without diabetes La Veu Lliure",
+          "published": "2026-12-20T13:03:49+00:00"
+        },
+        {
           "title": "Diabète de type 1 : une vie à réinventer dès l’enfance",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIVVJKV0FIZ3FHTTVOVFNMRGpLa3RvVl9mUjZGTGZpRzVzTnJnZXlkLUdNRTJiNEJLMmpvTlM3a1B2a0dGVXJYWE4wYjVXcDkyYkR0OS0zSEx2QmVNOUpJM3UtZXhPQnVfME5rOUJlMUg0SXl1MldOVDRHZjA?oc=5",
           "source": "Defimedia",
@@ -381,25 +465,11 @@
           "published": "2026-12-20T10:52:00+00:00"
         },
         {
-          "title": "Diabète en Algérie:4,8 millions de malades, un tiers non diagnostiqués",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTHJJbVk5YndUQzNicWt3bDdzS3lORWJDTjJXNjBfaW1HREQ1elFHcDdad1Z3Qnp2OERlWUdpSDE5Y3dRTFowWFk2U2JLRXBQSWVHc3BwUi1LcDZoR1JBUnp4Z1ZSanliTlBBaWljbHJ2RVU2NXl1MGxuR1pnaVRyOWRneGVCbDZrajBNSVFMM29nX3c1UlZqcg?oc=5",
-          "source": "L'Echo d'Algérie",
-          "summary": "Diabète en Algérie:4,8 millions de malades, un tiers non diagnostiqués L'Echo d'Algérie",
-          "published": "2026-12-20T10:20:16+00:00"
-        },
-        {
           "title": "Le Foundayo, comprimé traitant à la fois le diabète de type 2 et l’obésité, débarque en France : ce que vous devez savoir",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbk54R1puYm5pSzJxYWNHclVzbm1fTVZTam5SNUtfZTREWURMN1ZyVWZwcUZjdzJCYVRxc3dOOVpmOHlpUEE4aGNUUnd5WGZGVUhzV1F5ci1TU2ZLUDVlaDM3YmNZeV9ITXBfU0JIaUFVSXlVYVE3aVhaTzhpNUNRR0t1MXYzZGtoTzRYWXdpTExESkpSVUxSd3FuV0dCTDc0dllJOHdUazVGNmt3NTVkYV9XZ0FCVWtIQ0tHNXotN3h4QlZlZmJpelotLVJSM1pYdmFIc0V2bEg4eVdUeFlxWkkyVEF1bVpzUFhpaGl3?oc=5",
           "source": "Cosmopolitan.fr",
           "summary": "Le Foundayo, comprimé traitant à la fois le diabète de type 2 et l’obésité, débarque en France : ce que vous devez savoir Cosmopolitan.fr",
           "published": "2026-12-20T09:17:03+00:00"
-        },
-        {
-          "title": "Noix qui aident à réduire le cholestérol, adaptées aux personnes atteintes de diabète et d'obésité",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS1g0UFVWQWd2NmFjclQ5NUVKemw2UHNoMm1XcnBpMzFSUkVzTkt0TGNhVmc2cnVCMzVkN2FQZEs1U09vaEdXSk5vM0o0N2dNdGxqVTB4U3RnaEVSOHd4OHNXWHduQmZPV203ZDczanJKRWdDeFZfdWNHWjNXQ2pfTGFrMDc5eURaQjVQODY5UVItVVd0bFBxTmtNVGdRZ1VHYk92YS1sa1JvMWY3QjBBX19DSWREaDJ0YVE4b2NuTFQ?oc=5",
-          "source": "Laodong.vn",
-          "summary": "Noix qui aident à réduire le cholestérol, adaptées aux personnes atteintes de diabète et d'obésité Laodong.vn",
-          "published": "2026-12-20T07:12:00+00:00"
         },
         {
           "title": "Eating tree nuts like hazelnuts every day linked to lower diabetes risk",
@@ -423,20 +493,6 @@
           "published": "2026-12-20T02:45:57+00:00"
         },
         {
-          "title": "Plus de 1,5 million d’Algériens vivent avec le diabète sans le savoir",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMFdxQUpKcnd0NWJlRl96Wm5OU09kRGxLLXp2aFd4UU9JY0hSLVBLaDVubGdqVGNFRVdxMkRzRWN2ejZlaUtUaVpyQjN1RDVKcEowRHNtUlJrbWNFZklPUzVtVF80dDg2dEVZR2lnaHNMajktVGh4SmZlbzdibjFob3BsdzdxUUZXblFQTnJsTHZXX3p0RWlz?oc=5",
-          "source": "La patrie news",
-          "summary": "Plus de 1,5 million d’Algériens vivent avec le diabète sans le savoir La patrie news",
-          "published": "2026-12-19T21:01:11+00:00"
-        },
-        {
-          "title": "Cardiovascular Health Behaviours Linked to Improved Diabetes Survival",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPemxxN3dQYmZYdHllUXdMcnNNSTV1bGt3a0hDZUxRWndsQmNJSzNQb1VlbGZHSFVnOEJIUmgtdU52S21JTkd3STJpZGxscnlJdmU1TkY4SzVGTURpSTBTekItSjF6eUFjZ241TnZibnpXdF9yYTRFb3RFV2piT2ItVHBXcWt4aDZ4Q2gzUDM4dVlWN2lvSFU5ZWJIRnVQYUxkVjd5ZTFkSDVFazFqemJLR1NlTQ?oc=5",
-          "source": "EMJ",
-          "summary": "Cardiovascular Health Behaviours Linked to Improved Diabetes Survival EMJ",
-          "published": "2026-12-19T19:47:36+00:00"
-        },
-        {
           "title": "Radical new therapy for Type 1 diabetes gets its first human test",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWhqS2ZMODBBX2hHR3hXZzZTRmJ5RlB0RVhFSTZuaWRiblo4NnlXRE1naVdZWlRRNk9VUmt3NFl1d3hhQi1ycWh2VlkwbUxOR2dVSzJwRW1FNWc3VzlLN3EzUGdxUzFWOGx2UG1FR0NuRzBUSGpTUU04dElhdURUMC1rOE1IZTBuYjRjNkZEc1pGRFZCUEJGOE16U2pOV0YzZFFHS0NWQ2s4cWhLRklZ?oc=5",
           "source": "The Washington Post",
@@ -458,18 +514,18 @@
           "published": "2026-12-19T15:00:00+00:00"
         },
         {
+          "title": "Doctor lists 5 vital organs that can be damaged by uncontrolled diabetes: From heart to peripheral nerves | Health",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQckNWUjQtV0l3d01mOXg1dTUzVnMtT1QyM0ItVDc1bV9vRG9hVTRYX1lycFpsLTNtY3BlNE10TWtQaTVKMFF6dDlYSWNkdWdXVnRjWURnczNOVnNHczR2Zlp1dXZmcUdyZl9PcGdaQnJ0NU1MeDBBcnlNMHpyT0RHSlJJNWg5eTQwanZ4SjBSTHhZZTY4dnZkNjR6UkwwcVlRMVdPcWNZLTFOVFVNMVk5ODc3eVMyRmR6Ym44cjJhX1d5Z2xjNWg3VTVLQzkzVDZObFV5V19uYlpDY3hpMTVtUDNSUG5JREE5N1ZpMGhZbWE4Yi1hN09wSzNQU0x6U0VVaXNr0gGIAkFVX3lxTE9SUnlxUW9ZaUtpRHhVVlc4N1o0czAtNWIzdXRoUlVPY1pHWXNwdzVJSlFSTFNBdDdjUkRvOE1mb2FTOTl6ZFhMQzB5Ulh0a1U5dlMtVUEyNDRESWlYZ051cVZHNEJDV0o0c1E4VnBIOGsycWstaExHOHZGWFJHbDFCU1FSZjJKOGpMX3BMNmU3NkpiT2JKR0o5NkVLT2RVOV9jQW9LNWptb09ncHVfMG1fbHZlaHVXdS1jeFJPZXdpcjV6cVdOeDZuUTJMVHI2VmdCNDNyNk1tSkZDYWxodDdCd1FUdjNSTDF6Q244Yko4aDZ1c1Z5MjAyNE8xTlp3LUxKTUx3bHAxdA?oc=5",
+          "source": "Hindustan Times",
+          "summary": "Doctor lists 5 vital organs that can be damaged by uncontrolled diabetes: From heart to peripheral nerves | Health Hindustan Times",
+          "published": "2026-12-19T13:41:37+00:00"
+        },
+        {
           "title": "Ask the doctors: Research ongoing for Type 1 Diabetes treatments",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY0Ntc0k4V1J5ZWJSZUJEcUVjd2ZHQTNFUlpqU0pLOVV1QkxrS3M0R1dLc0JyM0tMRXpKWEJlV3VsNF91SmhzUHRSTGlMbWotRnViQ2p4cWRQR1lzaDJrWk1GSnlSRTd2Ymtlc1BkWkc4Sk9pdWI3a3pJZ0VBV3dyelZSMjF4b1dBN0RJOENNdjZIa1EtSC1UZkRQNC1YUQ?oc=5",
           "source": "The Spokesman-Review",
           "summary": "Ask the doctors: Research ongoing for Type 1 Diabetes treatments The Spokesman-Review",
           "published": "2026-12-19T13:00:00+00:00"
-        },
-        {
-          "title": "Peripheral Nerve Function May Signal Mortality Risk in Older Adults",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMWwtT2pPeDFZV3ZkWkN4V2N1eTc4NFNza1VnV3g2dzhvbjh5UGw5d2x3MklzdFN2UFV4YVlpOXNfY0dOUk9qUlZGN1cyTHhvbmZuMTFjN19oMWFPRjdVN3pnaEkyalA3Mkk1VW1JTkRnbTJ6cDVQR3dTaHZjMjR1eUxZX2pSUEJKVmJhQXFudnhFRFBLaUNGTlFWWEpNZTNWYjJ5RFFBSjhkNXZXa0N3?oc=5",
-          "source": "EMJ",
-          "summary": "Peripheral Nerve Function May Signal Mortality Risk in Older Adults EMJ",
-          "published": "2026-12-19T12:07:39+00:00"
         },
         {
           "title": "\"C’était un grand défi”: à 21 ans, il traverse 27 pays en courant pour sensibiliser au diabète",
@@ -486,13 +542,6 @@
           "published": "2026-12-19T06:17:00+00:00"
         },
         {
-          "title": "Diabetes guidelines for 2027: Look at fatty liver, heart and kidney health too",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWTExX3gyYkd5RWNlMG53bnI1M3VSeC14WkhXb0NuREZsUWtDTE9DUjVHang4V2VRbFUyU2JDWGNaNW1ReUxYTFlIeDduMWExVkNWZmtkWmVkZ2RTNWRfSUg5Mm5hemhRM3VhV1A3bEkwenA0S0hKN3JfM25KUmhlMlFUa0c2MUczRHRWOTNxQ0NEcUlfeWZ2TW5fUzBVb25HcmYtaGt6U1N5cHpxVUxkdWJhWU9GOFRxbVduMTJKNHhIdmZpTjVwOW5GaEZ3NkZfNHVV0gHaAUFVX3lxTFBUZ1d1QS00Q0NGdW9Uc3Nxd3FlUmoyWmRwYk1uR1hqQ3ltN0NpT2pfd3R4SW9zX0ZhcktRMG1DUmZJWWNmeENWcXgzVG9sNWt3MDV5MkRLMU9uX2FCTzJjd1E3N0trZmJkdlBZTllzc0NSZFlVUDNic1oybFRiUDBpLWM5NUgwalhicThrYXJsdXBHS3ZBQTRaOVhVenAxekRjUDB5R2pxaXR2R2ZuUHZhem9wMG01cDFHVGIyRThVRGlFYmpNOXZMYkVUd05jTnZqQW5lajIxd013?oc=5",
-          "source": "The Indian Express",
-          "summary": "Diabetes guidelines for 2027: Look at fatty liver, heart and kidney health too The Indian Express",
-          "published": "2026-12-19T03:53:33+00:00"
-        },
-        {
           "title": "Family honors Haley Brinkmeyer by helping children with diabetes",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHBEb0M0dU1wWENQUVZVWFBEQTBfZWlyYzRQeHZLZVQ2cmlySDA5dVVsRU5ZcDZSb2s4bkFyNENsNzZRZWpDWGxDREdFVnp3eEhBNFkyTWZXZjFJWjhQQXp4NFc3V2ZkdElDLVNGenlpdXR6ODBNUFo4dnZSdThkSFc2a0dieVROMzg2UzVpeFlXdTdZbUg4OHZrQ0I2cEQw?oc=5",
           "source": "14 News",
@@ -505,13 +554,6 @@
           "source": "Harvard T.H. Chan School of Public Health",
           "summary": "Tree nuts linked to lower diabetes risk Harvard T.H. Chan School of Public Health",
           "published": "2026-12-18T18:42:55+00:00"
-        },
-        {
-          "title": "The Chase's Mark Labbett diabetes diagnosis and Christmas panto heartbreak",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWWtUWWZJUzhqeXdCajFQRjZ5ek10RGhCWUpka0w4V0YzbGpwbEY0YU9nWnUyQk51X2U0ei0yem5XNE9oNHJUYXlKX252bHBtQV9va1hhZFNjQW55dFVXLWRkWjBYZ1NtOVdLcVFIM1JmSlFzeGJpWGdSeDFBZ095TFpRY3lGaUdEUmJGSWJya9IBlAFBVV95cUxQRnB2OWpoSlo3YjNJRmtKZjJMTGItSDlOdXQ0ck56RDJ0NEdtMEdTT000TVdaUlgwa0ZPTXBDQ25MdFMycVJYbUFCc2VLNGY5d0RVX0VyUjZxdExyXy1XWFlFU1ltbEJzZ0ZOZXB3QzNRX2VHdGVKbVlQOEdzRi1UaHFraU9SNjdMYUxtZndqbnViYlV1?oc=5",
-          "source": "Yorkshire Live",
-          "summary": "The Chase's Mark Labbett diabetes diagnosis and Christmas panto heartbreak Yorkshire Live",
-          "published": "2026-12-18T17:47:00+00:00"
         },
         {
           "title": "Linagliptin Shows Similar Rates of Recurrent Cardiovascular Events",
@@ -535,6 +577,13 @@
           "published": "2026-12-18T15:10:00+00:00"
         },
         {
+          "title": "Traitement contre l’obésité, diabète : l’ANSM renforce les précautions pour les femmes en âge de procréer",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRXZfUnhJSEZoV21jRDZiOUtfQ0wxOXJTX0ZlS0lqdHN1VFdCMzJhV01RbUZaVk5ObnVqZFpVZzhkQXdKNUdiVHlPOFhpMUdQZW1mZGhfVlU4YXM3d1ZwS0JrSjR4cXhPYWRRVVJGdEo0S3prZkl5SFRjTFJNZW1EdG0zRjRObnlHWkYzUnpqUFpua3FSR1JpTHVic3FKSjQyQncweFFydDdETHppS2xGaU9lRUVHNGYzMlJELXdxRjYwNG9zWUpNXw?oc=5",
+          "source": "Sciences et Avenir",
+          "summary": "Traitement contre l’obésité, diabète : l’ANSM renforce les précautions pour les femmes en âge de procréer Sciences et Avenir",
+          "published": "2026-12-18T15:09:36+00:00"
+        },
+        {
           "title": "Two Common Types of Diabetes Drugs Linked to Lower Risk of Parkinson’s Disease",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdElOenkwVFVXckYyWk1xS2laZ0Z6YkJvYjdadE1POFFfaXJOd3IzUXdUb3JONEt2UVVwa0JONU5HdE93UzQ2OTZqejNIRk93bzF1dTFCRmhObkRuLWZpUmV0NGtTeUpMNjlsejMwMWFrazcxYWZxRFdQdV9lY3hIR05qRkJoZGdwd0xLR3NvQ3NIVjZOV0dkdHNVZVNVeVplcGwzZElB?oc=5",
           "source": "SciTechDaily",
@@ -549,60 +598,11 @@
           "published": "2026-12-18T13:50:23+00:00"
         },
         {
-          "title": "Obésité et diabète : le nouveau traitement oral Foundayo, du laboratoire Lilly, sera disponible en France dès lundi mais ne sera pas remboursé",
-          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQenA4a1FHS0NZNDJwYU1mMzZhNU1JaXNPb1NBMWVFajBmakhSc3JsWXNLa0VkYWw5RHBnZ3RfSFdZSnNwb05rQ1BoMG1fY2hzUEx4V0RnUnF2XzZMcnN1RmdocGtxRFRzYVFqYTdodk1XZGdGRExzRWVIcVdwa0VGQXJBeXpTTWxkNlY0dGtqTnpxaUdyUWVFdTZZczRGeDNCR0RsVFM1aVlBSTVtY2pXcEFrbzloSkZ4d0FIWDJ3cHpzUGF3NG5aQ29FWk9hNG5mOUFfY0V3SjBnU0RiTVlsVXFTS1hVbWVqRUN6WElmaW40VUlfelRCcFd6NFZ2emdRU2hld09Gemd6RHM4Uzd5NUFKR1BPbk5teFA2Q3JR?oc=5",
-          "source": "Sud Ouest",
-          "summary": "Obésité et diabète : le nouveau traitement oral Foundayo, du laboratoire Lilly, sera disponible en France dès lundi mais ne sera pas remboursé Sud Ouest",
-          "published": "2026-12-18T12:59:29+00:00"
-        },
-        {
-          "title": "Le comprimé Foundayo de Lilly contre l’obésité et le diabète sera en vente dès lundi dans les pharmacies en France",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPazFKdFhyZmpjT1RrMk1QUGxwT2FZQVgyRXZoamtrdEpfM0FzYkNyS25Fenhab3Y4TS0wT3JoTk4xdFJuZGt6WENFeEluRmpDU1BGRm84aXgxS2dOc2d0Tk9naGNaTU9ZbHVjRE83U05CeXJYMGlXVnFjdklnUUxsM1hNQ21rSGd1VmRoQWN1UTFwTzFBZjBpdDhhWnRqQlluQzdnZlYtbjZoOE1PRTB4b01Ic0dOUVkzTnJHZWFHVXZsOThRSXV1WkcwNVRBdVNzblVCV1Z3?oc=5",
-          "source": "La Voix du Nord",
-          "summary": "Le comprimé Foundayo de Lilly contre l’obésité et le diabète sera en vente dès lundi dans les pharmacies en France La Voix du Nord",
-          "published": "2026-12-18T12:29:54+00:00"
-        },
-        {
           "title": "Obésité/diabète : le comprimé Foundayo de Lilly disponible en France dès lundi",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mc3FVdUxxLWw1a01BVXNKUm50dlVOdVdvWFNOZzEybHRHVURJN2dJQ3AxRDRSWEhpMEcyU2wwZXEySUlJVTMxMm1DUDFmQWlGSnVzWUxhUlp1ZDNOYTBHSmxB?oc=5",
-          "source": "TradingView",
-          "summary": "Obésité/diabète : le comprimé Foundayo de Lilly disponible en France dès lundi TradingView",
-          "published": "2026-12-18T12:07:09+00:00"
-        },
-        {
-          "title": "Le Foundayo en pharmacie dès lundi, mais pas remboursé",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVVFQmNSVlp0NGpyYi1TZlp5QlJpYzN6TWh4TE93ZDNiQ1hOblhuaUtQeUp4VXpDMGNFUWtwZ1B2WkN4MkxzbjlGQkFlOVVWa2pZYVdZWjZPUExLTjZJMzVieEVGcFYzVTVrY1lHeDVsNWtpVWJZVTl0R2RSUUJNbzUxWG03NnNaSVcwQVEtZzROS3BQVmRUYmxTUW12d1lYckRNQjRVbzFHMDlVT3VNeEhrRUw0UXNJNHc?oc=5",
-          "source": "20 Minutes",
-          "summary": "Le Foundayo en pharmacie dès lundi, mais pas remboursé 20 Minutes",
-          "published": "2026-12-18T11:59:00+00:00"
-        },
-        {
-          "title": "Obésité/diabète: le comprimé Foundayo de Lilly disponible en France dès lundi",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56bjI5azRJMnpGWThKY3ZJeUlfbHJPOUM1dXZSVXljdkJfZ2lYWkdBTUF6d2lNdG0tRXZHWFJVSHhoRXpvckVZZ281Mlo0NjhrTG9kLVA3WTFhZk5tRlNZbWZ3?oc=5",
-          "source": "TradingView",
-          "summary": "Obésité/diabète: le comprimé Foundayo de Lilly disponible en France dès lundi TradingView",
-          "published": "2026-12-18T11:34:09+00:00"
-        },
-        {
-          "title": "12 Million People Could Be Living With Type 1 Diabetes By 2049",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmlZZXNUNDU1bThCNGxKWjFHQnp5aUJTU3kwbnAyR3ZSbkNCWUpWaGQzdHVwLWZCZFJwVGZDSjVCc1hsY1I4dHVvLVF2RHRBQnN0WHp3VXM2cy1ZN2FlOXBadFFwaVVIeEs5UVNESDk2UUV3Q3dGUkhSekxhdUFNRHB6U2wtZzVHVEdmTzNQM1g5UE16Qm0tNlNXajRDMFlUWFptUDlGSmdhRHR6REVXQXI5TDBoSUNyWEtEcGh2Nmo2eHc?oc=5",
-          "source": "Yahoo Health",
-          "summary": "12 Million People Could Be Living With Type 1 Diabetes By 2049 Yahoo Health",
-          "published": "2026-12-18T10:01:00+00:00"
-        },
-        {
-          "title": "Kriya doses first patient in type 1 diabetes gene therapy study",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc0VucHRTekdSX0VHNER5dm5Uc0NBNEY1cFhKVDhOVDBvcXBCVmlfN1BOa3h2YzBfSVdFejJCOEM5TUNHMmJrWHk2T1lZVG5YNnlJeFpObnlTNWJNejB1QzVlOEZVQ0NCbHhCOEI5T2xNcmJMRUxzQk1GYlI0a24yWklDZlNSSkR5ZWl3?oc=5",
-          "source": "Clinical Trials Arena",
-          "summary": "Kriya doses first patient in type 1 diabetes gene therapy study Clinical Trials Arena",
-          "published": "2026-12-18T09:49:46+00:00"
-        },
-        {
-          "title": "Prediabetes Reversal May Lower Pancreatic Cancer Risk",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzdYV1V4bkZlU0Q1NGdGS2JfaGx5dHA5UnJWWkdPYUZkcEZ0Rm1qTWxLRll0aVRwYVZ3LS1yM2Y4UEZzS1pHWEpxZ25jSkNrT1hnNHMzcUFDU3FpUXdZb0pld2xuQmY2dXlVSF94TXFtV0RFUmhTNHZkajJTVWdxOTgxaUs3V1ZMbWVBT0hCbWloMFZ0Q1cwTXRPLWkxWVQyVElDUzZ3?oc=5",
-          "source": "Medscape",
-          "summary": "Prediabetes Reversal May Lower Pancreatic Cancer Risk Medscape",
-          "published": "2026-12-18T09:48:01+00:00"
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaTBYRXF3dVgtbE1ESnA2M1ZsVVBhWnczX1Zkam5MLUdNSkJEY2ZkWU5oWEdMNXEwWnhXbE9nRGw4TWpUME92NVFsbG1yMHJyaUtDRkdhVWIzRzJndmpaRHBNZ2JnOW14c1BBcll5V090V0hRR0R2WVVfd05qdXBOVzdOV0t3U1pSUzB2aXY2S2ctdjRuUXg0cXpJZUNFMmxfbU5pN1Q5ZDJIX2ZiaWNKZWIyNXgwcHZWSkY0?oc=5",
+          "source": "Le Figaro",
+          "summary": "Obésité/diabète : le comprimé Foundayo de Lilly disponible en France dès lundi Le Figaro",
+          "published": "2026-12-18T13:29:09+00:00"
         }
       ]
     }
