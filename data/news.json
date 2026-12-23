@@ -1,9 +1,65 @@
 {
-  "generated_at": "2026-12-22T20:40:57.550391+00:00",
+  "generated_at": "2026-12-23T01:02:57.904881+00:00",
   "sebastien": {
     "monde": {
       "label": "Monde",
       "items": [
+        {
+          "title": "Un adolescent tué et des dizaines de Palestiniens arrêtés lors de raids israéliens en Cisjordanie occupée",
+          "link": "https://www.lemonde.fr/international/article/2026/12/23/un-adolescent-tue-et-des-dizaines-de-palestiniens-arretes-lors-de-raids-israeliens-en-cisjordanie-occupee_6824668_3210.html",
+          "source": "Le Monde",
+          "summary": "Les soldats israéliens ont notamment pénétré dans le camp de réfugiés de Balata, près de Naplouse, dans le nord du territoire palestinien, avant de procéder à l’arrestation de « dizaines d’habitants », selon un…",
+          "published": "2026-12-23T00:39:08+00:00"
+        },
+        {
+          "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
+          "link": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html",
+          "source": "Le Monde",
+          "summary": "Quatorze personnes ont aussi été blessées dans la capitale ukrainienne, a rapporté, en soirée, le maire Vitali Klitschko. Et selon le Service d’Etat pour les situations d’urgence ukrainien, Zaporijia a subi des frappes…",
+          "published": "2026-12-23T00:07:19+00:00"
+        },
+        {
+          "title": "Les Etats-Unis ont découvert des puces Nvidia dans des drones iraniens visant leurs forces au Moyen-Orient, selon le « New York Times »",
+          "link": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-ont-decouvert-des-puces-nvidia-dans-des-drones-iraniens-visant-leurs-forces-au-moyen-orient-selon-le-new-york-times_6824635_3210.html",
+          "source": "Le Monde",
+          "summary": "Les autorités américaines ont pu déterminer que ces produits, sous embargo, avaient été acheminés en Iran via l’Asie du Sud-Est et la Chine grâce à des intermédiaires.",
+          "published": "2026-12-22T23:56:31+00:00"
+        },
+        {
+          "title": "Ukraine en direct : tirs de missiles balistiques russes sur Kiev, frappes meurtrières sur Zaporijjia",
+          "link": "https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia",
+          "source": "© Danylo Antoniuk, AP",
+          "summary": "Des missiles balistiques russes ont été tirés sur Kiev mardi soir, peu avant le premier de trois cessez-le-feu prévus pour les fêtes, tandis que des frappes sur Zaporijjia, dans le sud de l'Ukraine, ont fait six morts,…",
+          "published": "2026-12-22T23:16:15+00:00"
+        },
+        {
+          "title": "Explosion en Serbie : le bilan passe à 20 morts, la Russie dément toute implication",
+          "link": "https://www.france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication",
+          "source": "© Aleksa Stankovic, AFP",
+          "summary": "La déflagration survenue le 12 décembre dans une usine d'explosifs de Baric, en Serbie, a fait 20 morts et environ 1 800 blessés, selon un nouveau bilan du ministère de l'Intérieur mardi. Alors que selon le New York…",
+          "published": "2026-12-22T22:27:51+00:00"
+        },
+        {
+          "title": "Donald Trump nomme un nouveau directeur de la communication de la Maison Blanche",
+          "link": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html",
+          "source": "Le Monde",
+          "summary": "Jarrod Agen, spécialiste des questions énergétiques, devra imposer sa marque à la communication présidentielle alors que la Maison Blanche renouvelle aussi son porte-parolat début janvier.",
+          "published": "2026-12-22T21:51:59+00:00"
+        },
+        {
+          "title": "Au Pérou, au moins 23 morts dans une nouvelle coulée de boue provoquée par des pluies liées à El Niño",
+          "link": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html",
+          "source": "Le Monde",
+          "summary": "La catastrophe s’est déroulée lundi soir à San Gaban, dans le département de Puno, à 1 400 kilomètres au sud-est de Lima, à la suite de pluies torrentielles que les autorités attribuent au phénomène climatique El Niño.",
+          "published": "2026-12-22T21:05:35+00:00"
+        },
+        {
+          "title": "SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables",
+          "link": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html",
+          "source": "Le Monde",
+          "summary": "Cette double récupération pourrait permettre à l’entreprise d’Elon Musk de réduire les coûts de ses lancements et d’en augmenter la fréquence, à condition que les deux étages puissent être remis en état et réutilisés…",
+          "published": "2026-12-22T20:55:29+00:00"
+        },
         {
           "title": "\"Tout-numérique\" : à quel point sommes-nous vulnérables face aux cyberattaques ?",
           "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
@@ -17,62 +73,6 @@
           "source": "France 24",
           "summary": "",
           "published": "2026-12-22T20:11:20+00:00"
-        },
-        {
-          "title": "Flavio Bolsonaro visé par une opération de police contre le blanchiment, au Brésil",
-          "link": "https://www.lemonde.fr/international/article/2026/12/22/flavio-bolsonaro-vise-par-une-operation-de-police-contre-le-blanchiment-au-bresil_6824565_3210.html",
-          "source": "Le Monde",
-          "summary": "Après sa défaite face à Lula, le 25 octobre, lors de l’élection présidentielle, Flavio Bolsonaro avait fui aux Etats-Unis, où il se trouve toujours.",
-          "published": "2026-12-22T20:10:07+00:00"
-        },
-        {
-          "title": "En Slovénie, l’adoption d’une loi visant les financements étrangers des ONG ravive les craintes d’une dérive autoritaire",
-          "link": "https://www.lemonde.fr/international/article/2026/12/22/en-slovenie-l-adoption-d-une-loi-visant-les-financements-etrangers-des-ong-ravive-les-craintes-d-une-derive-autoritaire_6824563_3210.html",
-          "source": "Le Monde",
-          "summary": "Le texte vise à interdire la participation des organisations de la société civile aux campagnes des élections ou des référendums en cas de financements extérieurs à la Slovénie. L’« autoritarisme » du premier ministre…",
-          "published": "2026-12-22T19:58:29+00:00"
-        },
-        {
-          "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky estime que la Chine pourrait « arrêter cette guerre »",
-          "link": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html",
-          "source": "Le Monde",
-          "summary": "« A ce jour, la Chine se tient à l’écart du processus de négociation. Dans tous les cas, c’est mieux que de se ranger du côté de la Russie », a déclaré Volodymyr Zelensky lors de la réunion annuelle des ambassadeurs…",
-          "published": "2026-12-22T19:55:38+00:00"
-        },
-        {
-          "title": "Pourquoi le scandale Nvidia fait-il trembler les États-Unis dans la course à l'IA ?",
-          "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-pourquoi-scandale-nvidia-trump-huang-fait-trembler-%C3%A9tats-unis-course-ia",
-          "source": "© France 24",
-          "summary": "En novembre, la révélation de la relation extraconjugale entre Jensen Huang, PDG de Nvidia, et Alice Huang prend une tournure géopolitique. La cheffe d'entreprise est, en effet, soupçonnée de travailler pour les…",
-          "published": "2026-12-22T19:17:13+00:00"
-        },
-        {
-          "title": "Donald Trump veut intégrer à la Maison Blanche un bâtiment hébergeant le siège de la Croix-Rouge américaine",
-          "link": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-veut-integrer-a-la-maison-blanche-un-batiment-hebergeant-le-siege-de-la-croix-rouge-americaine_6824559_3210.html",
-          "source": "Le Monde",
-          "summary": "Cette vente, annoncée par le « Washington Post » lundi et dénoncée par la Croix-Rouge et des parlementaires démocrates, donnerait au milliardaire une implantation durable au cœur de la capitale, à quelques centaines de…",
-          "published": "2026-12-22T18:59:59+00:00"
-        },
-        {
-          "title": "Affaire Joanne Young : « Il nous faut un changement de culture », affirme Andy Burnham après la condamnation de son ex-mari et d’autres hommes pour viols et/ou agressions sexuelles",
-          "link": "https://www.lemonde.fr/international/video/2026/12/22/affaire-joanne-young-il-nous-faut-un-changement-de-culture-affirme-andy-burnham-apres-la-condamnation-de-son-ex-mari-et-d-autres-hommes-pour-viols-et-ou-agressions-sexuelles_6824558_3210.html",
-          "source": "Le Monde",
-          "summary": "Comme Gisèle Pelicot, cette mère de trois enfants âgée de 49 ans a renoncé à son anonymat pour témoigner en justice. Cette affaire de viols par soumission chimique est la première au Royaume-Uni à connaître un…",
-          "published": "2026-12-22T18:45:19+00:00"
-        },
-        {
-          "title": "Kenya : Nairobi accueille son tout premier marché de Noël",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-kenya-nairobi-accueille-son-tout-premier-march%C3%A9-de-no%C3%ABl",
-          "source": "France 24",
-          "summary": "🇰🇪 Nairobi accueille son premier marché de Noël. Chalets, illuminations et spectacles attirent les visiteurs à quelques jours des fêtes. Une occasion pour les entreprises kenyanes, mais le concept ne fait pas encore…",
-          "published": "2026-12-22T18:34:29+00:00"
-        },
-        {
-          "title": "Le retour contrarié de Meghan et Harry en Grande-Bretagne, chronique d’une famille royale divisée",
-          "link": "https://www.lemonde.fr/international/article/2026/12/22/le-retour-contrarie-de-meghan-et-harry-en-grande-bretagne-chronique-d-une-famille-royale-divisee_6824557_3210.html",
-          "source": "Le Monde",
-          "summary": "Six mois après la réinstallation du couple au Royaume-Uni, au retour de six ans passés aux Etats-Unis, la presse britannique relate leurs moindres faits et gestes, soulignant les rancœurs au sein d’une famille royale…",
-          "published": "2026-12-22T18:30:09+00:00"
         }
       ]
     },
@@ -84,74 +84,74 @@
       "label": "Quebec",
       "items": [
         {
-          "title": "SpaceX récupère le deuxième étage de sa mégafusée Starship",
-          "link": "https://www.lapresse.ca/affaires/entreprises/2026-12-22/spacex-recupere-le-deuxieme-etage-de-sa-megafusee-starship.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "title": "Un raëlien poursuivi pour agressions sexuelles",
+          "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-22/un-raelien-poursuivi-pour-agressions-sexuelles.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
           "source": "La Presse",
-          "summary": "L’entreprise spatiale américaine SpaceX a réussi mardi à rattraper le deuxième étage de sa mégafusée Starship sur son site de lancement au Texas, selon une retransmission vidéo en direct, réalisant une double…",
-          "published": "2026-12-22T19:54:45+00:00"
+          "summary": "La victime alléguée des agressions sexuelles dont est accusé un membre du mouvement raëlien a raconté l’état de grande vulnérabilité dont l’accusé aurait profité dès ses premiers pas dans la secte, en 1982, à l’âge de…",
+          "published": "2026-12-23T00:53:05+00:00"
         },
         {
-          "title": "Flávio Bolsonaro visé par une opération policière contre le blanchiment",
-          "link": "https://www.ledevoir.com/monde/ameriques/1034417/flavio-bolsonaro-vise-operation-policiere-contre-blanchiment",
+          "title": "Des conditions météorologiques d’un extrême à l’autre au Canada",
+          "link": "https://www.ledevoir.com/actualites/environnement/1034525/conditions-meteorologiques-extreme-autre-canada",
           "source": "Le Devoir",
-          "summary": "Le domicile et un bureau de l’ancien candidat à la présidence du pays ont été perquisitionnés.",
-          "published": "2026-12-22T19:45:44+00:00"
+          "summary": "Pannes à Terre-Neuve, neige dans les Prairies et douceur printanière à Toronto: la météo s’emballe.",
+          "published": "2026-12-23T00:32:08+00:00"
         },
         {
-          "title": "Quatre suggestions culturelles pour le temps des Fêtes",
-          "link": "https://www.ledevoir.com/culture/1034411/quatre-suggestions-culturelles-temps-fetes",
-          "source": "Le Devoir",
-          "summary": "«Le Devoir» vous propose quelques sorties jusqu’aux premiers jours de 2027.",
-          "published": "2026-12-22T18:57:53+00:00"
-        },
-        {
-          "title": "Les paramédicaux adoptent une entente de principe avec le gouvernement",
-          "link": "https://www.ledevoir.com/actualites/sante/1034390/paramedicaux-adoptent-entente-principe-gouvernement",
-          "source": "Le Devoir",
-          "summary": "Après plus de 75 séances de négociation sur 4 ans, ils ont finalement réussi à décrocher des gains.",
-          "published": "2026-12-22T17:52:16+00:00"
-        },
-        {
-          "title": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions accrues",
-          "link": "https://www.ledevoir.com/monde/ameriques/1034387/washington-annonce-mener-exercices-militaires-pres-cuba-fond-tensions-accrues",
-          "source": "Le Devoir",
-          "summary": "Plusieurs médias américains ont avancé que le gouvernement Trump poussait les dirigeants cubains à l’exil.",
-          "published": "2026-12-22T17:49:00+00:00"
-        },
-        {
-          "title": "Affaire Huang | S&P abaisse la note de Nvidia, cite des défaillances de gouvernance",
-          "link": "https://www.lapresse.ca/affaires/techno/2026-12-22/affaire-huang/s-p-abaisse-la-note-de-nvidia-cite-des-defaillances-de-gouvernance.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "title": "Cinq questions sur l’alcool au volant",
+          "link": "https://www.lapresse.ca/actualites/2026-12-22/cinq-questions-sur-l-alcool-au-volant.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
           "source": "La Presse",
-          "summary": "L’agence d’évaluation financière S&P Global a abaissé mardi d’un cran, à « AA- », la note du géant américain des puces électroniques Nvidia, justifiant sa décision par des défaillances du groupe en matière de…",
-          "published": "2026-12-22T17:49:00+00:00"
+          "summary": "Des milliers d’automobilistes perdent chaque année le droit de conduire parce qu’ils ont été pris au volant en état d’ébriété. Pourtant, les conséquences sont graves.",
+          "published": "2026-12-23T00:30:00+00:00"
         },
         {
-          "title": "Les droits de douane nommés «nouvelle canadienne de l’année 2026»",
-          "link": "https://www.ledevoir.com/actualites/1034384/droits-douane-nommes-nouvelle-canadienne-annee-2026",
-          "source": "Le Devoir",
-          "summary": "C’est la deuxième année consécutive que les rédacteurs en chef et directeurs de l’information désignent ce sujet.",
-          "published": "2026-12-22T17:40:12+00:00"
-        },
-        {
-          "title": "Le Canadien | Kreider de retour, Texier sur la passerelle",
-          "link": "https://www.lapresse.ca/sports/hockey/2026-12-22/le-canadien/kreider-de-retour-texier-sur-la-passerelle.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "title": "Quatre sujets de conversation pour le réveillon",
+          "link": "https://www.lapresse.ca/dialogue/2026-12-22/quatre-sujets-de-conversation-pour-le-reveillon.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
           "source": "La Presse",
-          "summary": "Chris Kreider effectuera son retour au jeu contre les Blue Jackets de Columbus, mardi soir. Alexandre Texier est l’homme en trop et sera retranché de la formation.",
-          "published": "2026-12-22T17:32:18+00:00"
+          "summary": "Des secousses culturelles qui ont fait jaser aux ratés du système, l’actualité offre ce qu’il faut pour animer la table des Fêtes. Nos chroniqueurs offrent des pistes pour relancer la discussion entre deux bouchées de…",
+          "published": "2026-12-23T00:03:20+00:00"
         },
         {
-          "title": "«Jumanji: Open World», de cahots en chaos",
-          "link": "https://www.ledevoir.com/culture/cinema/1034378/jumanji-open-world-cahots-chaos",
-          "source": "Le Devoir",
-          "summary": "La fin du monde (et de cette franchise) est à quelle heure?",
-          "published": "2026-12-22T17:29:41+00:00"
+          "title": "La Presse en France | L’homme qui voulait sauver les sapins de Noël",
+          "link": "https://www.lapresse.ca/international/europe/2026-12-22/la-presse-en-france/l-homme-qui-voulait-sauver-les-sapins-de-noel.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Les sapins de Nicolas Talliu n’ont pas tout à fait la même allure que ceux d’une pépinière classique. Ils sont petits, asymétriques et, disons-le franchement, rabougris pour la plupart… Mais s’ils sont aussi populaires,…",
+          "published": "2026-12-23T00:02:33+00:00"
         },
         {
-          "title": "L’entreprise OpenAI va ouvrir un bureau à Toronto",
-          "link": "https://www.ledevoir.com/economie/techno/1034369/entreprise-openai-va-ouvrir-bureau-toronto",
+          "title": "Premier entracte | Canadien 1 — Blue Jackets 0",
+          "link": "https://www.lapresse.ca/sports/hockey/2026-12-22/premier-entracte/canadien-1-blue-jackets-0.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Suivez notre couverture en direct du match entre le Canadien de Montréal et les Blue Jackets de Columbus avec notre journaliste Guillaume Lefrançois.",
+          "published": "2026-12-23T00:00:00+00:00"
+        },
+        {
+          "title": "Tirs de missiles balistiques russes sur Kiev, frappes meurtrières sur Zaporijjia",
+          "link": "https://www.ledevoir.com/monde/europe/1034498/tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia",
           "source": "Le Devoir",
-          "summary": "L’entreprise spécialisée dans l’IA précise que cette expansion renforce son engagement envers le Canada et son économie.",
-          "published": "2026-12-22T17:17:44+00:00"
+          "summary": "Au moins six personnes ont ainsi été tuées et neuf blessées, dont un enfant, à Zaporijjia.",
+          "published": "2026-12-22T23:22:00+00:00"
+        },
+        {
+          "title": "Le bilan de l’explosion passe à 20 morts en Serbie, la Russie nie toute implication",
+          "link": "https://www.ledevoir.com/monde/europe/1034492/bilan-explosion-passe-20-morts-serbie-russie-nie-toute-implication",
+          "source": "Le Devoir",
+          "summary": "Selon le «New York Times», des drones lancés sur ordre de Moscou auraient provoqué l’explosion.",
+          "published": "2026-12-22T22:47:41+00:00"
+        },
+        {
+          "title": "Des puces Nvidia retrouvées dans des drones iraniens",
+          "link": "https://www.lapresse.ca/international/2026-12-22/des-puces-nvidia-retrouvees-dans-des-drones-iraniens.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Des drones iraniens inspectés par le renseignement américain contenaient des puces du géant Nvidia, rapporte mardi le New York Times, des médias ayant déjà fait état de l’accès à cette technologie par les armées russe…",
+          "published": "2026-12-22T22:25:42+00:00"
+        },
+        {
+          "title": "Un tiers des Canadiens se montrent optimistes pour 2027",
+          "link": "https://www.ledevoir.com/actualites/societe/1034480/tiers-canadiens-montrent-optimistes-2027",
+          "source": "Le Devoir",
+          "summary": "Seulement 19% s’attendent au pire, et plus de la moitié jugent que 2026 a été une bonne année.",
+          "published": "2026-12-22T22:14:00+00:00"
         }
       ]
     },
@@ -159,80 +159,87 @@
       "label": "France",
       "items": [
         {
-          "title": "Malaise LFI et surprise chez les Verts : les coulisses du ralliement d’Amine Kessaci à Raphaël Glucksmann",
-          "link": "https://www.lefigaro.fr/marseille/malaise-lfi-et-surprise-chez-les-verts-les-coulisses-du-ralliement-d-amine-kessaci-a-raphael-glucksmann-20261222",
+          "title": "Guerre en Iran : Donald Trump assure que les États-Unis et Israël n’ont «pas de plan immédiat»",
+          "link": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
           "source": "Le Figaro",
-          "summary": "RÉCIT - L’ancien porte-parole des Verts a claqué la porte du parti après la décision prise par les écologistes de soutenir Jean-Luc Mélenchon à la présidentielle. En coulisses, le militant se rapprochait depuis…",
-          "published": "2026-12-22T20:34:10+00:00"
+          "summary": "Le président américain s’est exprimé mardi à l’issue de sa rencontre en Floride avec le nouveau premier ministre israélien, Gadi Eisenkot.",
+          "published": "2026-12-23T00:19:41+00:00"
         },
         {
-          "title": "1,5 milliard d’euros et 700 kilomètres de longueur : Vinci fait l'acquisition de neuf autoroutes en concession en Inde",
-          "link": "https://www.lefigaro.fr/conjoncture/1-5-million-d-euros-et-700-kilometres-de-longueur-vinci-fait-l-acquisition-de-neuf-autoroutes-en-concession-en-inde-20261222",
-          "source": "Le Figaro",
-          "summary": "Après obtention des autorisations requises par les autorités indiennes, Vinci a confirmé l’absorption de Safeway Concessions, qui exploite un portefeuille de neuf concessions autoroutières à péage dans le pays.",
-          "published": "2026-12-22T20:32:12+00:00"
-        },
-        {
-          "title": "SpaceX réalise une prouesse scientifique en parvenant à rattraper le deuxième étage de sa mégafusée Starship",
-          "link": "https://www.lefigaro.fr/secteur/high-tech/spacex-realise-une-prouesse-scientifique-en-parvenant-a-rattraper-le-deuxieme-etage-de-sa-megafusee-starship-20261222",
-          "source": "Le Figaro",
-          "summary": "Le second étage de la fusée, le vaisseau, a été récupéré avec succès autour de 20h45, heure française, sur le pas de tir de Starbase. La veille, l’entreprise d’Elon Musk était parvenue à réceptionner le propulseur.",
-          "published": "2026-12-22T20:30:11+00:00"
-        },
-        {
-          "title": "Stellantis, les raisons d’un krach boursier",
-          "link": "https://www.lefigaro.fr/economie/stellantis-les-raisons-d-un-krach-boursier-20261222",
-          "source": "Le Figaro",
-          "summary": "DÉCRYPTAGE - Passée sous la barre des 3 euros, l’action est au plus bas. Les ventes du constructeur sont en berne, des usines sont à l’arrêt. Le modèle économique du groupe suscite désormais des interrogations.",
-          "published": "2026-12-22T20:26:15+00:00"
-        },
-        {
-          "title": "Une «vaste supercherie» : le professeur d’université qui avait inventé un «faux Nobel» pour se l’attribuer sera jugé pour escroquerie",
-          "link": "https://www.lefigaro.fr/actualite-france/une-vaste-supercherie-le-professeur-d-universite-qui-avait-invente-un-faux-nobel-pour-se-l-attribuer-sera-juge-pour-escroquerie-20261222",
-          "source": "Le Figaro",
-          "summary": "RÉCIT - Soupçonné de s’être créé de toutes pièces en 2016 une médaille d’or internationale avant de se l’attribuer, Florent Montaclair sera jugé le 24 juin pour escroquerie et usage de faux.",
-          "published": "2026-12-22T20:12:05+00:00"
-        },
-        {
-          "title": "A Marseille, Raphaël Glucksmann salue le ralliement d’Amine Kessaci et s’affirme en «garant de la sécurité républicaine»",
-          "link": "https://www.liberation.fr/politique/tu-es-le-visage-du-courage-francais-a-marseille-raphael-glucksmann-salue-le-ralliement-damine-kessaci-et-saffirme-comme-le-garant-de-la-securite-republicaine-20261222_FJ7LGKB4GFE7NFV7CNXSQEIOBY/",
-          "source": "Liberation",
-          "summary": "En déplacement dans les quartiers Nord de la ville, le candidat du PS-Place publique à la présidentielle a été accueilli par le militant associatif et Samia Lakehal, deux figures écologistes en rupture avec leur parti,…",
-          "published": "2026-12-22T20:08:46+00:00"
-        },
-        {
-          "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky estime que la Chine pourrait « arrêter cette guerre »",
-          "link": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html",
+          "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
+          "link": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html",
           "source": "Le Monde",
-          "summary": "« A ce jour, la Chine se tient à l’écart du processus de négociation. Dans tous les cas, c’est mieux que de se ranger du côté de la Russie », a déclaré Volodymyr Zelensky lors de la réunion annuelle des ambassadeurs…",
-          "published": "2026-12-22T19:55:38+00:00"
+          "summary": "Quatorze personnes ont aussi été blessées dans la capitale ukrainienne, a rapporté, en soirée, le maire Vitali Klitschko. Et selon le Service d’Etat pour les situations d’urgence ukrainien, Zaporijia a subi des frappes…",
+          "published": "2026-12-23T00:07:19+00:00"
         },
         {
-          "title": "EN DIRECT – Election présidentielle 2027 : Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
-          "link": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
-          "source": "Liberation",
-          "summary": "Au lendemain de sa rupture avec Les Ecologistes, sur fond de désaccord avec l’alliance conclue avec LFI, le militant anti-narcotrafic reçoit le candidat social-démocrate ce mardi à Marseille.",
-          "published": "2026-12-22T19:50:50+00:00"
+          "title": "En Bolivie, des crues liées à El Niño font six morts et piègent 35 personnes dans une mine",
+          "link": "https://www.lefigaro.fr/sciences/en-bolivie-des-crues-liees-a-el-nino-font-six-morts-et-piegent-35-personnes-dans-une-mine-20261223",
+          "source": "Le Figaro",
+          "summary": "Les inondations ont également fait six morts dans plusieurs villages au nord de La Paz.",
+          "published": "2026-12-22T23:33:55+00:00"
         },
         {
-          "title": "Donald Trump annonce qu'un bâtiment hébergeant la Croix-Rouge va être intégré à la Maison Blanche pour en faire son musée",
-          "link": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-annonce-qu-un-batiment-hebergeant-la-croix-rouge-va-etre-integre-a-la-maison-blanche-pour-en-faire-son-musee_8340572.html#xtor=RSS-3-[lestitres]",
+          "title": "Washington annonce un accord avec le Brésil pour mettre fin à un différend diplomatique",
+          "link": "https://www.lefigaro.fr/flash-actu/washington-annonce-un-accord-avec-le-bresil-pour-mettre-fin-a-un-differend-diplomatique-20261223",
+          "source": "Le Figaro",
+          "summary": "Le Brésil s’est engagé à délivrer un visa au nouvel ambassadeur américain, tandis que Washington rétablira celui de l’ambassadeur brésilien.",
+          "published": "2026-12-22T23:15:45+00:00"
+        },
+        {
+          "title": "Guerre en Ukraine : attaque de missiles balistiques russes en cours sur Kiev, frappes meurtrières sur Zaporijjia",
+          "link": "https://www.lefigaro.fr/flash-actu/guerre-en-ukraine-attaque-de-missiles-balistiques-russes-en-cours-sur-kiev-20261222",
+          "source": "Le Figaro",
+          "summary": "La Russie a attaqué Kiev et Zaporijjia avec des missiles balistiques moins de 48 heures avant que les belligérants ne commencent à observer le premier des trois cessez-le-feu prévus pour les fêtes de fin d’année.",
+          "published": "2026-12-22T23:00:46+00:00"
+        },
+        {
+          "title": "Le Conseil d'Etat rejette un recours contre les \"placements en garde à vue massifs\" de lycéens",
+          "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-conseil-d-etat-rejette-un-recours-contre-les-placements-en-garde-a-vue-massifs-de-lyceens_8340746.html#xtor=RSS-3-[lestitres]",
           "source": "France Info",
-          "summary": "Le président américain a déclaré mardi qu'un contrat avait été signé pour acheter un édifice dans lequel se trouve notamment le siège de l'organisation humanitaire.",
-          "published": "2026-12-22T19:40:12+00:00"
+          "summary": "La juridiction avait été saisie en urgence par plusieurs associations, le syndicat d'enseignants Snes-FSU et la FCPE de Seine-Saint-Denis.",
+          "published": "2026-12-22T22:49:57+00:00"
         },
         {
-          "title": "Emmanuel Macron au Liban : \"Il ne faut pas abandonner la Finul\", lance le président français avant son départ",
-          "link": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]",
+          "title": "En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël",
+          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html#xtor=RSS-3-[lestitres]",
           "source": "France Info",
-          "summary": "Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre.",
-          "published": "2026-12-22T19:37:33+00:00"
+          "summary": "Ces attaques interviennent moins de 48 heures avant que Moscou et KIev ne commencent à observer le premier de trois cessez-le-feu prévus pour les fêtes de fin d'année.",
+          "published": "2026-12-22T22:30:43+00:00"
+        },
+        {
+          "title": "Des puces Nvidia retrouvées dans des drones iraniens",
+          "link": "https://www.lefigaro.fr/secteur/high-tech/des-puces-nvidia-retrouvees-dans-des-drones-iraniens-20261222",
+          "source": "Le Figaro",
+          "summary": "Selon le New York Times, le renseignement américain a découvert des puces du géant californien dans des drones iraniens, acheminés via la Chine et l’Asie du Sud-Est malgré un embargo.",
+          "published": "2026-12-22T22:23:52+00:00"
+        },
+        {
+          "title": "Le nouveau Premier ministre israélien Gadi Eisenkot rencontre Donald Trump pour un premier échange",
+          "link": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-rencontre-donald-trump-pour-un-premier-echange_8340749.html#xtor=RSS-3-[lestitres]",
+          "source": "France Info",
+          "summary": "Les deux hommes doivent notamment discuter mardi de l'Iran, à la résidence Mar-a-Lago du président américain, en Floride.",
+          "published": "2026-12-22T22:20:37+00:00"
+        },
+        {
+          "title": "Des drones tirés sur ordre de Moscou probablement à l'origine de l'explosion dans l'usine d'armement en Serbie, selon le \"New York Times\"",
+          "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/des-drones-tires-sur-ordre-de-moscou-probablement-a-l-origine-de-l-explosion-dans-l-usine-d-armement-en-serbie-selon-le-new-york-times_8340740.html#xtor=RSS-3-[lestitres]",
+          "source": "France Info",
+          "summary": "Les responsables occidentaux cités mardi par le journal américain disent cependant ne pas savoir qui a mené cette attaque de drones pour le compte de la Russie.",
+          "published": "2026-12-22T22:14:15+00:00"
         }
       ]
     },
     "tech": {
       "label": "Veille technologique",
       "items": [
+        {
+          "title": "Motorola retente le coup du badge IA et sa meilleure idée s’adresse à la personne en face de vous",
+          "link": "https://www.frandroid.com/produits-android/accessoires-objets-connectes/3375263_motorola-retente-le-coup-du-badge-ia-et-sa-meilleure-idee-sadresse-a-la-personne-en-face-de-vous",
+          "source": "Frandroid",
+          "summary": "Motorola préparerait un badge capable de filmer en 4K et de répondre à vos questions sur ce qu’il voit. Sa meilleure idée pourrait bien être celle qui s’adresse à la personne assise en face de vous.",
+          "published": "2026-12-22T21:44:31+00:00"
+        },
         {
           "title": "Starship vol 16 : SpaceX réussit la récupération du vaisseau au lendemain de celle du Super Heavy, le premier doublé orbital de l’histoire",
           "link": "https://www.numerama.com/sciences/2406797-starship-vol-16-spacex-reussit-la-recuperation-du-vaisseau-au-lendemain-de-celle-du-super-heavy-le-premier-double-orbital-de-lhistoire.html",
@@ -309,13 +316,6 @@
           "source": "Frandroid",
           "summary": "Le Beatbot Sora 30 reprend l'aspiration et la batterie du Sora 70 que j'ai testé en août, sans le nettoyage de la surface. Après un mois et huit nettoyages environ dans le même bassin, c'est celui des deux que je…",
           "published": "2026-12-22T17:26:03+00:00"
-        },
-        {
-          "title": "Starship en route vers un doublé historique pour son 16e vol : après le Super Heavy, suivez en direct la récupération du vaisseau ce soir",
-          "link": "https://www.numerama.com/sciences/2404727-starship-en-route-vers-un-double-historique-pour-son-16e-vol-apres-le-super-heavy-suivez-en-direct-la-recuperation-du-vaisseau-ce-soir.html",
-          "source": "Numerama",
-          "summary": "SpaceX diffuse en direct le 16e vol de la fusée Starship. Le décollage a eu lieu lundi 21 décembre 2026 dans la soirée. Cette fois, l'entreprise tente de rattraper les 2 étages de sa fusée géante avec sa tour de…",
-          "published": "2026-12-22T17:25:14+00:00"
         }
       ]
     }
@@ -325,11 +325,46 @@
       "label": "Actualites diabete",
       "items": [
         {
+          "title": "Health experts share tips for managing diabetes during the holidays",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTlF6bkpjV0UyTnRPNndPX2NDTlFaV19DMU9jdEM1dmNRcU5SVG12cVc0MVJKWjNhLURuandMQ0RXeXA3TzhvdW5OaVA5N3V4SDY3OWh4alJZQUthb21QNk5VNUVpRUs2ODd5SzRiSHdtRUw2MThPUDFEWVRtV0FMYnRDbnI1OG81OWRKVmtLZkNRWTZUbzNLd0toMVdvN3pKaHZvV3o1N0k4c1VNRlVnUlpzdzlsOXBVdXRjbndxa1JKMmw0ZnY5dHpWaXZRTVlIQW4ydHpmOUlGLURyV3VHVTFGMkNvTjA?oc=5",
+          "source": "WKOW",
+          "summary": "Health experts share tips for managing diabetes during the holidays WKOW",
+          "published": "2026-12-22T23:42:00+00:00"
+        },
+        {
+          "title": "A precision genomics framework to identify pathways by which cardiometabolic risk predicts multiple sclerosis outcomes",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55c3JSdXdNNmN1M0dwbVBKbVc1cnpKd0ZrdmdKd2xIa1V2WExCeWdXUWV5b2c0WkVHOGMyRFhMMm5zdm5YRmZtdFVJd2lLaFJVaVZsN2htcHZQdm1qQkZv?oc=5",
+          "source": "Nature",
+          "summary": "A precision genomics framework to identify pathways by which cardiometabolic risk predicts multiple sclerosis outcomes Nature",
+          "published": "2026-12-22T22:55:19+00:00"
+        },
+        {
+          "title": "London-area teen gets diabetic alert dog to help manage Type 1 diabetes",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlIxZEJhSnFXMHJvd0RlX1dIMi1IcXlOUkZtNC13TnpRaVN2MTJjanBjWXBsU21BYjNZOFFfUGtkSGp3SmpVcHJMNEQ5Z3dLVEItMTMxT2JBVTdmNDJYSWluaFcxamcwZFlaX2FTWEsyV2xKY2lVZkJLTnNCaG5YVncta1dUUFJ3Z01NUXQ3LVZycElWNFpoSjU4NUdoTlFIR1J2M1lhdXlDQTh1aVNV?oc=5",
+          "source": "CTV News",
+          "summary": "London-area teen gets diabetic alert dog to help manage Type 1 diabetes CTV News",
+          "published": "2026-12-22T20:49:26+00:00"
+        },
+        {
           "title": "Diabetes disproportionately affects Pajaro Valley residents",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTDBaQWRZcTlHNGQxM05YSFloaEVxcEVaLUNiWWJVUW1JSWYycFRsNTRQUFI5NGc2WExJX09wWWVKVHB3R2JTNF9td0hOMFlicHVFMzNnb2twb3F2azlJV1dzS2lGcGlWTVNMcTJXalJxWWQ1LTdEd2k0cHNqZkJsYVRHRG51TUktdlBr?oc=5",
           "source": "The Pajaronian | Watsonville, CA",
           "summary": "Diabetes disproportionately affects Pajaro Valley residents The Pajaronian | Watsonville, CA",
           "published": "2026-12-22T20:23:11+00:00"
+        },
+        {
+          "title": "A New Chapter in Type 2 Diabetes Care",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UY2RhTHIzYzFjYXB2VDRVZWh1c0NDSDdjSE1DWF9aUC0tOUpfVVhlODFrOHAxZjM0WE1peFZLbG9oT3pLajgtV0toQWVXWU9DUVFGVEphU25sdWNuNUZ5Vy1aZjQ2TzlBeTZMZVdQeDc5ekRUanZnV2diSzFSZw?oc=5",
+          "source": "Making Sense of Diabetes",
+          "summary": "A New Chapter in Type 2 Diabetes Care Making Sense of Diabetes",
+          "published": "2026-12-22T20:19:00+00:00"
+        },
+        {
+          "title": "Casablanca : les patients confrontés à des difficultés d'accès aux traitements de diabète et d'hypertension",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOek56MmZkRDk1NWRHYzhNNHFOTXdmZ3FVRG53OENtWUhCaUxwczUxOWh1UGtzYUlxM1ktTmpoOVZQMUdIcTgwRkxDbEZ4YTBac1ZUTW5Ra1NGNk5EMmlrbHA0d1VlTW91eURWVnJ2S2QtQkVlNXJld05QemhFMHA1Y3lQOVBjYm14dmFsYjZ5NnF1bkFfR21mdjZNOU5mOTE5Wk55cWxvMGNPakMxNmZhNV9yOGE1NUFPOEhWbnM4UzdYWWpMSEpob2UyclRJOVI4UE5CWEFR?oc=5",
+          "source": "Hespress Français - Actualités du Maroc",
+          "summary": "Casablanca : les patients confrontés à des difficultés d'accès aux traitements de diabète et d'hypertension Hespress Français - Actualités du Maroc",
+          "published": "2026-12-22T20:05:00+00:00"
         },
         {
           "title": "Years of Uncontrolled Type 1 Diabetes Leave British Woman in Her 30s With End-Stage Kidney Failure",
@@ -367,13 +402,6 @@
           "published": "2026-12-22T17:04:59+00:00"
         },
         {
-          "title": "Stress, sommeil, médicaments... Le Dr Gérald Kierzek détaille ces 5 facteurs négligés qui influent sur votre glycémie",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUVlDWjllaVRqeHhZSXRnbER3dGJETTlzeHQ0amNoQ0hsSUFUelJuUEFuLVBPdmFtbnJKNlRvWEJUZkNwdUF4QXFJSTAyblFCZ3RUbnFRc2E2bHZNdUNMbHJkeGFPb2c4MWNpc21SRF9BMU1KYlRJdk9SYmVmTTZMOUJkb2ZqRjRvbUNuZ0VCclduamM3aGd0SDBvdDFIaU5kSFE1cDN0ZFRoSnZOWE43TFp0em5SQ2xPU1RsRlVKV2FfTW1udmxxajQydkd2NnJ5MXFuZFRwREJUY0NwclhESDlZWGd5ZmRDTWZ6QnNueDJGeDdsaGY5TXFB?oc=5",
-          "source": "Doctissimo",
-          "summary": "Stress, sommeil, médicaments... Le Dr Gérald Kierzek détaille ces 5 facteurs négligés qui influent sur votre glycémie Doctissimo",
-          "published": "2026-12-22T16:45:05+00:00"
-        },
-        {
           "title": "Antidépresseurs, hypertension, diabète… Les prix d'une centaine de médicaments baissent début 2027, voici lesquels",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWU9aN3h1WnF1TWlQeEJJRnYtZFdPMmJKWHFiNGhRY2U1T3JfS18tbUJ1b1Y5bXlaYUN0Nm9DTDd2RHNXd3lUZUMyT2Q4TG9HMk91WUMzMzFaUVBaM3VMRW5rTkkyaGkxSGNqXzZNRGh1Q0tTbWkyNS1veXdZRnJCYjVSd08wcUFzd3gzVkV5azFJUnlXcXAtMVBKS3ljWF91bHJrdDRwOGh6cEYwdWgwU0w2eGRZWUZoM1BORDJWR0p3cDZsbE1EY3hCV1RTNDV3aXBwSnJ2WFBsSjNfeUlCNHp3?oc=5",
           "source": "Actu.fr",
@@ -388,18 +416,11 @@
           "published": "2026-12-22T16:17:53+00:00"
         },
         {
-          "title": "City of Hope Celebrates Cancer and Diabetes Patients at 2027 Rose Parade®",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUllFaExxTklNZkR2SllQRGRWU1VObXBRQ2NfQjFadEZpSUlwLWdYODhVcWtCT1lySWhsRWtweXhZYlp0c3JjUkxhX2ZWNFpwdE9SaGo5OERkNG5PRWV0RTZzS0VPRklwdTZhcERKQUFuaGdkSXY4cHpwTzlxbmprMTZRQ0RERlY4YVRRRW5XcnpoTXc4Zk1iYnlLR3U1VzRrS1FZekdROW51OEtGeEgyTjJ0cWpHdXJnM1NJOFR2MUJnU2M2MGc?oc=5",
-          "source": "City of Hope",
-          "summary": "City of Hope Celebrates Cancer and Diabetes Patients at 2027 Rose Parade® City of Hope",
-          "published": "2026-12-22T16:04:33+00:00"
-        },
-        {
-          "title": "Glycémie : sept jours de menus simples et riches en protéines imaginés par une diététicienne",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX0pqWEcyNEFCUHNaQmg2SWduem1OR2VrWXFiWDNteDA3SEFmNzF1WDZRdUowLUQ2ZEpFU2xGbGNwU1d6Wjh4NmQ1bXdBRFpySEp4ejJLbU5FTFBBbmtuenE0dk1RQ2hmLTRVam5IQzh6X2xHd3BfdHRJcVdfSDJJRTNTblZoTUdmbHFGT3N3emgtdkQ3TGF5WjlnV3QtR290dTgxT2RyaFY2NnVyNkRIc1dWVEQ0bnV1VmJ0V1dlQ3UwdlZnUGtiZ25HVXRsR0ZXTjUybzlKR1VjLTBxTktfUE8wRUhmSzFkT0hRYkhscjhpdw?oc=5",
-          "source": "Top Santé",
-          "summary": "Glycémie : sept jours de menus simples et riches en protéines imaginés par une diététicienne Top Santé",
-          "published": "2026-12-22T15:40:00+00:00"
+          "title": "OU Health Expands Tzield Access for Oklahoma Kids",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMU10ZkJNTWtFRjJlV2dRSDY3Q2lWTDJQblJZeVBnS1RMMENlOHpUZE12VkRpbWxsMUF4Y3ZUZjhzS05kNEdLOVlkU1ZLYmtGakJKa3dsMFZMMW1wQXlodzhlNlNkSDlFY0ZETk1wd1lNVzZSMXJfWEU2QlB4MF9nT0luR1dJLWh0dnVNcW5nZlF5RHFnMk4yQmxDc05CLXEtOENnWHh1MA?oc=5",
+          "source": "Hoodline",
+          "summary": "OU Health Expands Tzield Access for Oklahoma Kids Hoodline",
+          "published": "2026-12-22T15:58:34+00:00"
         },
         {
           "title": "Association of the EASO extended anthropometric criterion and waist-to-height ratio with incident cardiometabolic disease in Spanish adults",
@@ -435,13 +456,6 @@
           "source": "Franklin County Free Press",
           "summary": "Pennsylvania Department of Health Shares Holiday Diabetes Management Tips Franklin County Free Press",
           "published": "2026-12-22T14:39:48+00:00"
-        },
-        {
-          "title": "Truist reiterates Buy on Tandem Diabetes Care stock, keeps $28 target",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbzlFZXpESlNCQ0twWTB1ZV9KX0l0d3VCVC1iaUpuSmQxMW84SENwakxOU0k2RVlnV0hYQTlzY0U0ZVM2UXVOd3pqU1hYRDlkdThfUkROQ1Mtc2JvNVhWTjJpY05ubW93WktWTTVHdHVfYVVjdVc5OWZLM2hxZ3dtem4zQ0FNajRCdExjemZ2OXNzZmJWT2JJTm9KbjFwWkszcUpYSkY4ZXcwRkpSd0dDOC1XaXZJS05GbmV2VFJlOEpOaldiM1E?oc=5",
-          "source": "Investing.com",
-          "summary": "Truist reiterates Buy on Tandem Diabetes Care stock, keeps $28 target Investing.com",
-          "published": "2026-12-22T14:38:30+00:00"
         },
         {
           "title": "Diabetes care in 2027: Why normal blood sugar levels may not tell the whole story",
@@ -500,13 +514,6 @@
           "published": "2026-12-22T13:01:46+00:00"
         },
         {
-          "title": "Rylee Arnold Is in a New Era",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlUzc0pHLW1QM2thRlpDNjB6N0RaTVRkVDl2eU5rbUliWTZBbzVKSi1MRkV1UEtUWXhFNTg1UnR3UV9vUVVlbG9aaUFIWTB2NzdZTjNYTEZkNmZkR2xraGF4QjZUSGsyd2laN0UtUFEyanlxM2dGQlZudWgyNU9EbDRuRGJXV1FqUHBGaTdobmhpdw?oc=5",
-          "source": "Cosmopolitan",
-          "summary": "Rylee Arnold Is in a New Era Cosmopolitan",
-          "published": "2026-12-22T13:00:00+00:00"
-        },
-        {
           "title": "5 Things To Know: Oklahoma minimum wage, children’s diabetes treatment",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb3cxVDJxRHZwQWUwb0RMdU00X0FqMWdGbHBaaHpmQzFaZ3hoUld6UlVyYjYxM1h5dGtWakNpTHBLWmxNbVo0NGZuNjB3WUcxY2VoUFJVN0F0dFI2RVR2LTd2cndqenI5TndOZ29yazBPcXF0OUd5VXl5UnhTOU1nNURXR0M2MEduR0ZFczlfQVQzS2Zfd1RreUVUS0VaLVUzT3B0V0xSXzVndmg3?oc=5",
           "source": "News 9",
@@ -533,6 +540,13 @@
           "source": "Hopkinton Independent",
           "summary": "Hopkinton Today for Tuesday, Dec. 22: HHS students to partner with Health Department on diabetes clinic Hopkinton Independent",
           "published": "2026-12-22T11:26:14+00:00"
+        },
+        {
+          "title": "Food Contaminants May Be Linked to Heart Disease and Diabetes",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObHV3UXl0eXY5ZDRQUHhLbjVoWW45R2ZkOFVqdENUYllDbk45dl9uUmxjOXdRa1RTajJ1UnJQd1VuSUFzbk5mb2NOYlZaeENnWE9GOGlqM2xCc1NTLXVDT0hxTjlicFFZS2dvOTBzazBqR0MtdkFNaFNlMGp4aklJa0U4dkZWbVFNTENXQVlXSnF2OVQ4cUIyalFB?oc=5",
+          "source": "Food & Wine",
+          "summary": "Food Contaminants May Be Linked to Heart Disease and Diabetes Food & Wine",
+          "published": "2026-12-22T11:01:00+00:00"
         },
         {
           "title": "7 Surprising Habits That Can Spike Your Blood Sugar, According to Diabetes Experts",
@@ -589,20 +603,6 @@
           "source": "Bioengineer.org",
           "summary": "Routine Measures Poorly Predict Ankle–Brachial Index in Diabetes Bioengineer.org",
           "published": "2026-12-22T07:46:33+00:00"
-        },
-        {
-          "title": "Diabetes Linked to Smaller ECG Prediction Gains; P-Wave Duration Showed Sex Differences",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbHM5dWJ5ZnNRWXlPejhwWGFvcTlxZ1JJNlJYR1o4a1ZqMXRuMk1LWVFGcUZaTmxTbDdjUEdWTlE3bU1JUnMySVB1emZnZk5XZnlidS1PTWJUZGJBeGllZ2FqNEV1TkJyRllHN1R5dkJmRGZ2ZUpRQmJsS3UtdmpnV1dnV3U4T25YS2tXQzRoNlg1d3J1SkhTTlBXd0tNMHpLNDh1aHkyZEZ5d2phSHJqRA?oc=5",
-          "source": "Bioengineer.org",
-          "summary": "Diabetes Linked to Smaller ECG Prediction Gains; P-Wave Duration Showed Sex Differences Bioengineer.org",
-          "published": "2026-12-22T07:46:33+00:00"
-        },
-        {
-          "title": "FDA Approves Sana’s SC451 IND Application for Type 1 Diabetes Trial",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0R3ZTV2NGg0NzdHNWZiNHRLQWhkaFpTWWE4S3QxSVctRVJ5ZFAtOWtKbFJod2x0TjB0UnFNazQ4VFRsV3pERFBBbjF1eUJZNE02ZFBzd1BaR2dNUDRuazM2VnlhTHkzcUc5cVN1MFRqcjR4QXRaeENzRFNRcDdwOE5RY2MwOVI0YmZ2RU9CVEZXRFRXaXZYaWEyeFR5ZTJNNWJvMHh6dDJWX2U1M21N?oc=5",
-          "source": "The Clinical Trial Vanguard",
-          "summary": "FDA Approves Sana’s SC451 IND Application for Type 1 Diabetes Trial The Clinical Trial Vanguard",
-          "published": "2026-12-22T07:46:15+00:00"
         }
       ]
     }
