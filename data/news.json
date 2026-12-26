@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-25T18:20:31.411978+00:00",
+  "generated_at": "2026-12-26T00:55:05.350079+00:00",
   "sebastien": {
     "monde": {
       "label": "Monde",
       "items": [
+        {
+          "title": "EN DIRECT, guerre en Ukraine : des explosions entendues à Kiev à peine une heure après la fin de la trêve de Noël",
+          "link": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-des-explosions-entendues-a-kiev-a-peine-une-heure-apres-la-fin-de-la-treve-de-noel_6823647_3210.html",
+          "source": "Le Monde",
+          "summary": "« La capitale est attaquée par des missiles balistiques », a écrit, sur Telegram, le maire de Kiev, Vitali Klitschko, alors que le premier des trois cessez-le-feu prévus pour la fin de l’année s’est achevé vendredi à 22…",
+          "published": "2026-12-26T00:08:49+00:00"
+        },
+        {
+          "title": "Tchad : plusieurs militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
+          "link": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
+          "source": "Le Monde",
+          "summary": "Au moins 24 soldats ont été tués et plus de 100 blessés lors d’affrontements avec le groupe djihadiste, jeudi, dans la région du lac Tchad, selon l’AFP qui s’appuie sur des sources concordantes.",
+          "published": "2026-12-26T00:01:28+00:00"
+        },
+        {
+          "title": "En Equateur, au moins huit morts après des inondations et des glissements de terrain liés à El Niño",
+          "link": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+          "source": "Le Monde",
+          "summary": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
+          "published": "2026-12-25T23:04:39+00:00"
+        },
+        {
+          "title": "Un groupe irakien pro-Iran revendique l’attaque menée jeudi au Koweït",
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html",
+          "source": "Le Monde",
+          "summary": "Les groupes irakiens pro-iraniens, que Washington désigne comme « organisations terroristes », ont régulièrement pris pour cible les intérêts américains en Irak.",
+          "published": "2026-12-25T22:12:25+00:00"
+        },
+        {
+          "title": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
+          "link": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+          "source": "© Adam Hunger, AP Photo",
+          "summary": "Les San Antonio Spurs ont remporté leur match contre les Knicks lors du célèbre Christmas Day de la NBA, vendredi. Malgré une belle égalisation des New-Yorkais à trois minutes de la fin, Victor Wembanyama a scellé…",
+          "published": "2026-12-25T20:59:40+00:00"
+        },
+        {
+          "title": "Au Pérou, le bilan de la coulée de boue s'alourdit et dépasse 70 morts",
+          "link": "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
+          "source": "© Paolo Pena, Pérou",
+          "summary": "Au moins 73 personnes sont mortes dans la coulée de boue qui a touché lundi une localité située dans les Andes, au Pérou, selon un nouveau bilan officiel. Les équipes de secours, dont l'armée, sont mobilisées pour…",
+          "published": "2026-12-25T20:31:33+00:00"
+        },
+        {
+          "title": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
+          "source": "Le Monde",
+          "summary": "La destruction, par l’armée de l’air finlandaise, d’un missile de croisière vraisemblablement russe qui avait violé l’espace aérien du pays, est une première pour un membre de l’OTAN.",
+          "published": "2026-12-25T19:45:02+00:00"
+        },
+        {
+          "title": "Pérou : le bilan de la coulée de boue, provoquée par des pluies liées à El Niño, s’alourdit à 73 morts",
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html",
+          "source": "Le Monde",
+          "summary": "L’épisode El Niño 2026-2027 est officiellement le plus intense jamais observé depuis le début des relevés modernes en 1950, comme annoncé par l’Organisation météorologique mondiale (OMM) début décembre.",
+          "published": "2026-12-25T19:10:56+00:00"
+        },
+        {
+          "title": "Madagascar : une task force mise en place pour fêter Noël en sécurité",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-madagascar-une-task-force-mise-en-place-pour-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9",
+          "source": "France 24",
+          "summary": "🇲🇬 À Madagascar, attaques et vols à main armée se multiplient pendant les fêtes de fin d'année. Les malfaiteurs cherchent à réunir de l’argent pour les célébrer. Face à ce banditisme saisonnier, la police mène depuis…",
+          "published": "2026-12-25T18:13:00+00:00"
+        },
         {
           "title": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
           "link": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
           "source": "Le Monde",
           "summary": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales.",
           "published": "2026-12-25T17:20:17+00:00"
-        },
-        {
-          "title": "Au Pakistan, Al-Jazira n’a plus le droit de travailler après sa couverture d’une attaque",
-          "link": "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html",
-          "source": "Le Monde",
-          "summary": "Le ministère de l’information pakistanais a sommé la chaîne de publier des excuses et de « corriger » les versions de sa couverture de cette attaque dans les soixante-douze heures, selon une lettre datée du 9 décembre.",
-          "published": "2026-12-25T17:19:26+00:00"
-        },
-        {
-          "title": "Victor Wembanyama de retour à New York pour les Christmas Games",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-victor-wembanyama-de-retour-%C3%A0-new-york-pour-les-christmas-games",
-          "source": "France 24",
-          "summary": "C’est le retour des traditionnels Christmas Games du basketball aux États-Unis et, par la même occasion, les retrouvailles de Victor Wembanyama avec New York. Au Madison Square Garden, les Spurs affrontent les Knicks,…",
-          "published": "2026-12-25T17:07:26+00:00"
-        },
-        {
-          "title": "EN DIRECT, guerre en Ukraine : la Finlande convoque l’ambassadeur russe après la « grave et exceptionnelle violation » de son espace aérien",
-          "link": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-l-otan-promet-de-renforcer-la-defense-du-flanc-est-de-l-europe-apres-qu-un-missile-probablement-russe-a-ete-abattu-mercredi-au-dessus-de-la-finlande_6823647_3210.html",
-          "source": "Le Monde",
-          "summary": "L’engin volant abattu mercredi dans l’ouest de la Finlande était « probablement » un missile de croisière russe transportant des explosifs, a déclaré vendredi le président finlandais, ajoutant que rien ne laissait…",
-          "published": "2026-12-25T16:05:13+00:00"
-        },
-        {
-          "title": "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts",
-          "link": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html",
-          "source": "Le Monde",
-          "summary": "Ces combats surviennent au lendemain d’une déclaration du premier ministre éthiopien, Abiy Ahmed, affirmant que son gouvernement avait ordonné aux combattants des FSR de « se tenir à l’écart » de la frontière entre le…",
-          "published": "2026-12-25T15:54:19+00:00"
-        },
-        {
-          "title": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
-          "source": "France 24",
-          "summary": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? La tension monte entre Khartoum et Addis Abeba, à tel point que des affrontements ont éclaté à la frontière. D’après une source médicale, trois personnes ont été…",
-          "published": "2026-12-25T15:36:48+00:00"
-        },
-        {
-          "title": "Deux frères sauvent des skieurs emportés par une avalanche en Savoie",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie",
-          "source": "France 24",
-          "summary": "En Savoie, deux frères de 17 et 21 ans ont sauvé la vie de deux skieurs ensevelis par une avalanche hier. Retour sur les images impressionnantes de ce sauvetage en temps réel.",
-          "published": "2026-12-25T15:35:06+00:00"
-        },
-        {
-          "title": "Mgr Laurent Ulrich, l’archevêque à la foi « paisible et ferme » qui a pacifié le diocèse de Paris, se prépare à devenir cardinal",
-          "link": "https://www.lemonde.fr/societe/article/2026/12/25/mgr-laurent-ulrich-l-archeveque-a-la-foi-paisible-et-ferme-qui-a-pacifie-le-diocese-de-paris-se-prepare-a-devenir-cardinal_6825280_3224.html",
-          "source": "Le Monde",
-          "summary": "Le prélat de 75 ans, qui sera créé cardinal par le pape Léon XIV en février 2027, a su, depuis son arrivée à Paris en 2022, gagner par son écoute attentive la confiance de catholiques aux convictions souvent opposées.",
-          "published": "2026-12-25T15:30:06+00:00"
-        },
-        {
-          "title": "30 °C à Tel-Aviv, 25 °C à Jérusalem… en Israël, des records de chaleur enregistrés la semaine de Noël",
-          "link": "https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html",
-          "source": "Le Monde",
-          "summary": "Cet épisode de chaleur hivernale est lié au changement climatique et au phénomène El Niño, le plus intense jamais observé depuis le début des relevés modernes en 1950.",
-          "published": "2026-12-25T15:05:48+00:00"
-        },
-        {
-          "title": "« La position du CIO vis-à-vis de la Russie souffre d’un manque de crédibilité et de constance »",
-          "link": "https://www.lemonde.fr/idees/article/2026/12/25/la-position-du-cio-vis-a-vis-de-la-russie-souffre-d-un-manque-de-credibilite-et-de-constance_6825277_3232.html",
-          "source": "Le Monde",
-          "summary": "Face aux dernières sanctions de l’Union européenne contre Moscou, qui incluent pour la première fois un volet sportif, le chercheur Vincent Pasquini estime, dans une tribune au « Monde », que les choix du Comité…",
-          "published": "2026-12-25T15:00:05+00:00"
         }
       ]
     },
@@ -84,74 +84,74 @@
       "label": "Quebec",
       "items": [
         {
-          "title": "La Chine promet de riposter face au «chaos» des restrictions américaines sur les puces",
-          "link": "https://www.ledevoir.com/economie/techno/1034873/chine-promet-riposter-face-chaos-restrictions-americaines-puces",
+          "title": "États-Unis | Un oiseau arctique atterrit à Brooklyn",
+          "link": "https://www.lapresse.ca/actualites/environnement/2026-12-25/etats-unis/un-oiseau-arctique-atterrit-a-brooklyn.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Hilary McManus faisait ses courses à Brooklyn la veille de Noël lorsqu’elle a remarqué un étrange oiseau noir et blanc qui sautillait dans la rue. Craignant qu’il ne se fasse écraser, Mme McManus a attrapé la créature,…",
+          "published": "2026-12-26T00:44:27+00:00"
+        },
+        {
+          "title": "Les histoires insolites de l’année | 53 cartons, 67 minutes, 1000 commanditaires",
+          "link": "https://www.lapresse.ca/sports/chroniques/2026-12-25/les-histoires-insolites-de-l-annee/53-cartons-67-minutes-1000-commanditaires.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Un baseballeur blessé par un bat dog. Une championne couverte d’excréments. Un pilote remplacé par un sosie. Retour sur les meilleures histoires insolites du sport en 2026.",
+          "published": "2026-12-26T00:30:00+00:00"
+        },
+        {
+          "title": "Vitrerie Joyal, Angles morts… | Dix séries québécoises à rattraper durant les Fêtes",
+          "link": "https://www.lapresse.ca/arts/quoi-regarder/2026-12-25/vitrerie-joyal-angles-morts/dix-series-quebecoises-a-rattraper-durant-les-fetes.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Le temps des Fêtes est arrivé : repos, pantoufles, pyjama… et pourquoi pas une série de 2026 à rattraper ? Voici 10 productions québécoises à regarder sur les plateformes en ligne.",
+          "published": "2026-12-26T00:00:00+00:00"
+        },
+        {
+          "title": "Brésil | Une vague de chaleur frappe le pays pour Noël",
+          "link": "https://www.lapresse.ca/international/amerique-latine/2026-12-25/bresil/une-vague-de-chaleur-frappe-le-pays-pour-noel.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Les principales villes du Brésil célèbrent Noël ce vendredi en pleine vague de chaleur, qui a conduit les autorités à lancer des alertes sanitaires à la population.",
+          "published": "2026-12-25T22:52:59+00:00"
+        },
+        {
+          "title": "Tous artistes, au-delà des troubles",
+          "link": "https://www.ledevoir.com/culture/1034768/tous-artistes-dela-troubles",
           "source": "Le Devoir",
-          "summary": "Ces restrictions pourraient venir raviver les tensions entre les deux premières économies mondiales.",
-          "published": "2026-12-25T17:57:14+00:00"
+          "summary": "Espace Transition aide des jeunes vivant avec des problèmes de santé mentale à gagner en confiance et à s’épanouir.",
+          "published": "2026-12-25T20:11:00+00:00"
+        },
+        {
+          "title": "Une héritière de la famille McCain traîne l’entreprise familiale devant les tribunaux",
+          "link": "https://www.lapresse.ca/affaires/entreprises/2026-12-25/une-heritiere-de-la-famille-mccain-traine-l-entreprise-familiale-devant-les-tribunaux.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
+          "source": "La Presse",
+          "summary": "Eleanor McCain, héritière de l’un des plus grands fabricants mondiaux de frites surgelées, souhaite se retirer de l’entreprise familiale. Elle a donc engagé une action en justice pour y parvenir, déclenchant ainsi une…",
+          "published": "2026-12-25T20:00:00+00:00"
+        },
+        {
+          "title": "Le Brésil célèbre Noël accablé par une vague de chaleur",
+          "link": "https://www.journaldemontreal.com/2026/12/25/le-bresil-celebre-noel-accable-par-une-vague-de-chaleur",
+          "source": "Journal de Montreal",
+          "summary": "Les grandes métropoles brésiliennes fêtent Noël ce vendredi sous une chaleur accablante, poussant les autorités à déclencher des alertes sanitaires.",
+          "published": "2026-12-25T19:06:00+00:00"
+        },
+        {
+          "title": "À quoi ressemblerait le Canada si Noël n’existait pas ?",
+          "link": "https://www.ledevoir.com/actualites/societe/1034882/quoi-ressemblerait-canada-si-noel-existait-pas",
+          "source": "Le Devoir",
+          "summary": "Le mois de décembre représente pour les ventes au détail un chiffre d’affaires de près de 75 milliards $.",
+          "published": "2026-12-25T18:56:49+00:00"
         },
         {
           "title": "Joshua Kutryk devient le Canadien ayant passé le plus de temps dans l’espace",
-          "link": "https://www.lapresse.ca/actualites/sciences/2026-12-25/joshua-kutryk-devient-le-canadien-ayant-passe-le-plus-de-temps-dans-l-espace.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "L’astronaute canadien Joshua Kutryk effectuera une quatrième sortie dans l’espace, dimanche, annonce l’Agence spatiale canadienne (ASC).",
-          "published": "2026-12-25T17:17:30+00:00"
-        },
-        {
-          "title": "La Presse en Ukraine | Aller à l’opéra pour résister à la guerre",
-          "link": "https://www.lapresse.ca/international/europe/2026-12-25/la-presse-en-ukraine/aller-a-l-opera-pour-resister-a-la-guerre.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "Le tintement du cristal résonne, celui des bouchons de champagne aussi. À l’Opéra national de Kyiv, des dizaines de personnes se pressent au bar avant le spectacle, qui affiche complet. Une sonnerie retentit. La salle…",
-          "published": "2026-12-25T17:00:00+00:00"
-        },
-        {
-          "title": "Un jeune de 17 ans meurt dans une sortie de route à Sainte-Julienne",
-          "link": "https://www.ledevoir.com/actualites/1034870/jeune-17-ans-meurt-sortie-route-sainte-julienne",
+          "link": "https://www.ledevoir.com/actualites/science/1034879/joshua-kutryk-devient-canadien-ayant-passe-plus-temps-espace",
           "source": "Le Devoir",
-          "summary": "Une enquête est en cours afin de déterminer les causes et les circonstances de cet événement.",
-          "published": "2026-12-25T16:30:15+00:00"
+          "summary": "Il a passé un total de 20 heures et 30 minutes dans l’espace, dépassant le précédent record de Dave Williams.",
+          "published": "2026-12-25T18:28:57+00:00"
         },
         {
-          "title": "Région de Québec | De nombreuses évacuations causées par des inondations",
-          "link": "https://www.lapresse.ca/actualites/2026-12-25/region-de-quebec/de-nombreuses-evacuations-causees-par-des-inondations.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "Des dizaines de résidants de Sainte-Brigitte-de-Laval et de Beauport ont été évacués par mesure de précaution en raison du niveau élevé de la rivière Montmorency.",
-          "published": "2026-12-25T16:11:31+00:00"
-        },
-        {
-          "title": "L’engin volant abattu en Finlande « probablement » un missile russe chargé d’explosifs",
-          "link": "https://www.ledevoir.com/monde/europe/1034867/engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs",
-          "source": "Le Devoir",
-          "summary": "Une « grave et exceptionnelle violation de l’espace aérien », selon la ministre finlandaise des Affaires étrangères.",
-          "published": "2026-12-25T16:09:05+00:00"
-        },
-        {
-          "title": "Un homme se trouve dans un état critique après une agression armée à Montréal",
-          "link": "https://www.ledevoir.com/actualites/1034864/homme-trouve-etat-critique-apres-agression-armee-montreal",
-          "source": "Le Devoir",
-          "summary": "L’unité canine du SPVM a été demandée sur les lieux pour procéder à la recherche d’éléments de preuve.",
-          "published": "2026-12-25T15:27:00+00:00"
-        },
-        {
-          "title": "Noël en toute simplicité | Encore de la dinde… mais autrement !",
-          "link": "https://www.lapresse.ca/gourmand/alimentation/2026-12-25/noel-en-toute-simplicite/encore-de-la-dinde-mais-autrement.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "À Noël, devant la dinde rôtie et juteuse qui trône au centre de la table, l’appétit est à son comble. Vingt-quatre heures plus tard, la voir sur une tablette du frigo provoque l’indifférence, voire une légère répulsion.…",
-          "published": "2026-12-25T14:00:00+00:00"
-        },
-        {
-          "title": "Finlande | L’engin volant abattu probablement un missile russe chargé d’explosifs, selon Helsinki",
-          "link": "https://www.lapresse.ca/international/europe/2026-12-25/finlande/l-engin-volant-abattu-probablement-un-missile-russe-charge-d-explosifs-selon-helsinki.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "L’engin volant abattu mercredi dans le centre de la Finlande était « très probablement » un missile de croisière russe transportant des explosifs, a déclaré vendredi le président finlandais, ajoutant que rien ne…",
-          "published": "2026-12-25T13:58:59+00:00"
-        },
-        {
-          "title": "Montréal | Un homme repose dans un état critique après une agression armée",
-          "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-25/montreal/un-homme-repose-dans-un-etat-critique-apres-une-agression-armee.php?utm_source=rss&utm_medium=manchettes&utm_campaign=accueil",
-          "source": "La Presse",
-          "summary": "Un homme se trouve dans un état critique après avoir été blessé par un objet tranchant lors d’une agression armée dans l’arrondissement de Ville-Marie, à Montréal, au petit matin vendredi.",
-          "published": "2026-12-25T12:13:15+00:00"
+          "title": "«Ça donne un sens à la vie»: des bénévoles montréalais donnent aux plus démunis pour Noël",
+          "link": "https://www.journaldemontreal.com/2026/12/25/ca-donne-un-sens-a-la-vie-des-benevoles-montrealais-donnent-au-plus-demuni-pour-noel",
+          "source": "Journal de Montreal",
+          "summary": "Plusieurs bénévoles se rassemblent à l'occasion du 25 décembre afin de venir en aide à ceux qui en ont le plus besoin, au centre-ville de Montréal.",
+          "published": "2026-12-25T18:19:23+00:00"
         }
       ]
     },
@@ -159,80 +159,94 @@
       "label": "France",
       "items": [
         {
-          "title": "Missile russe intercepté en Finlande : l’Otan et l’Europe dénoncent, mais réagissent avec prudence",
-          "link": "https://www.lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225",
-          "source": "Le Figaro",
-          "summary": "RÉCIT - La France a condamné « avec la plus grande fermeté » la violation de l’espace aérien de la Finlande. Le président finlandais, Alexander Stubb, a, lui, assuré que son pays n’était pas menacé militairement.",
-          "published": "2026-12-25T18:16:57+00:00"
-        },
-        {
-          "title": "Athlétisme : mort à 28 ans du sprinteur sud-africain Clarence Munyai",
-          "link": "https://www.liberation.fr/sports/athletisme-mort-a-28-ans-du-sprinteur-sud-africain-clarence-munyai-20261225_AN3J6ASRMBCVJBPIJKMGTJPKUM/",
-          "source": "Liberation",
-          "summary": "Le sprinteur détenait le record national du 200 mètres depuis mars 2018. La Fédération sud-africaine d’athlétisme a annoncé la nouvelle ce vendredi 25 décembre, sans en préciser la cause.",
-          "published": "2026-12-25T18:14:20+00:00"
-        },
-        {
-          "title": "Un homme d'une soixantaine d'années meurt après une avalanche alors qu'il pratiquait le ski de randonnée, seul, dans le massif de Belledonne",
-          "link": "https://www.franceinfo.fr/faits-divers/un-homme-d-une-soixantaine-d-annees-meurt-apres-une-avalanche-alors-qu-il-pratiquait-le-ski-de-randonnee-seul-dans-le-massif-de-belledonne_8344580.html#xtor=RSS-3-[lestitres]",
-          "source": "France Info",
-          "summary": "Le sexagénaire a été retrouvé dans la matinée de vendredi, en hypothermie, par les militaires du peloton de gendarmerie de haute montagne.",
-          "published": "2026-12-25T18:06:03+00:00"
-        },
-        {
-          "title": "Le nouveau traitement contre le cancer du pancréas sera disponible \"début janvier\" si la Haute Autorité de Santé donne \"son feu vert\", explique la ministre de la Santé",
-          "link": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-[lestitres]",
-          "source": "France Info",
-          "summary": "Stéphanie Rist rappelle que le laboratoire \"a refusé\" dans un premier temps de demander un accès précoce, préférant la procédure classique.",
-          "published": "2026-12-25T17:59:52+00:00"
-        },
-        {
-          "title": "L’engin volant abattu en Finlande est «probablement» un missile russe chargé d’explosifs, selon Helsinki",
-          "link": "https://www.liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY/",
-          "source": "Liberation",
-          "summary": "Lors d’une conférence de presse ce vendredi 25 décembre, le président finlandais a assuré que son pays n’était pas «spécifiquement» visé. Cette violation de l’espace aérien finlandais a suscité une vague d’indignation,…",
-          "published": "2026-12-25T17:49:37+00:00"
-        },
-        {
-          "title": "Epidémies de grippe et de Covid : oui au vaccin et aux arrêts de travail",
-          "link": "https://www.liberation.fr/societe/sante/epidemies-de-grippe-et-de-covid-oui-au-vaccin-et-aux-arrets-de-travail-20261225_AREYSKIIYZHXPPOPKBCSOIHZQA/",
-          "source": "Liberation",
-          "summary": "Christian Lehmann est médecin et écrivain. Pour «Libération», il tient la chronique d’une société touchée par les crises sanitaires et du service public. Aujourd’hui, il appelle à ne pas prendre à la légère les virus…",
-          "published": "2026-12-25T17:40:56+00:00"
-        },
-        {
-          "title": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs",
-          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html#xtor=RSS-3-[lestitres]",
-          "source": "France Info",
-          "summary": "La ministre des Affaires étrangères finlandaise a déclaré sur X avoir convoqué l'ambassadeur russe vendredi \"et a réitéré sa demande auprès des autorités russes de fournir des explications sur la grave et exceptionnelle…",
-          "published": "2026-12-25T17:27:13+00:00"
-        },
-        {
-          "title": "Au moins 28 morts au Paraguay dans des inondations provoquées par le phénomène El Niño",
-          "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html#xtor=RSS-3-[lestitres]",
-          "source": "France Info",
-          "summary": "Plus de 45 000 familles paraguayennes ont été touchées par ces très fortes pluies, qui ne vont pas cesser avant la fin de l'année.",
-          "published": "2026-12-25T17:23:47+00:00"
-        },
-        {
-          "title": "Val-de-Marne : une fusillade éclate en pleine rue à Villejuif, un mort et un blessé",
-          "link": "https://www.lefigaro.fr/faits-divers/val-de-marne-une-fusillade-eclate-en-pleine-rue-a-villejuif-un-mort-et-un-blesse-20261225",
-          "source": "Le Figaro",
-          "summary": "Trois suspects vêtus de noir ont pris la fuite, indique une source policière concernant ces faits qui se sont déroulés à proximité d’un point de deal.",
-          "published": "2026-12-25T17:21:46+00:00"
-        },
-        {
-          "title": "Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison",
-          "link": "https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html",
+          "title": "En Equateur, au moins huit morts après des inondations et des glissements de terrain liés à El Niño",
+          "link": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
           "source": "Le Monde",
-          "summary": "Le rappeur avait été libéré en novembre de la prison marocaine où il purgeait une peine d’un an ferme, contre sept initialement prononcés, pour « tentative d’enlèvement et de séquestration ». En France, il est soupçonné…",
-          "published": "2026-12-25T17:21:28+00:00"
+          "summary": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
+          "published": "2026-12-25T23:04:39+00:00"
+        },
+        {
+          "title": "Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l’Ukraine",
+          "link": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
+          "source": "Le Figaro",
+          "summary": "Malgré les appels de Kiev et de ses partenaires européens, Moscou a refusé de prolonger le cessez-le-feu. Deux autres trêves sont prévues pour le Nouvel An et le Noël orthodoxe.",
+          "published": "2026-12-25T22:33:28+00:00"
+        },
+        {
+          "title": "Un groupe irakien pro-Iran revendique l’attaque menée jeudi au Koweït",
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html",
+          "source": "Le Monde",
+          "summary": "Les groupes irakiens pro-iraniens, que Washington désigne comme « organisations terroristes », ont régulièrement pris pour cible les intérêts américains en Irak.",
+          "published": "2026-12-25T22:12:25+00:00"
+        },
+        {
+          "title": "Eure : un garçon de six ans et sa mère grièvement blessés après avoir été percutés successivement par deux trains",
+          "link": "https://www.lefigaro.fr/faits-divers/eure-un-garcon-de-six-ans-et-sa-mere-grievement-blesses-apres-avoir-ete-percutes-successivement-par-deux-trains-20261225",
+          "source": "Le Figaro",
+          "summary": "Les deux victimes ont été transportées en urgence absolue au CHU de Rouen. Les circonstances de l’accident, survenu ce vendredi près de la gare de Bernay, restent à éclaircir.",
+          "published": "2026-12-25T22:02:34+00:00"
+        },
+        {
+          "title": "Guerre en Ukraine : la France est \"déterminée à accroître la pression sur la Russie\" pour \"faire cesser ses actions hostiles\"",
+          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]",
+          "source": "France Info",
+          "summary": "La trêve entre Kiev et Moscou doit théoriquement s'achever dans la soirée de vendredi, alors que la Finlande a annoncé que ses forces avaient abattu un engin volant étant \"probablement\" un missile de croisière russe…",
+          "published": "2026-12-25T21:52:01+00:00"
+        },
+        {
+          "title": "Un avion militaire russe soupçonné d’avoir violé l’espace aérien finlandais le soir de Noël, deux jours après un premier incident",
+          "link": "https://www.lefigaro.fr/international/un-avion-militaire-russe-soupconne-d-avoir-viole-l-espace-aerien-finlandais-le-soir-de-noel-deux-jours-apres-un-premier-incident-20261225",
+          "source": "Le Figaro",
+          "summary": "Cette nouvelle incursion présumée en mer Baltique intervient deux jours après la destruction d’un engin qui était «très probablement» un missile de croisière russe, selon Helsinki.",
+          "published": "2026-12-25T21:51:39+00:00"
+        },
+        {
+          "title": "«C’était l’âme du quartier» : à Paris, les derniers jours du BHV, naufragé de la rue de Rivoli",
+          "link": "https://www.lefigaro.fr/societes/c-etait-l-ame-du-quartier-a-paris-les-derniers-jours-du-bhv-naufrage-de-la-rue-de-rivoli-20261225",
+          "source": "Le Figaro",
+          "summary": "REPORTAGE - Le grand magasin baissera définitivement le rideau ce dimanche 27 décembre, après 170 ans d’existence. Riverains et anciens clients racontent un lieu où l’on trouvait de tout, et qu’ils ne reconnaissaient…",
+          "published": "2026-12-25T21:31:17+00:00"
+        },
+        {
+          "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
+          "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-[lestitres]",
+          "source": "France Info",
+          "summary": "L'une des jumelles, âgées d'à peine 3 mois, est morte. L'autre se trouve toujours en réanimation avec un pronostic vital engagé. Le suspect nie les faits \"en dépit des témoignages convergents le mettant formellement en…",
+          "published": "2026-12-25T21:11:26+00:00"
+        },
+        {
+          "title": "Un enfant de 6 ans et sa mère en urgence absolue après avoir été percutés par deux trains à Bernay : ce que l'on sait",
+          "link": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]",
+          "source": "France Info",
+          "summary": "Deux personnes, un enfant et une femme, ont été heurtées par deux trains, vendredi 25 décembre 2026, sur une voie ferroviaire à Bernay, dans l'Eure, provoquant l’interruption du trafic SNCF entre Bernay et Lisieux. Les…",
+          "published": "2026-12-25T21:06:07+00:00"
+        },
+        {
+          "title": "Bébés défenestrés à Pantin : le suspect, qui conteste les faits, présenté samedi à un juge en vue de sa mise en examen",
+          "link": "https://www.lefigaro.fr/faits-divers/bebes-defenestres-a-pantin-le-suspect-qui-conteste-les-faits-presente-samedi-a-un-juge-en-vue-de-sa-mise-en-examen-20261225",
+          "source": "Le Figaro",
+          "summary": "L’une des jumelles de trois mois est décédée mercredi soir, tandis que sa sœur est toujours en réanimation, son pronostic vital engagé. L’ancien compagnon de leur mère encourt la réclusion criminelle à perpétuité.",
+          "published": "2026-12-25T20:41:18+00:00"
         }
       ]
     },
     "tech": {
       "label": "Veille technologique",
       "items": [
+        {
+          "title": "À la messe de Noël, le pape Léon XIV a alerté sur les défis de plus en plus urgents de l'intelligence artificielle",
+          "link": "https://www.clubic.com/actualite-645781-pape-leon-xiv-homelie-noel-intelligence-artificielle-progres.html",
+          "source": "Clubic",
+          "summary": "À la messe de Noël, le pape Léon XIV a prévenu les fidèles que l'intelligence artificielle pose des défis « de plus en plus complexes et urgents ». À midi, depuis le balcon de la basilique Saint-Pierre, il a demandé un…",
+          "published": "2026-12-25T20:35:00+00:00"
+        },
+        {
+          "title": "NordPass : -60 % sur le gestionnaire de mots de passe avec notre offre exclusive",
+          "link": "https://www.frandroid.com/bons-plans/3374257_nordpass-60-sur-le-gestionnaire-de-mots-de-passe-avec-notre-offre-exclusive",
+          "source": "Frandroid",
+          "summary": "NordPass, le gestionnaire de mots de passe de Nord Security, l'éditeur de NordVPN, est proposé en exclusivité sur Frandroid à 1,18 euro par mois au lieu de 2,99 euros. Sur les 27 premiers mois, la facture totale passe…",
+          "published": "2026-12-25T18:29:00+00:00"
+        },
         {
           "title": "Quelles sont les meilleures manettes pour Nintendo Switch 2 ?",
           "link": "https://www.frandroid.com/guide-dachat/guides-dachat-gaming/1302315_les-meilleures-manettes-pour-nintendo-switch",
@@ -302,20 +316,6 @@
           "source": "Clubic",
           "summary": "Le Père Noël abandonne son traîneau pour une Mercedes CLA électrique dans un film publicitaire réalisé pour les 140 ans du constructeur et de Coca-Cola. Vous pouvez acheter cette version en France, mais elle a perdu 41…",
           "published": "2026-12-25T15:10:00+00:00"
-        },
-        {
-          "title": "Xiaomi 18 Pro Max vs iPhone 18 Pro Max : comment choisir le meilleur téléphone premium ?",
-          "link": "https://www.frandroid.com/versus/3363513_xiaomi-18-pro-max-vs-iphone-18-pro-max-comment-choisir-le-meilleur-telephone-premium",
-          "source": "Frandroid",
-          "summary": "Les Xiaomi 18 Pro Max et iPhone 18 Pro Max comptent sans nul doute parmi les meilleurs smartphones de l'année, ce qui rend ce comparatif d'autant plus indispensable. Comment bien choisir son smartphone ultra haut de…",
-          "published": "2026-12-25T15:08:00+00:00"
-        },
-        {
-          "title": "Quelles sont les meilleures applications pour configurer son nouveau smartphone ?",
-          "link": "https://www.clubic.com/application-mobile/dossier-400668-les-meilleures-apps-a-installer-sur-votre-nouveau-smartphone.html",
-          "source": "Clubic",
-          "summary": "Un nouveau smartphone arrive avec une poignée d'applications préinstallées, mais il reste à choisir celles qui serviront vraiment au quotidien. De la messagerie au GPS en passant par l'IA, la photo, le sport et la…",
-          "published": "2026-12-25T14:30:00+00:00"
         }
       ]
     }
@@ -324,6 +324,20 @@
     "actualites": {
       "label": "Actualites diabete",
       "items": [
+        {
+          "title": "Un médecin de l'hôpital Bach Mai parle de la thérapie par cellules souches.",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVXJlZ3hsTXBYcjNDcFNzWkxaaF93SmhxWmw1dUNLNXVoVlYwZWVLZzBUZ3hQd3NURHBqdzg5aVRRUUNjWElobXdhSFpRTGhSVVF3N1VDSGFON3llX0NfR1pNRk45TTQxSVBlc2NOVVV0NDhrRFhQdUlDaXBsaUVqQlFVTGVnbVNLMGlkSg?oc=5",
+          "source": "Vietnam.vn",
+          "summary": "Un médecin de l'hôpital Bach Mai parle de la thérapie par cellules souches. Vietnam.vn",
+          "published": "2026-12-25T23:41:14+00:00"
+        },
+        {
+          "title": "Taking GLP-1 medications? What you need to know before and after surgery",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNHEyamtZcHA3UVZObUtuMGZWTlhvazA2VUdqbHo5NzdOeExZVlo2aXFFdUVtVGhHYVZHcHRkRHcwYkE5d1BSSlBxa1NKMlF1N1VOLWxleXJHaGl2QzhjOG9Id0NKeG10ZHlhdDRqelZ3ZGo3RC1oMzdITURfV2YtMVBPUnlENFlMSlBJUlYxRUdtUmQ4bEwtT2lRbzBIc1BuMnhBdDRWU2oxUXdNOXdYbWhR?oc=5",
+          "source": "www.dominionpost.com",
+          "summary": "Taking GLP-1 medications? What you need to know before and after surgery www.dominionpost.com",
+          "published": "2026-12-25T23:16:40+00:00"
+        },
         {
           "title": "How To Avoid Diabetes Burnout While Keeping Your Blood Sugar In Range",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmRrRllMR3lHRGFlb1FMcUFOdmVfYzNHOVRRVFdkR3FUSm1EQlZDQUNWU3Jva21GMzh6UDBocHVpTGtmUmM1QlJmYTYxeFQ3SzItSm5zVWx3NzlET3Brczl5d1hWbU5jc1hPdFNJb1ZreThqaUJ4d3I5ZldpODdPalhyaGl0QQ?oc=5",
@@ -350,7 +364,7 @@
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2dmRGVUaE5ZcnVFUWtjRXE3ZlpiRnl6LWpEMWtZbk5UUExzUmRwUlNxUGdlU3N5cnNHbXhyd3FGQ3pWdkJnd2pCRnE0dkVvMzNITkxwRmZkWGVoY0NQakdRSi1rMWNuVTNlVHRFVGRzNGRsVE1zNnNXSnJjckFQa29xWS1STWNhYTg4V0k2LUlYUUNaZkViYnFob3hFYm1H?oc=5",
           "source": "EMJ",
           "summary": "Diabetes Remission Models Overestimate Long-Term Outcomes EMJ",
-          "published": "2026-12-25T14:46:17+00:00"
+          "published": "2026-12-25T14:44:51+00:00"
         },
         {
           "title": "Audit of Appropriate Insulin Prescribing and Inpatient Glycemic Monitoring in Patients With Diabetes",
@@ -358,13 +372,6 @@
           "source": "Cureus",
           "summary": "Audit of Appropriate Insulin Prescribing and Inpatient Glycemic Monitoring in Patients With Diabetes Cureus",
           "published": "2026-12-25T12:03:56+00:00"
-        },
-        {
-          "title": "Australian researchers develop powder to help children manage type 1 diabetes",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTnl0NGRKaVZhd0ViWjBPWGhVQUU4cUl0Mk00TlFpYnppWlp5NkpUeVhOa2RIcnZkT21tTVhmTW00aGgyeFowWExBS2hfbXJNWmxSTElGZEdwN0x2MHFIeXFZVlp6MjVNdTh6Wk9Rd1RHTjdYbDgzbS02MG12Vk4ydW5wamc4U2dxNnFvc0V6bXVWV3FuR1pSaXBlZzlzR3hZNl9LWElkSTdGNUtsUjRSaDhMRWlUU3U1eHYtMk1GdVZkQjhST1liN0RDdVBSaFhwcXfSAdcBQVVfeXFMT0dyY1ZmVXFpSW5EdnNKSFYzVjdRdG10a3YySGhmSGtjM21qM0d1YkllUF94aG5yX0JWUk12Mm14ZkRXc3RuM3lDbW11ZllsakFGTUVOdTZQbFBESmZKeE92cHBWa1JRVFJnNUVyeDhqaTI0TU13TloyT0MtZ1NubE54ZGgtZU55LUNOZGJvOERNb0p1eEtWLVJGUlZSR1FxNm1IZkFieXZEbFplUFRhdTREQV91Y2ZuMm1EbjNwYXhISENyYy1yeEhSNi1Bb1c2TFQ1NWhNQ1U?oc=5",
-          "source": "7NEWS",
-          "summary": "Australian researchers develop powder to help children manage type 1 diabetes 7NEWS",
-          "published": "2026-12-25T08:51:00+00:00"
         },
         {
           "title": "Hochul vetoes free diabetes screening and acupuncture coverage bills",
@@ -400,13 +407,6 @@
           "source": "Lynnwood Times",
           "summary": "Seattle Biotech Sana Wins FDA OK to Test Potential One-Time Type 1 Diabetes Treatment Without Immunosuppression Lynnwood Times",
           "published": "2026-12-25T02:16:35+00:00"
-        },
-        {
-          "title": "Le jeûne intermittent a inversé les signes du diabète chez des souris après quelques semaines",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdzloeXYxTmxTb2tjUjhmTkJNT05ZZWlFQVZNZDFXVzA2clJ5bWhQREhiQ3BUdFZIZFBNZFNENHpzLVZZaHBnNWF4aGhNT21JaUtpU0RaNW0xdWpQMVl3RmxCTDFETnRmcEMxVjk5Y2ZZOXJjYnl5ZHEtNHJENjlJX2puOHlVWS0wWDBNcFB3M3lTMnZMbG5OSFBsdw?oc=5",
-          "source": "www.dukagjini.com",
-          "summary": "Le jeûne intermittent a inversé les signes du diabète chez des souris après quelques semaines www.dukagjini.com",
-          "published": "2026-12-24T19:14:19+00:00"
         },
         {
           "title": "Intermittent Fasting Reversed Diabetes in Mice in Just 5 Weeks",
@@ -479,32 +479,11 @@
           "published": "2026-12-24T10:49:00+00:00"
         },
         {
-          "title": "Diabetes Care Diagnostics Market to Reach US$ 52.21 Billion by 2035, Growing at 8.80% CAGR",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBackdNVkUwa2ZmeXAyQmNXQUU4RkxESXJjY3ZVQTdGRHgwYm12SzVmTjNaNVpJN01GYXoxcjd3azBEN3dRd1JoakdtWVBlaWJ1YTBaM1lpLUswcXloQXV4RVJpZ2lVdGlDTmZZOVZiNA?oc=5",
-          "source": "Market.us Media",
-          "summary": "Diabetes Care Diagnostics Market to Reach US$ 52.21 Billion by 2035, Growing at 8.80% CAGR Market.us Media",
-          "published": "2026-12-24T09:53:39+00:00"
-        },
-        {
-          "title": "Coastal Georgia man who turned emergency into mission to help others with diabetes dies",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON21ocDl4eFoyclFnZTdFbkNGWDVCVFM2R25hZjdldEdBeEZFbXdGWDYzc1MwRnJmaGt3REJTTERiSjcwWElLUlpkSUJ2ZTRVcUhlZ2NtRFRTaXA5eW1fYkc4RThOVXNBemZHd3FmelB4RERCSEh4cjZFdzAxc0g4S1JjamdYaFhIeEdvYU9ZQzlCUQ?oc=5",
-          "source": "WJCL",
-          "summary": "Coastal Georgia man who turned emergency into mission to help others with diabetes dies WJCL",
-          "published": "2026-12-24T04:16:00+00:00"
-        },
-        {
-          "title": "Diabetes Mellitus in 49,XXXXY Syndrome: A Rare Association",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1BXckM0SGVBeC1iLVlOSXFadENvdDVpRVhzcC1PQXlROEVVb0hZcmFtUTYza2F5VkRkeDAtYTdSelBwTm9iNHpLbGhzU3RUbDhXcm9TQ0NMRnFnTVU1aGZDVmxUWkhvbWU5VktZLTdaRG1TeE5ob0k1b1lYd196ZWtBOU5aVjlDYkxLbVdRc0J3WnhwYjdzMWtsaw?oc=5",
-          "source": "Cureus",
-          "summary": "Diabetes Mellitus in 49,XXXXY Syndrome: A Rare Association Cureus",
-          "published": "2026-12-24T03:21:37+00:00"
-        },
-        {
-          "title": "Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5",
-          "source": "Nature",
-          "summary": "Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem Nature",
-          "published": "2026-12-24T00:38:45+00:00"
+          "title": "Aspirus Health professionals offer holiday advice to diabetics",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZExnTjVyQmxDMXJBWEFtTTJPT0p0bkQxMmk4UG9RN05wTHBoNkoxMm5tdjNkZllRM2hURGI5TUQyN3gtSGFoRkxGdDhUVTh6c1dONUdhT1BXbXdBd05SVkdJb0xWSXpVc2Zlb0JOaHc4Rkprc0R1ekRFcWVaRzRobmNoTTVSRGVFaTl4X2VaNFJnYnNlS3FUUU9kQ185d3FNbWlZWllkbC14dldI0gHAAUFVX3lxTFBrTDdNSENPSy1MOVh5a2hQdjAzRUw2VzVUYmRsWGlrbk05RnljOXNRVmNqQmFRU2t0RjV2d2RjMC1saWkwa0dyRUxfU1l0cElUR1FSU3RlRm5ELVJNZ0loNnh0OTFDb0QxVnRXaGxHX2pacXFFVzdVY3kxNmsydlZTU1hkclNVVlFhWnlBS0dJRk1uRkczQmpMcWZwLXU1YWQxeTA0cTJDMVJ3Sm1fclVtdnJRVnpXN0M2YUl4dmpObA?oc=5",
+          "source": "Upper Michigan's Source",
+          "summary": "Aspirus Health professionals offer holiday advice to diabetics Upper Michigan's Source",
+          "published": "2026-12-23T23:01:00+00:00"
         },
         {
           "title": "Medical Moments: Thriving with diabetes",
@@ -519,13 +498,6 @@
           "source": "Pharmacy Times",
           "summary": "How Pharmacists Can Support CGM Use in Type 2 Diabetes Pharmacy Times",
           "published": "2026-12-23T22:08:35+00:00"
-        },
-        {
-          "title": "This Diagnosis After 50 Can Be a Sign of Pancreatic Cancer",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObHJENENvSHVHSkxDeXhDQzdwRmQ0cThicVpZNjM3RlFubjlTZEhlek9CN3VBOE93Z0hBdVpRVXBHcXhKMThiYy03VnRvUklZTm04M3RGQncyX19STUxIOHZJT2RMQmcwaGQ3LVdBMEt5b2dIVGd0Z2NycDdJcmh3WGhRVENYZzFTT1NERkRMeUY5TkhHRVpLaVdoNHVrQUU?oc=5",
-          "source": "Parade Magazine",
-          "summary": "This Diagnosis After 50 Can Be a Sign of Pancreatic Cancer Parade Magazine",
-          "published": "2026-12-23T21:25:00+00:00"
         },
         {
           "title": "Skill Checkup: A 56-Year-Old Woman With T2D and Obesity",
@@ -603,6 +575,34 @@
           "source": "The Guardian",
           "summary": "Coroner raises concerns over NHS trust after death of diabetic man left without help The Guardian",
           "published": "2026-12-23T14:42:00+00:00"
+        },
+        {
+          "title": "Diabète, obésité, surpoids avec comorbidité : FOUNDAYO, nouvel analogue du GLP-1 en comprimé",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX0dGOHZGZjc3WW4xUGJ4T21kQ29wLV82SDB0TWt0eVNYLUN0XzlFbUR3NFBCSDl0SV8yUGVoN0dFR1huTG1tYm04dmsxbnMwOFdVWmJmSnlTMTZGWUpmTml2YzhPU29XTkFUWkNHbGc3MDZwWnpaamhmQV91NGNXX1gxeE5DQUlHUmt0T0JrTTJHS2FqVjBSbXlGNjlKZWgyU18xMlR0X3hCYkZGU3lOZVhzSHpmRUoyWjBMWHF4WTI4ajQ2TTFTSDB3?oc=5",
+          "source": "VIDAL",
+          "summary": "Diabète, obésité, surpoids avec comorbidité : FOUNDAYO, nouvel analogue du GLP-1 en comprimé VIDAL",
+          "published": "2026-12-23T14:41:05+00:00"
+        },
+        {
+          "title": "When ‘diabetes coverage’ isn’t enough",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTDdodmNvc2NmQmhSb3RXUzVCOUI3eXVtQ09ST25vUlR1Z2toX0EyS0lha0l3bW9DRVd3cm43dWZMbFNnMjNkemdBaEJMVTZyaGdhRW1MYTlFamthaXVJMkJQekQ1NDdvYUpaTzFheExIbUZRQTlEbUd6VGZFYmlCQWFRZlZtSHdyQkY1ZEYxQXVqeUxhdUloZHNianF2anViWFE?oc=5",
+          "source": "Benefits and Pensions Monitor",
+          "summary": "When ‘diabetes coverage’ isn’t enough Benefits and Pensions Monitor",
+          "published": "2026-12-23T13:22:44+00:00"
+        },
+        {
+          "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NRGdJZHppdDlEUEJGazFxOE5SNGVwM29IQmJqbk9FcWgyUG5SMDV3aHBROGZhZEdHX2xZb0VyWlh5b1F3cFVpTE9hUXlHRmVYb3JJbnJ0SlUtYWw4a2VjaVdMUmRGMVlTTnVYMHBKSQ?oc=5",
+          "source": "Science Daily",
+          "summary": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31% Science Daily",
+          "published": "2026-12-23T11:53:44+00:00"
+        },
+        {
+          "title": "First Patient Receives Gene Therapy for Type 1 Diabetes",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTFBPS3dzbGZlb2hBVWRObnYzOVNZX05ORmhBYWxnNlhGM1BuZ3luaWhCSmctZjlkRkwxbW1lcWxueUVPaGVSRy1EenBHV0U5NjRuN2JtM1czMWY3R2t0TkFoVHBvTE5qZFFPY2pVM2xPWUJoZlR2TlR2NVBtSDdzUHE4TDRCcFVlbmlzTWpfTVZWcTd1S1RxdnB2aG80LU5XUVgw?oc=5",
+          "source": "Medscape",
+          "summary": "First Patient Receives Gene Therapy for Type 1 Diabetes Medscape",
+          "published": "2026-12-23T11:41:42+00:00"
         }
       ]
     }
